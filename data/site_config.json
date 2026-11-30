@@ -1,7 +1,7 @@
 {
   "target_year": 2027,
   "waste_active_year": 2027,
-  "bio_active_year": 2026,
+  "bio_active_year": 2027,
   "calendar_years": [2026, 2027],
-  "bio_schedule_file": "data/bio_containers/2026.json"
+  "bio_schedule_file": "data/bio_containers/2027.json"
 }

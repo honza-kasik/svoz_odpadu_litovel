@@ -98,6 +98,7 @@ from release_data import (
 
 
 BIO_2026_PATH = Path("data/bio_containers/2026.json")
+BIO_2027_PATH = Path("data/bio_containers/2027.json")
 BIO_RELEASE_PATH = Path("bio_schedule.json")
 BIO_DISPOSAL_RELEASE_PATH = Path("bio_disposal.json")
 
@@ -199,7 +200,7 @@ class BioContainersTest(unittest.TestCase):
     def test_released_bio_data_contains_resolved_presentation_inputs(self):
         released = load_bio_release(BIO_RELEASE_PATH)
 
-        self.assertEqual(2026, released.schedule.year)
+        self.assertEqual(2027, released.schedule.year)
         self.assertEqual(22, len(released.schedule.sites))
         self.assertEqual(210, len(released.schedule.placements))
         self.assertTrue(all(site.coordinates for site in released.schedule.sites))
@@ -239,6 +240,15 @@ class BioContainersTest(unittest.TestCase):
         schedule = load_bio_schedule()
 
         self.assertEqual(project_config.bio_active_year, schedule.year)
+
+    def test_2027_uncovice_placements_use_the_explicit_supplement(self):
+        schedule = load_bio_schedule(BIO_2027_PATH)
+        placements = [item for item in schedule.placements
+                      if item.site.id.startswith("uncovice-")]
+        self.assertEqual(10, len(placements))
+        self.assertTrue(all(item.source.id == "bio-uncovice" for item in placements))
+        self.assertTrue(all(item.date_from.weekday() == 4 for item in schedule.placements))
+        self.assertTrue(all(item.date_through.weekday() == 0 for item in schedule.placements))
 
     def test_rollover_guard_rejects_stale_active_year(self):
         with self.assertRaisesRegex(ValueError, "waste active year 2026 is stale"):
@@ -339,6 +349,75 @@ class BioContainersTest(unittest.TestCase):
                 ("2026-07-24", "2026-07-27"), ("2026-08-21", "2026-08-24"),
                 ("2026-09-18", "2026-09-21"), ("2026-10-16", "2026-10-19"),
                 ("2026-11-13", "2026-11-16"), ("2026-12-11", "2026-12-14"),
+            ],
+        }.items():
+            audited.extend((start, end, groups[group]) for start, end in windows)
+
+        actual = {}
+        for placement in schedule.placements:
+            key = (placement.date_from.isoformat(), placement.date_through.isoformat())
+            actual.setdefault(key, set()).add(placement.site.id)
+        expected = {(start, end): sites for start, end, sites in audited}
+
+        self.assertEqual(expected, actual)
+
+    def test_2027_schedule_matches_audited_pdf_windows(self):
+        # July 2 follows the explicit Friday instruction and Uncovice supplement;
+        # the main PDF incorrectly leaves Friday July 2 uncoloured.
+        schedule = load_bio_schedule(BIO_2027_PATH)
+        groups = {
+            "red": {
+                "litovel-pavlinka", "litovel-dukelska", "rozvadovice", "tri-dvory"
+            },
+            "cyan": {
+                "litovel-u-laguny", "litovel-javoricska", "litovel-cervenska",
+                "brezove", "chorelice", "savin",
+            },
+            "yellow": {
+                "litovel-komarov", "litovel-palackeho", "chudobin",
+                "myslechovice", "nova-ves",
+            },
+            "green": {
+                "litovel-sargounska", "litovel-sochova", "litovel-zerotinova",
+                "nasoburky", "viska",
+            },
+        }
+        audited = []
+        red_windows = [
+            ("2027-03-12", "2027-03-15", "uncovice-u-hasicarny"),
+            ("2027-04-09", "2027-04-12", "uncovice-pred-selikem"),
+            ("2027-05-07", "2027-05-10", "uncovice-u-hasicarny"),
+            ("2027-06-04", "2027-06-07", "uncovice-pred-selikem"),
+            ("2027-07-02", "2027-07-05", "uncovice-u-hasicarny"),
+            ("2027-07-30", "2027-08-02", "uncovice-pred-selikem"),
+            ("2027-08-27", "2027-08-30", "uncovice-u-hasicarny"),
+            ("2027-09-24", "2027-09-27", "uncovice-pred-selikem"),
+            ("2027-10-22", "2027-10-25", "uncovice-u-hasicarny"),
+            ("2027-11-19", "2027-11-22", "uncovice-pred-selikem"),
+        ]
+        for date_from, date_through, uncovice_site in red_windows:
+            audited.append((date_from, date_through, groups["red"] | {uncovice_site}))
+        for group, windows in {
+            "cyan": [
+                ("2027-03-19", "2027-03-22"), ("2027-04-16", "2027-04-19"),
+                ("2027-05-14", "2027-05-17"), ("2027-06-11", "2027-06-14"),
+                ("2027-07-09", "2027-07-12"), ("2027-08-06", "2027-08-09"),
+                ("2027-09-03", "2027-09-06"), ("2027-10-01", "2027-10-04"),
+                ("2027-10-29", "2027-11-01"), ("2027-11-26", "2027-11-29"),
+            ],
+            "yellow": [
+                ("2027-03-26", "2027-03-29"), ("2027-04-23", "2027-04-26"),
+                ("2027-05-21", "2027-05-24"), ("2027-06-18", "2027-06-21"),
+                ("2027-07-16", "2027-07-19"), ("2027-08-13", "2027-08-16"),
+                ("2027-09-10", "2027-09-13"), ("2027-10-08", "2027-10-11"),
+                ("2027-11-05", "2027-11-08"), ("2027-12-03", "2027-12-06"),
+            ],
+            "green": [
+                ("2027-04-02", "2027-04-05"), ("2027-04-30", "2027-05-03"),
+                ("2027-05-28", "2027-05-31"), ("2027-06-25", "2027-06-28"),
+                ("2027-07-23", "2027-07-26"), ("2027-08-20", "2027-08-23"),
+                ("2027-09-17", "2027-09-20"), ("2027-10-15", "2027-10-18"),
+                ("2027-11-12", "2027-11-15"), ("2027-12-10", "2027-12-13"),
             ],
         }.items():
             audited.extend((start, end, groups[group]) for start, end in windows)
