@@ -1434,6 +1434,31 @@ class ScheduleExceptionsTest(unittest.TestCase):
                     self.assertEqual({slugify(street) for street in selected}, set(feed["changes"][0]["street_slugs"]))
 
 
+class DecemberBioScheduleTest(unittest.TestCase):
+    def test_december_2026_matches_municipal_calendars_for_every_street(self):
+        # Brown markers in resources/2026/litovel_kalendar_svozu_2026_*.pdf:
+        # local parts on Monday 7th or Thursday 10th; Litovel on 9th/10th.
+        streets = all_streets["Litovel"] + mistni_casti
+        generator = calendar_generator.WasteCollectionCalendarGenerator(
+            lokace_svozu_smes, lokace_svozu_plast, lokace_svozu_papir,
+            lokace_svozu_bio, streets, datetime(2026, 12, 1),
+            datetime(2027, 1, 1), exceptions=load_svoz_exceptions(),
+        )
+        thursday_parts = {"Březové", "Rozvadovice", "Tři Dvory"}
+        for street in streets:
+            expected_day = (
+                10 if street in thursday_parts else 7
+            ) if street in mistni_casti else (
+                10 if street in litovel_lokace_bio_0 else 9
+            )
+            with self.subTest(street=street):
+                self.assertEqual(
+                    [datetime(2026, 12, expected_day)],
+                    [event.date for event in generator.get_events_for_street(street)
+                     if event.waste_type == WasteType.BIO],
+                )
+
+
 class SvozExceptionsTest(unittest.TestCase):
     @contextmanager
     def _write_exception_file(self, data):

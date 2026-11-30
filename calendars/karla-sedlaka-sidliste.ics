@@ -2195,6 +2195,17 @@ LOCATION:Karla Sedláka - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Karla Sedláka - sídliště
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20250101T000000Z
+UID:karla-sedlaka-sidliste-bio-2026-12-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Karla Sedláka - sídliště\, Lito
+ vel
+LOCATION:Karla Sedláka - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Karla Sedláka - sídliště
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211

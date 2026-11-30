@@ -1563,6 +1563,16 @@ LOCATION:Novosady - rodinné domy\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Novosady - rodinné domy
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20250101T000000Z
+UID:novosady-rodinne-domy-bio-2026-12-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Novosady - rodinné domy\, Litovel
+LOCATION:Novosady - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Novosady - rodinné domy
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
