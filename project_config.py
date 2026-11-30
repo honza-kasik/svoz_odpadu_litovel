@@ -31,7 +31,8 @@ class ProjectConfig:
 
     @property
     def date_end(self) -> datetime:
-        return datetime(max(self.calendar_years), 12, 31)
+        # Generators use an exclusive end; include December 31 of the final year.
+        return datetime(max(self.calendar_years) + 1, 1, 1)
 
 
 def load_project_config(path: str | Path = DEFAULT_CONFIG_PATH) -> ProjectConfig:

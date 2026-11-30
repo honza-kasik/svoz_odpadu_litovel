@@ -23,7 +23,7 @@ from bio_containers import (
 )
 from bio_disposal import load_bio_disposal_source
 from PIL import Image
-from generator_svozu_odpadu import date_end, date_start, generate_release_data
+from generator_svozu_odpadu import create_regular_schedule, date_end, date_start, generate_release_data
 from lokace_svozu import (
     CollectionEvent,
     LokaceSvozu,
@@ -242,10 +242,14 @@ class BioContainersTest(unittest.TestCase):
 
     def test_rollover_guard_rejects_stale_active_year(self):
         with self.assertRaisesRegex(ValueError, "waste active year 2026 is stale"):
-            validate_rollover(project_config, date(2027, 1, 1))
+            validate_rollover(
+                replace(project_config, target_year=2026, waste_active_year=2026, calendar_years=(2025, 2026)),
+                date(2027, 1, 1),
+            )
 
     def test_bio_year_notice_is_hidden_when_years_match(self):
-        self.assertEqual("", build_bio_year_notice(project_config.bio_active_year))
+        with patch("site_builder.project_config", SimpleNamespace(target_year=2026)):
+            self.assertEqual("", build_bio_year_notice(2026))
 
     def test_bio_year_notice_explains_unpublished_next_year(self):
         with patch(
@@ -269,8 +273,8 @@ class BioContainersTest(unittest.TestCase):
         validate_rollover(decoupled, date(2027, 1, 1))
 
     def test_unsupported_regular_schedule_year_fails_closed(self):
-        with self.assertRaisesRegex(ValueError, r"not audited for \[2027\]"):
-            validate_regular_schedule_years([2026, 2027])
+        with self.assertRaisesRegex(ValueError, r"not audited for \[2028\]"):
+            validate_regular_schedule_years([2027, 2028])
 
     def test_real_schedule_loads_and_expands_windows(self):
         schedule = load_bio_schedule(BIO_2026_PATH)
@@ -1104,8 +1108,9 @@ class CollectionChangesFeedTest(unittest.TestCase):
     def test_feed_matches_canonical_calendars_and_public_exception_data(self):
         payload = load_collection_changes(Path("collection_changes.json"), Path("calendars"))
         self.assertEqual(len(all_streets["Litovel"] + mistni_casti), len(payload["calendars"]))
-        self.assertEqual(len(load_svoz_exceptions()), len(payload["changes"]))
-        self.assertEqual(payload["changes"], [change_record(item) for item in sorted(load_svoz_exceptions(), key=lambda item: item.id)])
+        generator, _ = create_regular_schedule()
+        self.assertEqual(len(generator.applied_exceptions), len(payload["changes"]))
+        self.assertEqual(payload["changes"], [change_record(item) for item in generator.applied_exceptions])
 
     def test_feed_is_deterministic_and_calendar_mismatch_is_rejected(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -1432,6 +1437,49 @@ class ScheduleExceptionsTest(unittest.TestCase):
                     self.assertEqual(1, len(feed["changes"]))
                     self.assertEqual(record["id"], feed["changes"][0]["id"])
                     self.assertEqual({slugify(street) for street in selected}, set(feed["changes"][0]["street_slugs"]))
+
+
+class Schedule2027Test(unittest.TestCase):
+    def setUp(self):
+        self.streets = all_streets["Litovel"] + mistni_casti
+        self.generator = calendar_generator.WasteCollectionCalendarGenerator(
+            lokace_svozu_smes, lokace_svozu_plast, lokace_svozu_papir,
+            lokace_svozu_bio, self.streets, date_start, date_end,
+            exceptions=load_svoz_exceptions(),
+        )
+
+    def test_assumed_winter_bio_for_every_location(self):
+        for street in self.streets:
+            if street in {"Březové", "Rozvadovice", "Tři Dvory"} or street in litovel_lokace_bio_0:
+                expected = ["2027-01-28", "2027-02-25", "2027-12-02", "2027-12-16"]
+            elif street in mistni_casti:
+                expected = ["2027-01-25", "2027-02-22", "2027-12-13"]
+            else:
+                expected = ["2027-01-27", "2027-02-24", "2027-12-01", "2027-12-15"]
+            events = [event for event in self.generator.get_events_for_street(street)
+                      if event.date.year == 2027]
+            with self.subTest(street=street):
+                self.assertEqual(expected, [
+                    event.date.date().isoformat() for event in events
+                    if event.waste_type == WasteType.BIO and event.date.month in (1, 2, 12)
+                ])
+                self.assertTrue(all(not event.is_override for event in events))
+
+    def test_public_calendar_contains_only_2026_and_2027(self):
+        self.assertEqual((2026, 2027), project_config.calendar_years)
+        self.assertEqual(
+            {2026, 2027},
+            {event.date.year for street in self.streets
+             for event in self.generator.get_events_for_street(street)},
+        )
+
+    def test_exports_include_regular_collection_on_last_day_of_2027(self):
+        self.assertIn(
+            (datetime(2027, 12, 31), WasteType.PAPIR),
+            [(event.date, event.waste_type)
+             for event in self.generator.get_events_for_street("Savín")],
+        )
+        self.assertEqual(datetime(2028, 1, 1), project_config.date_end)
 
 
 class DecemberBioScheduleTest(unittest.TestCase):
@@ -1950,8 +1998,8 @@ class IcsExceptionMetadataTest(unittest.TestCase):
             lokace_svozu_papir,
             lokace_svozu_bio,
             streets,
-            date_start,
-            date_end,
+            datetime(2025, 1, 1),
+            datetime(2026, 1, 1),
             exceptions=load_svoz_exceptions(),
         )
         _, events = self._calendar_events(generator, "Dukelská")

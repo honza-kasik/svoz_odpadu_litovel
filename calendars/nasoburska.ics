@@ -9,760 +9,6 @@ X-WR-CALNAME:Svoz odpadu – Nasobůrská (Litovel)
 X-WR-TIMEZONE:Europe/Prague
 BEGIN:VEVENT
 SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250106
-DTEND;VALUE=DATE:20250107
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-01-06@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250109
-DTEND;VALUE=DATE:20250110
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-01-09@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250120
-DTEND;VALUE=DATE:20250121
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-01-20@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250123
-DTEND;VALUE=DATE:20250124
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-01-23@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250129
-DTEND;VALUE=DATE:20250130
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-01-29@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250203
-DTEND;VALUE=DATE:20250204
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-02-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250206
-DTEND;VALUE=DATE:20250207
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-02-06@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250217
-DTEND;VALUE=DATE:20250218
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-02-17@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250220
-DTEND;VALUE=DATE:20250221
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-02-20@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250226
-DTEND;VALUE=DATE:20250227
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-02-26@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250303
-DTEND;VALUE=DATE:20250304
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-03-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250306
-DTEND;VALUE=DATE:20250307
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-03-06@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250312
-DTEND;VALUE=DATE:20250313
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-03-12@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250317
-DTEND;VALUE=DATE:20250318
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-03-17@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250320
-DTEND;VALUE=DATE:20250321
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-03-20@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250326
-DTEND;VALUE=DATE:20250327
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-03-26@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250331
-DTEND;VALUE=DATE:20250401
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-03-31@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250403
-DTEND;VALUE=DATE:20250404
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-04-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250409
-DTEND;VALUE=DATE:20250410
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-04-09@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250414
-DTEND;VALUE=DATE:20250415
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-04-14@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250417
-DTEND;VALUE=DATE:20250418
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-04-17@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250423
-DTEND;VALUE=DATE:20250424
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-04-23@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250428
-DTEND;VALUE=DATE:20250429
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-04-28@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250501
-DTEND;VALUE=DATE:20250502
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-05-01@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250507
-DTEND;VALUE=DATE:20250508
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-05-07@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Změna: Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250513
-DTEND;VALUE=DATE:20250514
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-05-13@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel\nTermín přes
- unut z 12. 5. 2025 na 13. 5. 2025.
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-URL:https://svoz.litovle.cz/ulice/nasoburska/
-X-SVOZ-EXCEPTION-ID:2025-05-12-papir-litovel-posun-2025-05-13
-X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20250512
-X-SVOZ-SOURCE-TITLE:Změny ve svozu odpadu v měsíci květnu
-X-SVOZ-SOURCE-URL:https://www.litovel.eu/cs/urad/uredni-deska/aktualni-inf
- ormace/zmeny-ve-svozu-odpadu-v-mesici-kvetnu.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250515
-DTEND;VALUE=DATE:20250516
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-05-15@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250521
-DTEND;VALUE=DATE:20250522
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-05-21@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Změna: Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250527
-DTEND;VALUE=DATE:20250528
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-05-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel\nTermín přesu
- nut z 26. 5. 2025 na 27. 5. 2025.
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-URL:https://svoz.litovle.cz/ulice/nasoburska/
-X-SVOZ-EXCEPTION-ID:2025-05-26-plast-litovel-skupina-1-posun-2025-05-27
-X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20250526
-X-SVOZ-SOURCE-TITLE:Změna ve svozu odpadu
-X-SVOZ-SOURCE-URL:https://www.litovel.eu/cs/urad/uredni-deska/aktualni-inf
- ormace/zmena-ve-svozu-odpadu.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250529
-DTEND;VALUE=DATE:20250530
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-05-29@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250604
-DTEND;VALUE=DATE:20250605
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-06-04@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250609
-DTEND;VALUE=DATE:20250610
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-06-09@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250612
-DTEND;VALUE=DATE:20250613
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-06-12@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250618
-DTEND;VALUE=DATE:20250619
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-06-18@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250623
-DTEND;VALUE=DATE:20250624
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-06-23@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250626
-DTEND;VALUE=DATE:20250627
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-06-26@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250702
-DTEND;VALUE=DATE:20250703
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-07-02@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250707
-DTEND;VALUE=DATE:20250708
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-07-07@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250710
-DTEND;VALUE=DATE:20250711
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-07-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250716
-DTEND;VALUE=DATE:20250717
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-07-16@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250721
-DTEND;VALUE=DATE:20250722
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-07-21@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250724
-DTEND;VALUE=DATE:20250725
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-07-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250730
-DTEND;VALUE=DATE:20250731
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-07-30@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250804
-DTEND;VALUE=DATE:20250805
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-08-04@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250807
-DTEND;VALUE=DATE:20250808
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-08-07@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250813
-DTEND;VALUE=DATE:20250814
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-08-13@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250818
-DTEND;VALUE=DATE:20250819
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-08-18@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250821
-DTEND;VALUE=DATE:20250822
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-08-21@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250827
-DTEND;VALUE=DATE:20250828
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-08-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250901
-DTEND;VALUE=DATE:20250902
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-09-01@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250904
-DTEND;VALUE=DATE:20250905
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-09-04@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250910
-DTEND;VALUE=DATE:20250911
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-09-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250915
-DTEND;VALUE=DATE:20250916
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-09-15@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250918
-DTEND;VALUE=DATE:20250919
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-09-18@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250924
-DTEND;VALUE=DATE:20250925
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-09-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20250929
-DTEND;VALUE=DATE:20250930
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-09-29@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251002
-DTEND;VALUE=DATE:20251003
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-10-02@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251008
-DTEND;VALUE=DATE:20251009
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-10-08@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251013
-DTEND;VALUE=DATE:20251014
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-10-13@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251016
-DTEND;VALUE=DATE:20251017
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-10-16@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251022
-DTEND;VALUE=DATE:20251023
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-10-22@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251027
-DTEND;VALUE=DATE:20251028
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-10-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251030
-DTEND;VALUE=DATE:20251031
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-10-30@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251105
-DTEND;VALUE=DATE:20251106
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-11-05@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251110
-DTEND;VALUE=DATE:20251111
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-11-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251113
-DTEND;VALUE=DATE:20251114
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-11-13@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251119
-DTEND;VALUE=DATE:20251120
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-11-19@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251124
-DTEND;VALUE=DATE:20251125
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-11-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251127
-DTEND;VALUE=DATE:20251128
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-11-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251203
-DTEND;VALUE=DATE:20251204
-DTSTAMP:20250101T000000Z
-UID:nasoburska-bio-2025-12-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251208
-DTEND;VALUE=DATE:20251209
-DTSTAMP:20250101T000000Z
-UID:nasoburska-plastics-2025-12-08@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251211
-DTEND;VALUE=DATE:20251212
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-12-11@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251222
-DTEND;VALUE=DATE:20251223
-DTSTAMP:20250101T000000Z
-UID:nasoburska-paper-2025-12-22@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Nasobůrská
-DTSTART;VALUE=DATE:20251225
-DTEND;VALUE=DATE:20251226
-DTSTAMP:20250101T000000Z
-UID:nasoburska-generic-2025-12-25@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
-LOCATION:Nasobůrská\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Nasobůrská
 DTSTART;VALUE=DATE:20260105
 DTEND;VALUE=DATE:20260106
 DTSTAMP:20250101T000000Z
@@ -1547,6 +793,756 @@ DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 DTSTAMP:20250101T000000Z
 UID:nasoburska-generic-2026-12-24@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-01-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-01-14@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-01-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-01-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-01-28@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-02-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-02-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-02-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-02-24@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-02-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-03-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-03-10@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-03-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-03-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-03-24@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-03-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-04-05@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-04-07@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-04-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-04-19@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-04-21@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-04-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-05-03@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-05-05@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-05-06@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-05-17@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-05-19@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-05-20@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-05-31@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-06-02@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-06-03@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-06-14@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-06-16@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-06-17@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-06-28@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-06-30@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-07-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-07-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-07-14@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-07-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-07-26@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-07-28@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-07-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-08-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-08-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-08-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-08-23@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-08-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-08-26@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-09-06@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-09-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-09-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-09-20@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-09-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-09-23@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-10-04@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-10-06@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-10-07@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-10-18@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-10-20@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-10-21@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-11-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-11-03@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-11-04@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-11-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-11-17@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-11-18@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-11-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-12-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-12-02@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+DTSTAMP:20250101T000000Z
+UID:nasoburska-plastics-2027-12-13@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+DTSTAMP:20250101T000000Z
+UID:nasoburska-bio-2027-12-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-12-16@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+DTSTAMP:20250101T000000Z
+UID:nasoburska-paper-2027-12-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Nasobůrská\, Litovel
+LOCATION:Nasobůrská\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Nasobůrská
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+DTSTAMP:20250101T000000Z
+UID:nasoburska-generic-2027-12-30@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Nasobůrská\, Litovel
 LOCATION:Nasobůrská\, Litovel
 TRANSP:TRANSPARENT

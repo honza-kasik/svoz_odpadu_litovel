@@ -8,11 +8,13 @@ from streets import *
 from utils import date_range
 
 
-REGULAR_SCHEDULE_YEARS = {2025, 2026}
+REGULAR_SCHEDULE_YEARS = {2025, 2026, 2027}
 BIO_COLLECTION_WEEK_RULES = {
     2025: {"parity": "odd", "excluded_weeks": {1, 3, 7, 51, 53}},
     # Municipal calendars mark December 7/9/10 (week 50) as the final BIO round.
     2026: {"parity": "even", "excluded_weeks": {1, 2, 6, 52}},
+    # 2027 branch assumption: same ISO weeks as 2026; verify against municipal PDFs before merge.
+    2027: {"parity": "even", "excluded_weeks": {1, 2, 6, 52}},
 }
 
 
