@@ -1580,6 +1580,16 @@ LOCATION:Staroměstské náměstí\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Staroměstské náměstí
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20250101T000000Z
+UID:staromestske-namesti-bio-2026-12-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Staroměstské náměstí\, Litovel
+LOCATION:Staroměstské náměstí\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Staroměstské náměstí
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218

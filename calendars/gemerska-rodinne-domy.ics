@@ -1563,6 +1563,16 @@ LOCATION:Gemerská - rodinné domy\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Gemerská - rodinné domy
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20250101T000000Z
+UID:gemerska-rodinne-domy-bio-2026-12-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Gemerská - rodinné domy\, Litovel
+LOCATION:Gemerská - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Gemerská - rodinné domy
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216

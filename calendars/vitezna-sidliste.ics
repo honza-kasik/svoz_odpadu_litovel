@@ -2130,6 +2130,16 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2026-12-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
