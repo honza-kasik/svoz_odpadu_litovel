@@ -80,6 +80,12 @@ LOCATION_GROUPS = {
     ),
 }
 
+# Historical announcements retain the route membership of their calendar.
+LOCATION_GROUPS_BEFORE_2027 = {
+    name: tuple(street for street in locations if street != "Strouhalova")
+    for name, locations in LOCATION_GROUPS.items()
+}
+
 
 @dataclass(frozen=True)
 class SvozExceptionSource:
@@ -117,11 +123,13 @@ class SvozException:
     def resolved_locations(self) -> tuple[str, ...]:
         """Return the authoritative targets shared by schedules and presentation.
 
-        A named group uses its current membership. The historical snapshot is
-        source context and never selects which locations receive the change.
+        A named group uses the route membership for its calendar year.
+        Snapshots remain source context.
         """
         if self.affected_location_group is not None:
-            return LOCATION_GROUPS[self.affected_location_group]
+            event_date = self.new_date or self.date or self.original_date
+            groups = LOCATION_GROUPS_BEFORE_2027 if event_date and event_date.year < 2027 else LOCATION_GROUPS
+            return groups[self.affected_location_group]
         return self.affected_locations
 
 

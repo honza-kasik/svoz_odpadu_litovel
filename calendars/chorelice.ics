@@ -8,784 +8,6 @@ X-WR-CALDESC:Aktuální harmonogram svozu odpadu. Aktualizováno dle ofici
 X-WR-CALNAME:Svoz odpadu – Chořelice (Litovel)
 X-WR-TIMEZONE:Europe/Prague
 BEGIN:VEVENT
-SUMMARY:Změna: Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250102
-DTEND;VALUE=DATE:20250103
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-01-02@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel\nTermín přes
- unut z 30. 12. 2024 na 2. 1. 2025.
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-URL:https://svoz.litovle.cz/ulice/chorelice/
-X-SVOZ-EXCEPTION-ID:2024-12-30-bio-mistni-casti-posun-2025-01-02
-X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20241230
-X-SVOZ-SOURCE-TITLE:Změna svozu bioodpadu v místních částech z 30. 12
- . na 2. 1.
-X-SVOZ-SOURCE-URL:https://www.litovel.eu/cs/urad/uredni-deska/aktualni-inf
- ormace/zmena-svozu-bioodpadu-v-mistnich-castech-z-30-12-na-2-1.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20250113
-DTEND;VALUE=DATE:20250114
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-01-13@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250113
-DTEND;VALUE=DATE:20250114
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-01-13@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250127
-DTEND;VALUE=DATE:20250128
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-01-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20250127
-DTEND;VALUE=DATE:20250128
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-01-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250127
-DTEND;VALUE=DATE:20250128
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-01-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20250210
-DTEND;VALUE=DATE:20250211
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-02-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250210
-DTEND;VALUE=DATE:20250211
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-02-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250224
-DTEND;VALUE=DATE:20250225
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-02-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20250224
-DTEND;VALUE=DATE:20250225
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-02-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250224
-DTEND;VALUE=DATE:20250225
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-02-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250310
-DTEND;VALUE=DATE:20250311
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-03-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20250310
-DTEND;VALUE=DATE:20250311
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-03-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250310
-DTEND;VALUE=DATE:20250311
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-03-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250324
-DTEND;VALUE=DATE:20250325
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-03-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20250324
-DTEND;VALUE=DATE:20250325
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-03-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250324
-DTEND;VALUE=DATE:20250325
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-03-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250407
-DTEND;VALUE=DATE:20250408
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-04-07@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20250407
-DTEND;VALUE=DATE:20250408
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-04-07@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250407
-DTEND;VALUE=DATE:20250408
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-04-07@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250421
-DTEND;VALUE=DATE:20250422
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-04-21@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Změna: Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20250424
-DTEND;VALUE=DATE:20250425
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-04-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel\nTermín přesun
- ut z 21. 4. 2025 na 24. 4. 2025.
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-URL:https://svoz.litovle.cz/ulice/chorelice/
-X-SVOZ-EXCEPTION-ID:2025-04-21-papir-mistni-casti-posun-2025-04-24
-X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20250421
-X-SVOZ-SOURCE-TITLE:Změny svozu odpadu během Velikonoc
-X-SVOZ-SOURCE-URL:https://www.litovel.eu/cs/urad/uredni-deska/aktualni-inf
- ormace/zmeny-svozu-odpadu-behem-velikonoc.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Změna: Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250425
-DTEND;VALUE=DATE:20250426
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-04-25@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel\nTermín přes
- unut z 21. 4. 2025 na 25. 4. 2025.
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-URL:https://svoz.litovle.cz/ulice/chorelice/
-X-SVOZ-EXCEPTION-ID:2025-04-21-bio-mistni-casti-posun-2025-04-25
-X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20250421
-X-SVOZ-SOURCE-TITLE:Změny svozu odpadu během Velikonoc
-X-SVOZ-SOURCE-URL:https://www.litovel.eu/cs/urad/uredni-deska/aktualni-inf
- ormace/zmeny-svozu-odpadu-behem-velikonoc.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250505
-DTEND;VALUE=DATE:20250506
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-05-05@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20250505
-DTEND;VALUE=DATE:20250506
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-05-05@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250505
-DTEND;VALUE=DATE:20250506
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-05-05@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250519
-DTEND;VALUE=DATE:20250520
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-05-19@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20250519
-DTEND;VALUE=DATE:20250520
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-05-19@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250519
-DTEND;VALUE=DATE:20250520
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-05-19@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250602
-DTEND;VALUE=DATE:20250603
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-06-02@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20250602
-DTEND;VALUE=DATE:20250603
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-06-02@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250602
-DTEND;VALUE=DATE:20250603
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-06-02@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250616
-DTEND;VALUE=DATE:20250617
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-06-16@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20250616
-DTEND;VALUE=DATE:20250617
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-06-16@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250616
-DTEND;VALUE=DATE:20250617
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-06-16@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250630
-DTEND;VALUE=DATE:20250701
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-06-30@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20250630
-DTEND;VALUE=DATE:20250701
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-06-30@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250630
-DTEND;VALUE=DATE:20250701
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-06-30@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250714
-DTEND;VALUE=DATE:20250715
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-07-14@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20250714
-DTEND;VALUE=DATE:20250715
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-07-14@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250714
-DTEND;VALUE=DATE:20250715
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-07-14@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250728
-DTEND;VALUE=DATE:20250729
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-07-28@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20250728
-DTEND;VALUE=DATE:20250729
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-07-28@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250728
-DTEND;VALUE=DATE:20250729
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-07-28@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250811
-DTEND;VALUE=DATE:20250812
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-08-11@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20250811
-DTEND;VALUE=DATE:20250812
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-08-11@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250811
-DTEND;VALUE=DATE:20250812
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-08-11@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250825
-DTEND;VALUE=DATE:20250826
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-08-25@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20250825
-DTEND;VALUE=DATE:20250826
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-08-25@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250825
-DTEND;VALUE=DATE:20250826
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-08-25@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250908
-DTEND;VALUE=DATE:20250909
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-09-08@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20250908
-DTEND;VALUE=DATE:20250909
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-09-08@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250908
-DTEND;VALUE=DATE:20250909
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-09-08@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250922
-DTEND;VALUE=DATE:20250923
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-09-22@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20250922
-DTEND;VALUE=DATE:20250923
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-09-22@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20250922
-DTEND;VALUE=DATE:20250923
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-09-22@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251006
-DTEND;VALUE=DATE:20251007
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-10-06@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20251006
-DTEND;VALUE=DATE:20251007
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-10-06@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251006
-DTEND;VALUE=DATE:20251007
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-10-06@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251020
-DTEND;VALUE=DATE:20251021
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-10-20@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20251020
-DTEND;VALUE=DATE:20251021
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-10-20@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251020
-DTEND;VALUE=DATE:20251021
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-10-20@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251103
-DTEND;VALUE=DATE:20251104
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-11-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20251103
-DTEND;VALUE=DATE:20251104
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-11-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251103
-DTEND;VALUE=DATE:20251104
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-11-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251117
-DTEND;VALUE=DATE:20251118
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-11-17@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251117
-DTEND;VALUE=DATE:20251118
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-11-17@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Změna: Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20251120
-DTEND;VALUE=DATE:20251121
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-11-20@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel\nTermín přesunu
- t z 17. 11. 2025 na 20. 11. 2025.
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-URL:https://svoz.litovle.cz/ulice/chorelice/
-X-SVOZ-EXCEPTION-ID:2025-11-17-plast-mistni-casti-posun-2025-11-20
-X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20251117
-X-SVOZ-SOURCE-URL:https://www.facebook.com/litovel.eu/posts/pfbid02qBuwZJE
- RREtkX7ZMeEmobrmRJLbSXmoqLWbAs7DSuNqN8Q72sDggJxGmGAr7iq46l
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251201
-DTEND;VALUE=DATE:20251202
-DTSTAMP:20250101T000000Z
-UID:chorelice-bio-2025-12-01@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20251201
-DTEND;VALUE=DATE:20251202
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-12-01@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251201
-DTEND;VALUE=DATE:20251202
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-12-01@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Chořelice
-DTSTART;VALUE=DATE:20251215
-DTEND;VALUE=DATE:20251216
-DTSTAMP:20250101T000000Z
-UID:chorelice-plastics-2025-12-15@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251215
-DTEND;VALUE=DATE:20251216
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-12-15@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Chořelice
-DTSTART;VALUE=DATE:20251229
-DTEND;VALUE=DATE:20251230
-DTSTAMP:20250101T000000Z
-UID:chorelice-paper-2025-12-29@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Chořelice
-DTSTART;VALUE=DATE:20251229
-DTEND;VALUE=DATE:20251230
-DTSTAMP:20250101T000000Z
-UID:chorelice-generic-2025-12-29@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
-LOCATION:Chořelice\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Plast svoz – Chořelice
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
@@ -1547,6 +769,746 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 DTSTAMP:20250101T000000Z
 UID:chorelice-generic-2026-12-28@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-01-04@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-01-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-01-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-01-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-02-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-02-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-02-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-02-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-02-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-03-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-03-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-03-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-03-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-03-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-03-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-03-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-03-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-03-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-04-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-04-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-04-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-04-26@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-04-26@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-04-26@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-05-10@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-05-10@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-05-10@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-05-24@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-05-24@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-05-24@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-06-07@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-06-07@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-06-07@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-06-21@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-06-21@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-06-21@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-07-05@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-07-05@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-07-05@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-07-19@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-07-19@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-07-19@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-08-02@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-08-02@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-08-02@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-08-16@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-08-16@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-08-16@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-08-30@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-08-30@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-08-30@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-09-13@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-09-13@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-09-13@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-09-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-09-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-09-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-10-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-10-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-10-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-10-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-10-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-10-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-11-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-11-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-11-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-11-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-11-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-11-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+DTSTAMP:20250101T000000Z
+UID:chorelice-bio-2027-12-06@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Chořelice
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+DTSTAMP:20250101T000000Z
+UID:chorelice-paper-2027-12-06@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-12-06@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Chořelice
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+DTSTAMP:20250101T000000Z
+UID:chorelice-plastics-2027-12-20@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Chořelice\, Litovel
+LOCATION:Chořelice\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Chořelice
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+DTSTAMP:20250101T000000Z
+UID:chorelice-generic-2027-12-20@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Chořelice\, Litovel
 LOCATION:Chořelice\, Litovel
 TRANSP:TRANSPARENT

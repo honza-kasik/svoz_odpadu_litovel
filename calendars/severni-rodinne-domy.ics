@@ -9,786 +9,6 @@ X-WR-CALNAME:Svoz odpadu – Severní - rodinné domy (Litovel)
 X-WR-TIMEZONE:Europe/Prague
 BEGIN:VEVENT
 SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250106
-DTEND;VALUE=DATE:20250107
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-01-06@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250114
-DTEND;VALUE=DATE:20250115
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-01-14@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250120
-DTEND;VALUE=DATE:20250121
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-01-20@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250128
-DTEND;VALUE=DATE:20250129
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-01-28@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250129
-DTEND;VALUE=DATE:20250130
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-01-29@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250203
-DTEND;VALUE=DATE:20250204
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-02-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250211
-DTEND;VALUE=DATE:20250212
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-02-11@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250217
-DTEND;VALUE=DATE:20250218
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-02-17@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250225
-DTEND;VALUE=DATE:20250226
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-02-25@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250226
-DTEND;VALUE=DATE:20250227
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-02-26@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250303
-DTEND;VALUE=DATE:20250304
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-03-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250311
-DTEND;VALUE=DATE:20250312
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-03-11@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250312
-DTEND;VALUE=DATE:20250313
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-03-12@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250317
-DTEND;VALUE=DATE:20250318
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-03-17@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250325
-DTEND;VALUE=DATE:20250326
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-03-25@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250326
-DTEND;VALUE=DATE:20250327
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-03-26@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250331
-DTEND;VALUE=DATE:20250401
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-03-31@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250408
-DTEND;VALUE=DATE:20250409
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-04-08@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250409
-DTEND;VALUE=DATE:20250410
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-04-09@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250414
-DTEND;VALUE=DATE:20250415
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-04-14@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250422
-DTEND;VALUE=DATE:20250423
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-04-22@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250423
-DTEND;VALUE=DATE:20250424
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-04-23@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250428
-DTEND;VALUE=DATE:20250429
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-04-28@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250506
-DTEND;VALUE=DATE:20250507
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-05-06@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250507
-DTEND;VALUE=DATE:20250508
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-05-07@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Změna: Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250513
-DTEND;VALUE=DATE:20250514
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-05-13@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel\nT
- ermín přesunut z 12. 5. 2025 na 13. 5. 2025.
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-URL:https://svoz.litovle.cz/ulice/severni-rodinne-domy/
-X-SVOZ-EXCEPTION-ID:2025-05-12-papir-litovel-posun-2025-05-13
-X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20250512
-X-SVOZ-SOURCE-TITLE:Změny ve svozu odpadu v měsíci květnu
-X-SVOZ-SOURCE-URL:https://www.litovel.eu/cs/urad/uredni-deska/aktualni-inf
- ormace/zmeny-ve-svozu-odpadu-v-mesici-kvetnu.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250520
-DTEND;VALUE=DATE:20250521
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-05-20@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250521
-DTEND;VALUE=DATE:20250522
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-05-21@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Změna: Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250527
-DTEND;VALUE=DATE:20250528
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-05-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel\nTe
- rmín přesunut z 26. 5. 2025 na 27. 5. 2025.
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-URL:https://svoz.litovle.cz/ulice/severni-rodinne-domy/
-X-SVOZ-EXCEPTION-ID:2025-05-26-plast-litovel-skupina-1-posun-2025-05-27
-X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20250526
-X-SVOZ-SOURCE-TITLE:Změna ve svozu odpadu
-X-SVOZ-SOURCE-URL:https://www.litovel.eu/cs/urad/uredni-deska/aktualni-inf
- ormace/zmena-ve-svozu-odpadu.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250603
-DTEND;VALUE=DATE:20250604
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-06-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250604
-DTEND;VALUE=DATE:20250605
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-06-04@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250609
-DTEND;VALUE=DATE:20250610
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-06-09@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250617
-DTEND;VALUE=DATE:20250618
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-06-17@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250618
-DTEND;VALUE=DATE:20250619
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-06-18@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250623
-DTEND;VALUE=DATE:20250624
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-06-23@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250701
-DTEND;VALUE=DATE:20250702
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-07-01@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250702
-DTEND;VALUE=DATE:20250703
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-07-02@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250707
-DTEND;VALUE=DATE:20250708
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-07-07@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250715
-DTEND;VALUE=DATE:20250716
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-07-15@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250716
-DTEND;VALUE=DATE:20250717
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-07-16@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250721
-DTEND;VALUE=DATE:20250722
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-07-21@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250729
-DTEND;VALUE=DATE:20250730
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-07-29@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250730
-DTEND;VALUE=DATE:20250731
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-07-30@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250804
-DTEND;VALUE=DATE:20250805
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-08-04@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250812
-DTEND;VALUE=DATE:20250813
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-08-12@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250813
-DTEND;VALUE=DATE:20250814
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-08-13@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250818
-DTEND;VALUE=DATE:20250819
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-08-18@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250826
-DTEND;VALUE=DATE:20250827
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-08-26@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250827
-DTEND;VALUE=DATE:20250828
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-08-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250901
-DTEND;VALUE=DATE:20250902
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-09-01@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250909
-DTEND;VALUE=DATE:20250910
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-09-09@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250910
-DTEND;VALUE=DATE:20250911
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-09-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250915
-DTEND;VALUE=DATE:20250916
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-09-15@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250923
-DTEND;VALUE=DATE:20250924
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-09-23@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250924
-DTEND;VALUE=DATE:20250925
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-09-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20250929
-DTEND;VALUE=DATE:20250930
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-09-29@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251007
-DTEND;VALUE=DATE:20251008
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-10-07@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251008
-DTEND;VALUE=DATE:20251009
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-10-08@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251013
-DTEND;VALUE=DATE:20251014
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-10-13@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251021
-DTEND;VALUE=DATE:20251022
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-10-21@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251022
-DTEND;VALUE=DATE:20251023
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-10-22@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251027
-DTEND;VALUE=DATE:20251028
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-10-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251104
-DTEND;VALUE=DATE:20251105
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-11-04@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251105
-DTEND;VALUE=DATE:20251106
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-11-05@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251110
-DTEND;VALUE=DATE:20251111
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-11-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251118
-DTEND;VALUE=DATE:20251119
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-11-18@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251119
-DTEND;VALUE=DATE:20251120
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-11-19@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251124
-DTEND;VALUE=DATE:20251125
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-11-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251202
-DTEND;VALUE=DATE:20251203
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-12-02@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251203
-DTEND;VALUE=DATE:20251204
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-bio-2025-12-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251208
-DTEND;VALUE=DATE:20251209
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-plastics-2025-12-08@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251216
-DTEND;VALUE=DATE:20251217
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-12-16@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Papír svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251222
-DTEND;VALUE=DATE:20251223
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-paper-2025-12-22@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Směsný odpad svoz – Severní - rodinné domy
-DTSTART;VALUE=DATE:20251230
-DTEND;VALUE=DATE:20251231
-DTSTAMP:20250101T000000Z
-UID:severni-rodinne-domy-generic-2025-12-30@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
- tovel
-LOCATION:Severní - rodinné domy\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Plast svoz – Severní - rodinné domy
 DTSTART;VALUE=DATE:20260105
 DTEND;VALUE=DATE:20260106
 DTSTAMP:20250101T000000Z
@@ -1601,6 +821,782 @@ DTSTAMP:20250101T000000Z
 UID:severni-rodinne-domy-generic-2026-12-29@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
  tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-01-05@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-01-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-01-19@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-01-20@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-01-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-02-02@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-02-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-02-16@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-02-17@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-02-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-03-02@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-03-03@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-03-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-03-16@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-03-17@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-03-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-03-30@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-03-31@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-04-05@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-04-13@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-04-14@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-04-19@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-04-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-04-28@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-05-03@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-05-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-05-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-05-17@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-05-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-05-26@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-05-31@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-06-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-06-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-06-14@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-06-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-06-23@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-06-28@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-07-06@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-07-07@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-07-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-07-20@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-07-21@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-07-26@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-08-03@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-08-04@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-08-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-08-17@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-08-18@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-08-23@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-08-31@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-09-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-09-06@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-09-14@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-09-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-09-20@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-09-28@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-09-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-10-04@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-10-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-10-13@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-10-18@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-10-26@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-10-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-11-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-11-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-11-10@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-11-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-11-23@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-11-24@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-11-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-12-07@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-bio-2027-12-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-plastics-2027-12-13@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Severní - rodinné domy\, Litovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-generic-2027-12-21@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Severní - rodinné domy\, Li
+ tovel
+LOCATION:Severní - rodinné domy\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Severní - rodinné domy
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+DTSTAMP:20250101T000000Z
+UID:severni-rodinne-domy-paper-2027-12-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Severní - rodinné domy\, Litovel
 LOCATION:Severní - rodinné domy\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "year": 2026,
+  "year": 2027,
   "sources": [
     {
       "id": "bio-litovel",
-      "title": "Kalendář svozů bio odpadů 2026",
-      "file": "/resources/2026/kalendar_svozu_bioodpadu_2026.pdf"
+      "title": "Kalendář svozů bio odpadů 2027",
+      "file": "/resources/2027/kalendar_svozu_bioodpadu_2027_5236233-cs.pdf"
     },
     {
       "id": "bio-uncovice",
-      "title": "BIO odpad Unčovice 2026",
-      "file": "/resources/2026/svoz_bio_uncovice_kontejnery_2026.pdf"
+      "title": "BIO odpad Unčovice 2027",
+      "file": "/resources/2027/svoz_bio_uncovice_kontejnery_2027_5236232-cs.pdf"
     }
   ],
   "sites": [
@@ -259,1473 +259,1473 @@
   ],
   "placements": [
     {
-      "id": "bio-2026-03-13--litovel-pavlinka",
+      "id": "bio-2027-03-12--litovel-pavlinka",
       "site_id": "litovel-pavlinka",
-      "date_from": "2026-03-13",
-      "date_through": "2026-03-16",
+      "date_from": "2027-03-12",
+      "date_through": "2027-03-15",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-13--rozvadovice",
+      "id": "bio-2027-03-12--rozvadovice",
       "site_id": "rozvadovice",
-      "date_from": "2026-03-13",
-      "date_through": "2026-03-16",
+      "date_from": "2027-03-12",
+      "date_through": "2027-03-15",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-13--tri-dvory",
+      "id": "bio-2027-03-12--tri-dvory",
       "site_id": "tri-dvory",
-      "date_from": "2026-03-13",
-      "date_through": "2026-03-16",
+      "date_from": "2027-03-12",
+      "date_through": "2027-03-15",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-13--uncovice-u-hasicarny",
+      "id": "bio-2027-03-12-uncovice--uncovice-u-hasicarny",
       "site_id": "uncovice-u-hasicarny",
-      "date_from": "2026-03-13",
-      "date_through": "2026-03-16",
-      "source_id": "bio-litovel"
+      "date_from": "2027-03-12",
+      "date_through": "2027-03-15",
+      "source_id": "bio-uncovice"
     },
     {
-      "id": "bio-2026-03-13--litovel-dukelska",
+      "id": "bio-2027-03-12--litovel-dukelska",
       "site_id": "litovel-dukelska",
-      "date_from": "2026-03-13",
-      "date_through": "2026-03-16",
+      "date_from": "2027-03-12",
+      "date_through": "2027-03-15",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-20--brezove",
+      "id": "bio-2027-03-19--brezove",
       "site_id": "brezove",
-      "date_from": "2026-03-20",
-      "date_through": "2026-03-23",
+      "date_from": "2027-03-19",
+      "date_through": "2027-03-22",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-20--chorelice",
+      "id": "bio-2027-03-19--chorelice",
       "site_id": "chorelice",
-      "date_from": "2026-03-20",
-      "date_through": "2026-03-23",
+      "date_from": "2027-03-19",
+      "date_through": "2027-03-22",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-20--savin",
+      "id": "bio-2027-03-19--savin",
       "site_id": "savin",
-      "date_from": "2026-03-20",
-      "date_through": "2026-03-23",
+      "date_from": "2027-03-19",
+      "date_through": "2027-03-22",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-20--litovel-u-laguny",
+      "id": "bio-2027-03-19--litovel-u-laguny",
       "site_id": "litovel-u-laguny",
-      "date_from": "2026-03-20",
-      "date_through": "2026-03-23",
+      "date_from": "2027-03-19",
+      "date_through": "2027-03-22",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-20--litovel-javoricska",
+      "id": "bio-2027-03-19--litovel-javoricska",
       "site_id": "litovel-javoricska",
-      "date_from": "2026-03-20",
-      "date_through": "2026-03-23",
+      "date_from": "2027-03-19",
+      "date_through": "2027-03-22",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-20--litovel-cervenska",
+      "id": "bio-2027-03-19--litovel-cervenska",
       "site_id": "litovel-cervenska",
-      "date_from": "2026-03-20",
-      "date_through": "2026-03-23",
+      "date_from": "2027-03-19",
+      "date_through": "2027-03-22",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-27--chudobin",
+      "id": "bio-2027-03-26--chudobin",
       "site_id": "chudobin",
-      "date_from": "2026-03-27",
-      "date_through": "2026-03-30",
+      "date_from": "2027-03-26",
+      "date_through": "2027-03-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-27--litovel-komarov",
+      "id": "bio-2027-03-26--litovel-komarov",
       "site_id": "litovel-komarov",
-      "date_from": "2026-03-27",
-      "date_through": "2026-03-30",
+      "date_from": "2027-03-26",
+      "date_through": "2027-03-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-27--myslechovice",
+      "id": "bio-2027-03-26--myslechovice",
       "site_id": "myslechovice",
-      "date_from": "2026-03-27",
-      "date_through": "2026-03-30",
+      "date_from": "2027-03-26",
+      "date_through": "2027-03-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-27--nova-ves",
+      "id": "bio-2027-03-26--nova-ves",
       "site_id": "nova-ves",
-      "date_from": "2026-03-27",
-      "date_through": "2026-03-30",
+      "date_from": "2027-03-26",
+      "date_through": "2027-03-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-03-27--litovel-palackeho",
+      "id": "bio-2027-03-26--litovel-palackeho",
       "site_id": "litovel-palackeho",
-      "date_from": "2026-03-27",
-      "date_through": "2026-03-30",
+      "date_from": "2027-03-26",
+      "date_through": "2027-03-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-03--nasoburky",
+      "id": "bio-2027-04-02--nasoburky",
       "site_id": "nasoburky",
-      "date_from": "2026-04-03",
-      "date_through": "2026-04-06",
+      "date_from": "2027-04-02",
+      "date_through": "2027-04-05",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-03--viska",
+      "id": "bio-2027-04-02--viska",
       "site_id": "viska",
-      "date_from": "2026-04-03",
-      "date_through": "2026-04-06",
+      "date_from": "2027-04-02",
+      "date_through": "2027-04-05",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-03--litovel-sochova",
+      "id": "bio-2027-04-02--litovel-sochova",
       "site_id": "litovel-sochova",
-      "date_from": "2026-04-03",
-      "date_through": "2026-04-06",
+      "date_from": "2027-04-02",
+      "date_through": "2027-04-05",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-03--litovel-sargounska",
+      "id": "bio-2027-04-02--litovel-sargounska",
       "site_id": "litovel-sargounska",
-      "date_from": "2026-04-03",
-      "date_through": "2026-04-06",
+      "date_from": "2027-04-02",
+      "date_through": "2027-04-05",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-03--litovel-zerotinova",
+      "id": "bio-2027-04-02--litovel-zerotinova",
       "site_id": "litovel-zerotinova",
-      "date_from": "2026-04-03",
-      "date_through": "2026-04-06",
+      "date_from": "2027-04-02",
+      "date_through": "2027-04-05",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-10--litovel-pavlinka",
+      "id": "bio-2027-04-09--litovel-pavlinka",
       "site_id": "litovel-pavlinka",
-      "date_from": "2026-04-10",
-      "date_through": "2026-04-13",
+      "date_from": "2027-04-09",
+      "date_through": "2027-04-12",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-10--rozvadovice",
+      "id": "bio-2027-04-09--rozvadovice",
       "site_id": "rozvadovice",
-      "date_from": "2026-04-10",
-      "date_through": "2026-04-13",
+      "date_from": "2027-04-09",
+      "date_through": "2027-04-12",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-10--tri-dvory",
+      "id": "bio-2027-04-09--tri-dvory",
       "site_id": "tri-dvory",
-      "date_from": "2026-04-10",
-      "date_through": "2026-04-13",
+      "date_from": "2027-04-09",
+      "date_through": "2027-04-12",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-10--uncovice-pred-selikem",
+      "id": "bio-2027-04-09-uncovice--uncovice-pred-selikem",
       "site_id": "uncovice-pred-selikem",
-      "date_from": "2026-04-10",
-      "date_through": "2026-04-13",
-      "source_id": "bio-litovel"
+      "date_from": "2027-04-09",
+      "date_through": "2027-04-12",
+      "source_id": "bio-uncovice"
     },
     {
-      "id": "bio-2026-04-10--litovel-dukelska",
+      "id": "bio-2027-04-09--litovel-dukelska",
       "site_id": "litovel-dukelska",
-      "date_from": "2026-04-10",
-      "date_through": "2026-04-13",
+      "date_from": "2027-04-09",
+      "date_through": "2027-04-12",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-17--brezove",
+      "id": "bio-2027-04-16--brezove",
       "site_id": "brezove",
-      "date_from": "2026-04-17",
-      "date_through": "2026-04-20",
+      "date_from": "2027-04-16",
+      "date_through": "2027-04-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-17--chorelice",
+      "id": "bio-2027-04-16--chorelice",
       "site_id": "chorelice",
-      "date_from": "2026-04-17",
-      "date_through": "2026-04-20",
+      "date_from": "2027-04-16",
+      "date_through": "2027-04-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-17--savin",
+      "id": "bio-2027-04-16--savin",
       "site_id": "savin",
-      "date_from": "2026-04-17",
-      "date_through": "2026-04-20",
+      "date_from": "2027-04-16",
+      "date_through": "2027-04-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-17--litovel-u-laguny",
+      "id": "bio-2027-04-16--litovel-u-laguny",
       "site_id": "litovel-u-laguny",
-      "date_from": "2026-04-17",
-      "date_through": "2026-04-20",
+      "date_from": "2027-04-16",
+      "date_through": "2027-04-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-17--litovel-javoricska",
+      "id": "bio-2027-04-16--litovel-javoricska",
       "site_id": "litovel-javoricska",
-      "date_from": "2026-04-17",
-      "date_through": "2026-04-20",
+      "date_from": "2027-04-16",
+      "date_through": "2027-04-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-17--litovel-cervenska",
+      "id": "bio-2027-04-16--litovel-cervenska",
       "site_id": "litovel-cervenska",
-      "date_from": "2026-04-17",
-      "date_through": "2026-04-20",
+      "date_from": "2027-04-16",
+      "date_through": "2027-04-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-24--chudobin",
+      "id": "bio-2027-04-23--chudobin",
       "site_id": "chudobin",
-      "date_from": "2026-04-24",
-      "date_through": "2026-04-27",
+      "date_from": "2027-04-23",
+      "date_through": "2027-04-26",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-24--litovel-komarov",
+      "id": "bio-2027-04-23--litovel-komarov",
       "site_id": "litovel-komarov",
-      "date_from": "2026-04-24",
-      "date_through": "2026-04-27",
+      "date_from": "2027-04-23",
+      "date_through": "2027-04-26",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-24--myslechovice",
+      "id": "bio-2027-04-23--myslechovice",
       "site_id": "myslechovice",
-      "date_from": "2026-04-24",
-      "date_through": "2026-04-27",
+      "date_from": "2027-04-23",
+      "date_through": "2027-04-26",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-24--nova-ves",
+      "id": "bio-2027-04-23--nova-ves",
       "site_id": "nova-ves",
-      "date_from": "2026-04-24",
-      "date_through": "2026-04-27",
+      "date_from": "2027-04-23",
+      "date_through": "2027-04-26",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-04-24--litovel-palackeho",
+      "id": "bio-2027-04-23--litovel-palackeho",
       "site_id": "litovel-palackeho",
-      "date_from": "2026-04-24",
-      "date_through": "2026-04-27",
+      "date_from": "2027-04-23",
+      "date_through": "2027-04-26",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-01--nasoburky",
+      "id": "bio-2027-04-30--nasoburky",
       "site_id": "nasoburky",
-      "date_from": "2026-05-01",
-      "date_through": "2026-05-04",
+      "date_from": "2027-04-30",
+      "date_through": "2027-05-03",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-01--viska",
+      "id": "bio-2027-04-30--viska",
       "site_id": "viska",
-      "date_from": "2026-05-01",
-      "date_through": "2026-05-04",
+      "date_from": "2027-04-30",
+      "date_through": "2027-05-03",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-01--litovel-sochova",
+      "id": "bio-2027-04-30--litovel-sochova",
       "site_id": "litovel-sochova",
-      "date_from": "2026-05-01",
-      "date_through": "2026-05-04",
+      "date_from": "2027-04-30",
+      "date_through": "2027-05-03",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-01--litovel-sargounska",
+      "id": "bio-2027-04-30--litovel-sargounska",
       "site_id": "litovel-sargounska",
-      "date_from": "2026-05-01",
-      "date_through": "2026-05-04",
+      "date_from": "2027-04-30",
+      "date_through": "2027-05-03",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-01--litovel-zerotinova",
+      "id": "bio-2027-04-30--litovel-zerotinova",
       "site_id": "litovel-zerotinova",
-      "date_from": "2026-05-01",
-      "date_through": "2026-05-04",
+      "date_from": "2027-04-30",
+      "date_through": "2027-05-03",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-08--litovel-pavlinka",
+      "id": "bio-2027-05-07--litovel-pavlinka",
       "site_id": "litovel-pavlinka",
-      "date_from": "2026-05-08",
-      "date_through": "2026-05-11",
+      "date_from": "2027-05-07",
+      "date_through": "2027-05-10",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-08--rozvadovice",
+      "id": "bio-2027-05-07--rozvadovice",
       "site_id": "rozvadovice",
-      "date_from": "2026-05-08",
-      "date_through": "2026-05-11",
+      "date_from": "2027-05-07",
+      "date_through": "2027-05-10",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-08--tri-dvory",
+      "id": "bio-2027-05-07--tri-dvory",
       "site_id": "tri-dvory",
-      "date_from": "2026-05-08",
-      "date_through": "2026-05-11",
+      "date_from": "2027-05-07",
+      "date_through": "2027-05-10",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-08--uncovice-u-hasicarny",
+      "id": "bio-2027-05-07-uncovice--uncovice-u-hasicarny",
       "site_id": "uncovice-u-hasicarny",
-      "date_from": "2026-05-08",
-      "date_through": "2026-05-11",
-      "source_id": "bio-litovel"
+      "date_from": "2027-05-07",
+      "date_through": "2027-05-10",
+      "source_id": "bio-uncovice"
     },
     {
-      "id": "bio-2026-05-08--litovel-dukelska",
+      "id": "bio-2027-05-07--litovel-dukelska",
       "site_id": "litovel-dukelska",
-      "date_from": "2026-05-08",
-      "date_through": "2026-05-11",
+      "date_from": "2027-05-07",
+      "date_through": "2027-05-10",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-15--brezove",
+      "id": "bio-2027-05-14--brezove",
       "site_id": "brezove",
-      "date_from": "2026-05-15",
-      "date_through": "2026-05-18",
+      "date_from": "2027-05-14",
+      "date_through": "2027-05-17",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-15--chorelice",
+      "id": "bio-2027-05-14--chorelice",
       "site_id": "chorelice",
-      "date_from": "2026-05-15",
-      "date_through": "2026-05-18",
+      "date_from": "2027-05-14",
+      "date_through": "2027-05-17",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-15--savin",
+      "id": "bio-2027-05-14--savin",
       "site_id": "savin",
-      "date_from": "2026-05-15",
-      "date_through": "2026-05-18",
+      "date_from": "2027-05-14",
+      "date_through": "2027-05-17",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-15--litovel-u-laguny",
+      "id": "bio-2027-05-14--litovel-u-laguny",
       "site_id": "litovel-u-laguny",
-      "date_from": "2026-05-15",
-      "date_through": "2026-05-18",
+      "date_from": "2027-05-14",
+      "date_through": "2027-05-17",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-15--litovel-javoricska",
+      "id": "bio-2027-05-14--litovel-javoricska",
       "site_id": "litovel-javoricska",
-      "date_from": "2026-05-15",
-      "date_through": "2026-05-18",
+      "date_from": "2027-05-14",
+      "date_through": "2027-05-17",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-15--litovel-cervenska",
+      "id": "bio-2027-05-14--litovel-cervenska",
       "site_id": "litovel-cervenska",
-      "date_from": "2026-05-15",
-      "date_through": "2026-05-18",
+      "date_from": "2027-05-14",
+      "date_through": "2027-05-17",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-22--chudobin",
+      "id": "bio-2027-05-21--chudobin",
       "site_id": "chudobin",
-      "date_from": "2026-05-22",
-      "date_through": "2026-05-25",
+      "date_from": "2027-05-21",
+      "date_through": "2027-05-24",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-22--litovel-komarov",
+      "id": "bio-2027-05-21--litovel-komarov",
       "site_id": "litovel-komarov",
-      "date_from": "2026-05-22",
-      "date_through": "2026-05-25",
+      "date_from": "2027-05-21",
+      "date_through": "2027-05-24",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-22--myslechovice",
+      "id": "bio-2027-05-21--myslechovice",
       "site_id": "myslechovice",
-      "date_from": "2026-05-22",
-      "date_through": "2026-05-25",
+      "date_from": "2027-05-21",
+      "date_through": "2027-05-24",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-22--nova-ves",
+      "id": "bio-2027-05-21--nova-ves",
       "site_id": "nova-ves",
-      "date_from": "2026-05-22",
-      "date_through": "2026-05-25",
+      "date_from": "2027-05-21",
+      "date_through": "2027-05-24",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-22--litovel-palackeho",
+      "id": "bio-2027-05-21--litovel-palackeho",
       "site_id": "litovel-palackeho",
-      "date_from": "2026-05-22",
-      "date_through": "2026-05-25",
+      "date_from": "2027-05-21",
+      "date_through": "2027-05-24",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-29--nasoburky",
+      "id": "bio-2027-05-28--nasoburky",
       "site_id": "nasoburky",
-      "date_from": "2026-05-29",
-      "date_through": "2026-06-01",
+      "date_from": "2027-05-28",
+      "date_through": "2027-05-31",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-29--viska",
+      "id": "bio-2027-05-28--viska",
       "site_id": "viska",
-      "date_from": "2026-05-29",
-      "date_through": "2026-06-01",
+      "date_from": "2027-05-28",
+      "date_through": "2027-05-31",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-29--litovel-sochova",
+      "id": "bio-2027-05-28--litovel-sochova",
       "site_id": "litovel-sochova",
-      "date_from": "2026-05-29",
-      "date_through": "2026-06-01",
+      "date_from": "2027-05-28",
+      "date_through": "2027-05-31",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-29--litovel-sargounska",
+      "id": "bio-2027-05-28--litovel-sargounska",
       "site_id": "litovel-sargounska",
-      "date_from": "2026-05-29",
-      "date_through": "2026-06-01",
+      "date_from": "2027-05-28",
+      "date_through": "2027-05-31",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-05-29--litovel-zerotinova",
+      "id": "bio-2027-05-28--litovel-zerotinova",
       "site_id": "litovel-zerotinova",
-      "date_from": "2026-05-29",
-      "date_through": "2026-06-01",
+      "date_from": "2027-05-28",
+      "date_through": "2027-05-31",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-05--litovel-pavlinka",
+      "id": "bio-2027-06-04--litovel-pavlinka",
       "site_id": "litovel-pavlinka",
-      "date_from": "2026-06-05",
-      "date_through": "2026-06-08",
+      "date_from": "2027-06-04",
+      "date_through": "2027-06-07",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-05--rozvadovice",
+      "id": "bio-2027-06-04--rozvadovice",
       "site_id": "rozvadovice",
-      "date_from": "2026-06-05",
-      "date_through": "2026-06-08",
+      "date_from": "2027-06-04",
+      "date_through": "2027-06-07",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-05--tri-dvory",
+      "id": "bio-2027-06-04--tri-dvory",
       "site_id": "tri-dvory",
-      "date_from": "2026-06-05",
-      "date_through": "2026-06-08",
+      "date_from": "2027-06-04",
+      "date_through": "2027-06-07",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-05--uncovice-pred-selikem",
+      "id": "bio-2027-06-04-uncovice--uncovice-pred-selikem",
       "site_id": "uncovice-pred-selikem",
-      "date_from": "2026-06-05",
-      "date_through": "2026-06-08",
-      "source_id": "bio-litovel"
+      "date_from": "2027-06-04",
+      "date_through": "2027-06-07",
+      "source_id": "bio-uncovice"
     },
     {
-      "id": "bio-2026-06-05--litovel-dukelska",
+      "id": "bio-2027-06-04--litovel-dukelska",
       "site_id": "litovel-dukelska",
-      "date_from": "2026-06-05",
-      "date_through": "2026-06-08",
+      "date_from": "2027-06-04",
+      "date_through": "2027-06-07",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-12--brezove",
+      "id": "bio-2027-06-11--brezove",
       "site_id": "brezove",
-      "date_from": "2026-06-12",
-      "date_through": "2026-06-15",
+      "date_from": "2027-06-11",
+      "date_through": "2027-06-14",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-12--chorelice",
+      "id": "bio-2027-06-11--chorelice",
       "site_id": "chorelice",
-      "date_from": "2026-06-12",
-      "date_through": "2026-06-15",
+      "date_from": "2027-06-11",
+      "date_through": "2027-06-14",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-12--savin",
+      "id": "bio-2027-06-11--savin",
       "site_id": "savin",
-      "date_from": "2026-06-12",
-      "date_through": "2026-06-15",
+      "date_from": "2027-06-11",
+      "date_through": "2027-06-14",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-12--litovel-u-laguny",
+      "id": "bio-2027-06-11--litovel-u-laguny",
       "site_id": "litovel-u-laguny",
-      "date_from": "2026-06-12",
-      "date_through": "2026-06-15",
+      "date_from": "2027-06-11",
+      "date_through": "2027-06-14",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-12--litovel-javoricska",
+      "id": "bio-2027-06-11--litovel-javoricska",
       "site_id": "litovel-javoricska",
-      "date_from": "2026-06-12",
-      "date_through": "2026-06-15",
+      "date_from": "2027-06-11",
+      "date_through": "2027-06-14",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-12--litovel-cervenska",
+      "id": "bio-2027-06-11--litovel-cervenska",
       "site_id": "litovel-cervenska",
-      "date_from": "2026-06-12",
-      "date_through": "2026-06-15",
+      "date_from": "2027-06-11",
+      "date_through": "2027-06-14",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-19--chudobin",
+      "id": "bio-2027-06-18--chudobin",
       "site_id": "chudobin",
-      "date_from": "2026-06-19",
-      "date_through": "2026-06-22",
+      "date_from": "2027-06-18",
+      "date_through": "2027-06-21",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-19--litovel-komarov",
+      "id": "bio-2027-06-18--litovel-komarov",
       "site_id": "litovel-komarov",
-      "date_from": "2026-06-19",
-      "date_through": "2026-06-22",
+      "date_from": "2027-06-18",
+      "date_through": "2027-06-21",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-19--myslechovice",
+      "id": "bio-2027-06-18--myslechovice",
       "site_id": "myslechovice",
-      "date_from": "2026-06-19",
-      "date_through": "2026-06-22",
+      "date_from": "2027-06-18",
+      "date_through": "2027-06-21",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-19--nova-ves",
+      "id": "bio-2027-06-18--nova-ves",
       "site_id": "nova-ves",
-      "date_from": "2026-06-19",
-      "date_through": "2026-06-22",
+      "date_from": "2027-06-18",
+      "date_through": "2027-06-21",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-19--litovel-palackeho",
+      "id": "bio-2027-06-18--litovel-palackeho",
       "site_id": "litovel-palackeho",
-      "date_from": "2026-06-19",
-      "date_through": "2026-06-22",
+      "date_from": "2027-06-18",
+      "date_through": "2027-06-21",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-26--nasoburky",
+      "id": "bio-2027-06-25--nasoburky",
       "site_id": "nasoburky",
-      "date_from": "2026-06-26",
-      "date_through": "2026-06-29",
+      "date_from": "2027-06-25",
+      "date_through": "2027-06-28",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-26--viska",
+      "id": "bio-2027-06-25--viska",
       "site_id": "viska",
-      "date_from": "2026-06-26",
-      "date_through": "2026-06-29",
+      "date_from": "2027-06-25",
+      "date_through": "2027-06-28",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-26--litovel-sochova",
+      "id": "bio-2027-06-25--litovel-sochova",
       "site_id": "litovel-sochova",
-      "date_from": "2026-06-26",
-      "date_through": "2026-06-29",
+      "date_from": "2027-06-25",
+      "date_through": "2027-06-28",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-26--litovel-sargounska",
+      "id": "bio-2027-06-25--litovel-sargounska",
       "site_id": "litovel-sargounska",
-      "date_from": "2026-06-26",
-      "date_through": "2026-06-29",
+      "date_from": "2027-06-25",
+      "date_through": "2027-06-28",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-06-26--litovel-zerotinova",
+      "id": "bio-2027-06-25--litovel-zerotinova",
       "site_id": "litovel-zerotinova",
-      "date_from": "2026-06-26",
-      "date_through": "2026-06-29",
+      "date_from": "2027-06-25",
+      "date_through": "2027-06-28",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-03--litovel-pavlinka",
+      "id": "bio-2027-07-02--litovel-pavlinka",
       "site_id": "litovel-pavlinka",
-      "date_from": "2026-07-03",
-      "date_through": "2026-07-06",
+      "date_from": "2027-07-02",
+      "date_through": "2027-07-05",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-03--rozvadovice",
+      "id": "bio-2027-07-02--rozvadovice",
       "site_id": "rozvadovice",
-      "date_from": "2026-07-03",
-      "date_through": "2026-07-06",
+      "date_from": "2027-07-02",
+      "date_through": "2027-07-05",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-03--tri-dvory",
+      "id": "bio-2027-07-02--tri-dvory",
       "site_id": "tri-dvory",
-      "date_from": "2026-07-03",
-      "date_through": "2026-07-06",
+      "date_from": "2027-07-02",
+      "date_through": "2027-07-05",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-03--uncovice-u-hasicarny",
+      "id": "bio-2027-07-02-uncovice--uncovice-u-hasicarny",
       "site_id": "uncovice-u-hasicarny",
-      "date_from": "2026-07-03",
-      "date_through": "2026-07-06",
-      "source_id": "bio-litovel"
+      "date_from": "2027-07-02",
+      "date_through": "2027-07-05",
+      "source_id": "bio-uncovice"
     },
     {
-      "id": "bio-2026-07-03--litovel-dukelska",
+      "id": "bio-2027-07-02--litovel-dukelska",
       "site_id": "litovel-dukelska",
-      "date_from": "2026-07-03",
-      "date_through": "2026-07-06",
+      "date_from": "2027-07-02",
+      "date_through": "2027-07-05",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-10--brezove",
+      "id": "bio-2027-07-09--brezove",
       "site_id": "brezove",
-      "date_from": "2026-07-10",
-      "date_through": "2026-07-13",
+      "date_from": "2027-07-09",
+      "date_through": "2027-07-12",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-10--chorelice",
+      "id": "bio-2027-07-09--chorelice",
       "site_id": "chorelice",
-      "date_from": "2026-07-10",
-      "date_through": "2026-07-13",
+      "date_from": "2027-07-09",
+      "date_through": "2027-07-12",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-10--savin",
+      "id": "bio-2027-07-09--savin",
       "site_id": "savin",
-      "date_from": "2026-07-10",
-      "date_through": "2026-07-13",
+      "date_from": "2027-07-09",
+      "date_through": "2027-07-12",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-10--litovel-u-laguny",
+      "id": "bio-2027-07-09--litovel-u-laguny",
       "site_id": "litovel-u-laguny",
-      "date_from": "2026-07-10",
-      "date_through": "2026-07-13",
+      "date_from": "2027-07-09",
+      "date_through": "2027-07-12",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-10--litovel-javoricska",
+      "id": "bio-2027-07-09--litovel-javoricska",
       "site_id": "litovel-javoricska",
-      "date_from": "2026-07-10",
-      "date_through": "2026-07-13",
+      "date_from": "2027-07-09",
+      "date_through": "2027-07-12",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-10--litovel-cervenska",
+      "id": "bio-2027-07-09--litovel-cervenska",
       "site_id": "litovel-cervenska",
-      "date_from": "2026-07-10",
-      "date_through": "2026-07-13",
+      "date_from": "2027-07-09",
+      "date_through": "2027-07-12",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-17--chudobin",
+      "id": "bio-2027-07-16--chudobin",
       "site_id": "chudobin",
-      "date_from": "2026-07-17",
-      "date_through": "2026-07-20",
+      "date_from": "2027-07-16",
+      "date_through": "2027-07-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-17--litovel-komarov",
+      "id": "bio-2027-07-16--litovel-komarov",
       "site_id": "litovel-komarov",
-      "date_from": "2026-07-17",
-      "date_through": "2026-07-20",
+      "date_from": "2027-07-16",
+      "date_through": "2027-07-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-17--myslechovice",
+      "id": "bio-2027-07-16--myslechovice",
       "site_id": "myslechovice",
-      "date_from": "2026-07-17",
-      "date_through": "2026-07-20",
+      "date_from": "2027-07-16",
+      "date_through": "2027-07-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-17--nova-ves",
+      "id": "bio-2027-07-16--nova-ves",
       "site_id": "nova-ves",
-      "date_from": "2026-07-17",
-      "date_through": "2026-07-20",
+      "date_from": "2027-07-16",
+      "date_through": "2027-07-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-17--litovel-palackeho",
+      "id": "bio-2027-07-16--litovel-palackeho",
       "site_id": "litovel-palackeho",
-      "date_from": "2026-07-17",
-      "date_through": "2026-07-20",
+      "date_from": "2027-07-16",
+      "date_through": "2027-07-19",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-24--nasoburky",
+      "id": "bio-2027-07-23--nasoburky",
       "site_id": "nasoburky",
-      "date_from": "2026-07-24",
-      "date_through": "2026-07-27",
+      "date_from": "2027-07-23",
+      "date_through": "2027-07-26",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-24--viska",
+      "id": "bio-2027-07-23--viska",
       "site_id": "viska",
-      "date_from": "2026-07-24",
-      "date_through": "2026-07-27",
+      "date_from": "2027-07-23",
+      "date_through": "2027-07-26",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-24--litovel-sochova",
+      "id": "bio-2027-07-23--litovel-sochova",
       "site_id": "litovel-sochova",
-      "date_from": "2026-07-24",
-      "date_through": "2026-07-27",
+      "date_from": "2027-07-23",
+      "date_through": "2027-07-26",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-24--litovel-sargounska",
+      "id": "bio-2027-07-23--litovel-sargounska",
       "site_id": "litovel-sargounska",
-      "date_from": "2026-07-24",
-      "date_through": "2026-07-27",
+      "date_from": "2027-07-23",
+      "date_through": "2027-07-26",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-24--litovel-zerotinova",
+      "id": "bio-2027-07-23--litovel-zerotinova",
       "site_id": "litovel-zerotinova",
-      "date_from": "2026-07-24",
-      "date_through": "2026-07-27",
+      "date_from": "2027-07-23",
+      "date_through": "2027-07-26",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-31--litovel-pavlinka",
+      "id": "bio-2027-07-30--litovel-pavlinka",
       "site_id": "litovel-pavlinka",
-      "date_from": "2026-07-31",
-      "date_through": "2026-08-03",
+      "date_from": "2027-07-30",
+      "date_through": "2027-08-02",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-31--rozvadovice",
+      "id": "bio-2027-07-30--rozvadovice",
       "site_id": "rozvadovice",
-      "date_from": "2026-07-31",
-      "date_through": "2026-08-03",
+      "date_from": "2027-07-30",
+      "date_through": "2027-08-02",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-31--tri-dvory",
+      "id": "bio-2027-07-30--tri-dvory",
       "site_id": "tri-dvory",
-      "date_from": "2026-07-31",
-      "date_through": "2026-08-03",
+      "date_from": "2027-07-30",
+      "date_through": "2027-08-02",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-07-31--uncovice-pred-selikem",
+      "id": "bio-2027-07-30-uncovice--uncovice-pred-selikem",
       "site_id": "uncovice-pred-selikem",
-      "date_from": "2026-07-31",
-      "date_through": "2026-08-03",
-      "source_id": "bio-litovel"
+      "date_from": "2027-07-30",
+      "date_through": "2027-08-02",
+      "source_id": "bio-uncovice"
     },
     {
-      "id": "bio-2026-07-31--litovel-dukelska",
+      "id": "bio-2027-07-30--litovel-dukelska",
       "site_id": "litovel-dukelska",
-      "date_from": "2026-07-31",
-      "date_through": "2026-08-03",
+      "date_from": "2027-07-30",
+      "date_through": "2027-08-02",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-07--brezove",
+      "id": "bio-2027-08-06--brezove",
       "site_id": "brezove",
-      "date_from": "2026-08-07",
-      "date_through": "2026-08-10",
+      "date_from": "2027-08-06",
+      "date_through": "2027-08-09",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-07--chorelice",
+      "id": "bio-2027-08-06--chorelice",
       "site_id": "chorelice",
-      "date_from": "2026-08-07",
-      "date_through": "2026-08-10",
+      "date_from": "2027-08-06",
+      "date_through": "2027-08-09",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-07--savin",
+      "id": "bio-2027-08-06--savin",
       "site_id": "savin",
-      "date_from": "2026-08-07",
-      "date_through": "2026-08-10",
+      "date_from": "2027-08-06",
+      "date_through": "2027-08-09",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-07--litovel-u-laguny",
+      "id": "bio-2027-08-06--litovel-u-laguny",
       "site_id": "litovel-u-laguny",
-      "date_from": "2026-08-07",
-      "date_through": "2026-08-10",
+      "date_from": "2027-08-06",
+      "date_through": "2027-08-09",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-07--litovel-javoricska",
+      "id": "bio-2027-08-06--litovel-javoricska",
       "site_id": "litovel-javoricska",
-      "date_from": "2026-08-07",
-      "date_through": "2026-08-10",
+      "date_from": "2027-08-06",
+      "date_through": "2027-08-09",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-07--litovel-cervenska",
+      "id": "bio-2027-08-06--litovel-cervenska",
       "site_id": "litovel-cervenska",
-      "date_from": "2026-08-07",
-      "date_through": "2026-08-10",
+      "date_from": "2027-08-06",
+      "date_through": "2027-08-09",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-14--chudobin",
+      "id": "bio-2027-08-13--chudobin",
       "site_id": "chudobin",
-      "date_from": "2026-08-14",
-      "date_through": "2026-08-17",
+      "date_from": "2027-08-13",
+      "date_through": "2027-08-16",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-14--litovel-komarov",
+      "id": "bio-2027-08-13--litovel-komarov",
       "site_id": "litovel-komarov",
-      "date_from": "2026-08-14",
-      "date_through": "2026-08-17",
+      "date_from": "2027-08-13",
+      "date_through": "2027-08-16",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-14--myslechovice",
+      "id": "bio-2027-08-13--myslechovice",
       "site_id": "myslechovice",
-      "date_from": "2026-08-14",
-      "date_through": "2026-08-17",
+      "date_from": "2027-08-13",
+      "date_through": "2027-08-16",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-14--nova-ves",
+      "id": "bio-2027-08-13--nova-ves",
       "site_id": "nova-ves",
-      "date_from": "2026-08-14",
-      "date_through": "2026-08-17",
+      "date_from": "2027-08-13",
+      "date_through": "2027-08-16",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-14--litovel-palackeho",
+      "id": "bio-2027-08-13--litovel-palackeho",
       "site_id": "litovel-palackeho",
-      "date_from": "2026-08-14",
-      "date_through": "2026-08-17",
+      "date_from": "2027-08-13",
+      "date_through": "2027-08-16",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-21--nasoburky",
+      "id": "bio-2027-08-20--nasoburky",
       "site_id": "nasoburky",
-      "date_from": "2026-08-21",
-      "date_through": "2026-08-24",
+      "date_from": "2027-08-20",
+      "date_through": "2027-08-23",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-21--viska",
+      "id": "bio-2027-08-20--viska",
       "site_id": "viska",
-      "date_from": "2026-08-21",
-      "date_through": "2026-08-24",
+      "date_from": "2027-08-20",
+      "date_through": "2027-08-23",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-21--litovel-sochova",
+      "id": "bio-2027-08-20--litovel-sochova",
       "site_id": "litovel-sochova",
-      "date_from": "2026-08-21",
-      "date_through": "2026-08-24",
+      "date_from": "2027-08-20",
+      "date_through": "2027-08-23",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-21--litovel-sargounska",
+      "id": "bio-2027-08-20--litovel-sargounska",
       "site_id": "litovel-sargounska",
-      "date_from": "2026-08-21",
-      "date_through": "2026-08-24",
+      "date_from": "2027-08-20",
+      "date_through": "2027-08-23",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-21--litovel-zerotinova",
+      "id": "bio-2027-08-20--litovel-zerotinova",
       "site_id": "litovel-zerotinova",
-      "date_from": "2026-08-21",
-      "date_through": "2026-08-24",
+      "date_from": "2027-08-20",
+      "date_through": "2027-08-23",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-28--litovel-pavlinka",
+      "id": "bio-2027-08-27--litovel-pavlinka",
       "site_id": "litovel-pavlinka",
-      "date_from": "2026-08-28",
-      "date_through": "2026-08-31",
+      "date_from": "2027-08-27",
+      "date_through": "2027-08-30",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-28--rozvadovice",
+      "id": "bio-2027-08-27--rozvadovice",
       "site_id": "rozvadovice",
-      "date_from": "2026-08-28",
-      "date_through": "2026-08-31",
+      "date_from": "2027-08-27",
+      "date_through": "2027-08-30",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-28--tri-dvory",
+      "id": "bio-2027-08-27--tri-dvory",
       "site_id": "tri-dvory",
-      "date_from": "2026-08-28",
-      "date_through": "2026-08-31",
+      "date_from": "2027-08-27",
+      "date_through": "2027-08-30",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-08-28--uncovice-u-hasicarny",
+      "id": "bio-2027-08-27-uncovice--uncovice-u-hasicarny",
       "site_id": "uncovice-u-hasicarny",
-      "date_from": "2026-08-28",
-      "date_through": "2026-08-31",
-      "source_id": "bio-litovel"
+      "date_from": "2027-08-27",
+      "date_through": "2027-08-30",
+      "source_id": "bio-uncovice"
     },
     {
-      "id": "bio-2026-08-28--litovel-dukelska",
+      "id": "bio-2027-08-27--litovel-dukelska",
       "site_id": "litovel-dukelska",
-      "date_from": "2026-08-28",
-      "date_through": "2026-08-31",
+      "date_from": "2027-08-27",
+      "date_through": "2027-08-30",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-04--brezove",
+      "id": "bio-2027-09-03--brezove",
       "site_id": "brezove",
-      "date_from": "2026-09-04",
-      "date_through": "2026-09-07",
+      "date_from": "2027-09-03",
+      "date_through": "2027-09-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-04--chorelice",
+      "id": "bio-2027-09-03--chorelice",
       "site_id": "chorelice",
-      "date_from": "2026-09-04",
-      "date_through": "2026-09-07",
+      "date_from": "2027-09-03",
+      "date_through": "2027-09-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-04--savin",
+      "id": "bio-2027-09-03--savin",
       "site_id": "savin",
-      "date_from": "2026-09-04",
-      "date_through": "2026-09-07",
+      "date_from": "2027-09-03",
+      "date_through": "2027-09-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-04--litovel-u-laguny",
+      "id": "bio-2027-09-03--litovel-u-laguny",
       "site_id": "litovel-u-laguny",
-      "date_from": "2026-09-04",
-      "date_through": "2026-09-07",
+      "date_from": "2027-09-03",
+      "date_through": "2027-09-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-04--litovel-javoricska",
+      "id": "bio-2027-09-03--litovel-javoricska",
       "site_id": "litovel-javoricska",
-      "date_from": "2026-09-04",
-      "date_through": "2026-09-07",
+      "date_from": "2027-09-03",
+      "date_through": "2027-09-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-04--litovel-cervenska",
+      "id": "bio-2027-09-03--litovel-cervenska",
       "site_id": "litovel-cervenska",
-      "date_from": "2026-09-04",
-      "date_through": "2026-09-07",
+      "date_from": "2027-09-03",
+      "date_through": "2027-09-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-11--chudobin",
+      "id": "bio-2027-09-10--chudobin",
       "site_id": "chudobin",
-      "date_from": "2026-09-11",
-      "date_through": "2026-09-14",
+      "date_from": "2027-09-10",
+      "date_through": "2027-09-13",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-11--litovel-komarov",
+      "id": "bio-2027-09-10--litovel-komarov",
       "site_id": "litovel-komarov",
-      "date_from": "2026-09-11",
-      "date_through": "2026-09-14",
+      "date_from": "2027-09-10",
+      "date_through": "2027-09-13",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-11--myslechovice",
+      "id": "bio-2027-09-10--myslechovice",
       "site_id": "myslechovice",
-      "date_from": "2026-09-11",
-      "date_through": "2026-09-14",
+      "date_from": "2027-09-10",
+      "date_through": "2027-09-13",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-11--nova-ves",
+      "id": "bio-2027-09-10--nova-ves",
       "site_id": "nova-ves",
-      "date_from": "2026-09-11",
-      "date_through": "2026-09-14",
+      "date_from": "2027-09-10",
+      "date_through": "2027-09-13",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-11--litovel-palackeho",
+      "id": "bio-2027-09-10--litovel-palackeho",
       "site_id": "litovel-palackeho",
-      "date_from": "2026-09-11",
-      "date_through": "2026-09-14",
+      "date_from": "2027-09-10",
+      "date_through": "2027-09-13",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-18--nasoburky",
+      "id": "bio-2027-09-17--nasoburky",
       "site_id": "nasoburky",
-      "date_from": "2026-09-18",
-      "date_through": "2026-09-21",
+      "date_from": "2027-09-17",
+      "date_through": "2027-09-20",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-18--viska",
+      "id": "bio-2027-09-17--viska",
       "site_id": "viska",
-      "date_from": "2026-09-18",
-      "date_through": "2026-09-21",
+      "date_from": "2027-09-17",
+      "date_through": "2027-09-20",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-18--litovel-sochova",
+      "id": "bio-2027-09-17--litovel-sochova",
       "site_id": "litovel-sochova",
-      "date_from": "2026-09-18",
-      "date_through": "2026-09-21",
+      "date_from": "2027-09-17",
+      "date_through": "2027-09-20",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-18--litovel-sargounska",
+      "id": "bio-2027-09-17--litovel-sargounska",
       "site_id": "litovel-sargounska",
-      "date_from": "2026-09-18",
-      "date_through": "2026-09-21",
+      "date_from": "2027-09-17",
+      "date_through": "2027-09-20",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-18--litovel-zerotinova",
+      "id": "bio-2027-09-17--litovel-zerotinova",
       "site_id": "litovel-zerotinova",
-      "date_from": "2026-09-18",
-      "date_through": "2026-09-21",
+      "date_from": "2027-09-17",
+      "date_through": "2027-09-20",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-25--litovel-pavlinka",
+      "id": "bio-2027-09-24--litovel-pavlinka",
       "site_id": "litovel-pavlinka",
-      "date_from": "2026-09-25",
-      "date_through": "2026-09-28",
+      "date_from": "2027-09-24",
+      "date_through": "2027-09-27",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-25--rozvadovice",
+      "id": "bio-2027-09-24--rozvadovice",
       "site_id": "rozvadovice",
-      "date_from": "2026-09-25",
-      "date_through": "2026-09-28",
+      "date_from": "2027-09-24",
+      "date_through": "2027-09-27",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-25--tri-dvory",
+      "id": "bio-2027-09-24--tri-dvory",
       "site_id": "tri-dvory",
-      "date_from": "2026-09-25",
-      "date_through": "2026-09-28",
+      "date_from": "2027-09-24",
+      "date_through": "2027-09-27",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-09-25--uncovice-pred-selikem",
+      "id": "bio-2027-09-24-uncovice--uncovice-pred-selikem",
       "site_id": "uncovice-pred-selikem",
-      "date_from": "2026-09-25",
-      "date_through": "2026-09-28",
-      "source_id": "bio-litovel"
+      "date_from": "2027-09-24",
+      "date_through": "2027-09-27",
+      "source_id": "bio-uncovice"
     },
     {
-      "id": "bio-2026-09-25--litovel-dukelska",
+      "id": "bio-2027-09-24--litovel-dukelska",
       "site_id": "litovel-dukelska",
-      "date_from": "2026-09-25",
-      "date_through": "2026-09-28",
+      "date_from": "2027-09-24",
+      "date_through": "2027-09-27",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-02--brezove",
+      "id": "bio-2027-10-01--brezove",
       "site_id": "brezove",
-      "date_from": "2026-10-02",
-      "date_through": "2026-10-05",
+      "date_from": "2027-10-01",
+      "date_through": "2027-10-04",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-02--chorelice",
+      "id": "bio-2027-10-01--chorelice",
       "site_id": "chorelice",
-      "date_from": "2026-10-02",
-      "date_through": "2026-10-05",
+      "date_from": "2027-10-01",
+      "date_through": "2027-10-04",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-02--savin",
+      "id": "bio-2027-10-01--savin",
       "site_id": "savin",
-      "date_from": "2026-10-02",
-      "date_through": "2026-10-05",
+      "date_from": "2027-10-01",
+      "date_through": "2027-10-04",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-02--litovel-u-laguny",
+      "id": "bio-2027-10-01--litovel-u-laguny",
       "site_id": "litovel-u-laguny",
-      "date_from": "2026-10-02",
-      "date_through": "2026-10-05",
+      "date_from": "2027-10-01",
+      "date_through": "2027-10-04",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-02--litovel-javoricska",
+      "id": "bio-2027-10-01--litovel-javoricska",
       "site_id": "litovel-javoricska",
-      "date_from": "2026-10-02",
-      "date_through": "2026-10-05",
+      "date_from": "2027-10-01",
+      "date_through": "2027-10-04",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-02--litovel-cervenska",
+      "id": "bio-2027-10-01--litovel-cervenska",
       "site_id": "litovel-cervenska",
-      "date_from": "2026-10-02",
-      "date_through": "2026-10-05",
+      "date_from": "2027-10-01",
+      "date_through": "2027-10-04",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-09--chudobin",
+      "id": "bio-2027-10-08--chudobin",
       "site_id": "chudobin",
-      "date_from": "2026-10-09",
-      "date_through": "2026-10-12",
+      "date_from": "2027-10-08",
+      "date_through": "2027-10-11",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-09--litovel-komarov",
+      "id": "bio-2027-10-08--litovel-komarov",
       "site_id": "litovel-komarov",
-      "date_from": "2026-10-09",
-      "date_through": "2026-10-12",
+      "date_from": "2027-10-08",
+      "date_through": "2027-10-11",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-09--myslechovice",
+      "id": "bio-2027-10-08--myslechovice",
       "site_id": "myslechovice",
-      "date_from": "2026-10-09",
-      "date_through": "2026-10-12",
+      "date_from": "2027-10-08",
+      "date_through": "2027-10-11",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-09--nova-ves",
+      "id": "bio-2027-10-08--nova-ves",
       "site_id": "nova-ves",
-      "date_from": "2026-10-09",
-      "date_through": "2026-10-12",
+      "date_from": "2027-10-08",
+      "date_through": "2027-10-11",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-09--litovel-palackeho",
+      "id": "bio-2027-10-08--litovel-palackeho",
       "site_id": "litovel-palackeho",
-      "date_from": "2026-10-09",
-      "date_through": "2026-10-12",
+      "date_from": "2027-10-08",
+      "date_through": "2027-10-11",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-16--nasoburky",
+      "id": "bio-2027-10-15--nasoburky",
       "site_id": "nasoburky",
-      "date_from": "2026-10-16",
-      "date_through": "2026-10-19",
+      "date_from": "2027-10-15",
+      "date_through": "2027-10-18",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-16--viska",
+      "id": "bio-2027-10-15--viska",
       "site_id": "viska",
-      "date_from": "2026-10-16",
-      "date_through": "2026-10-19",
+      "date_from": "2027-10-15",
+      "date_through": "2027-10-18",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-16--litovel-sochova",
+      "id": "bio-2027-10-15--litovel-sochova",
       "site_id": "litovel-sochova",
-      "date_from": "2026-10-16",
-      "date_through": "2026-10-19",
+      "date_from": "2027-10-15",
+      "date_through": "2027-10-18",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-16--litovel-sargounska",
+      "id": "bio-2027-10-15--litovel-sargounska",
       "site_id": "litovel-sargounska",
-      "date_from": "2026-10-16",
-      "date_through": "2026-10-19",
+      "date_from": "2027-10-15",
+      "date_through": "2027-10-18",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-16--litovel-zerotinova",
+      "id": "bio-2027-10-15--litovel-zerotinova",
       "site_id": "litovel-zerotinova",
-      "date_from": "2026-10-16",
-      "date_through": "2026-10-19",
+      "date_from": "2027-10-15",
+      "date_through": "2027-10-18",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-23--litovel-pavlinka",
+      "id": "bio-2027-10-22--litovel-pavlinka",
       "site_id": "litovel-pavlinka",
-      "date_from": "2026-10-23",
-      "date_through": "2026-10-26",
+      "date_from": "2027-10-22",
+      "date_through": "2027-10-25",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-23--rozvadovice",
+      "id": "bio-2027-10-22--rozvadovice",
       "site_id": "rozvadovice",
-      "date_from": "2026-10-23",
-      "date_through": "2026-10-26",
+      "date_from": "2027-10-22",
+      "date_through": "2027-10-25",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-23--tri-dvory",
+      "id": "bio-2027-10-22--tri-dvory",
       "site_id": "tri-dvory",
-      "date_from": "2026-10-23",
-      "date_through": "2026-10-26",
+      "date_from": "2027-10-22",
+      "date_through": "2027-10-25",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-23--uncovice-u-hasicarny",
+      "id": "bio-2027-10-22-uncovice--uncovice-u-hasicarny",
       "site_id": "uncovice-u-hasicarny",
-      "date_from": "2026-10-23",
-      "date_through": "2026-10-26",
-      "source_id": "bio-litovel"
+      "date_from": "2027-10-22",
+      "date_through": "2027-10-25",
+      "source_id": "bio-uncovice"
     },
     {
-      "id": "bio-2026-10-23--litovel-dukelska",
+      "id": "bio-2027-10-22--litovel-dukelska",
       "site_id": "litovel-dukelska",
-      "date_from": "2026-10-23",
-      "date_through": "2026-10-26",
+      "date_from": "2027-10-22",
+      "date_through": "2027-10-25",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-30--brezove",
+      "id": "bio-2027-10-29--brezove",
       "site_id": "brezove",
-      "date_from": "2026-10-30",
-      "date_through": "2026-11-02",
+      "date_from": "2027-10-29",
+      "date_through": "2027-11-01",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-30--chorelice",
+      "id": "bio-2027-10-29--chorelice",
       "site_id": "chorelice",
-      "date_from": "2026-10-30",
-      "date_through": "2026-11-02",
+      "date_from": "2027-10-29",
+      "date_through": "2027-11-01",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-30--savin",
+      "id": "bio-2027-10-29--savin",
       "site_id": "savin",
-      "date_from": "2026-10-30",
-      "date_through": "2026-11-02",
+      "date_from": "2027-10-29",
+      "date_through": "2027-11-01",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-30--litovel-u-laguny",
+      "id": "bio-2027-10-29--litovel-u-laguny",
       "site_id": "litovel-u-laguny",
-      "date_from": "2026-10-30",
-      "date_through": "2026-11-02",
+      "date_from": "2027-10-29",
+      "date_through": "2027-11-01",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-30--litovel-javoricska",
+      "id": "bio-2027-10-29--litovel-javoricska",
       "site_id": "litovel-javoricska",
-      "date_from": "2026-10-30",
-      "date_through": "2026-11-02",
+      "date_from": "2027-10-29",
+      "date_through": "2027-11-01",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-10-30--litovel-cervenska",
+      "id": "bio-2027-10-29--litovel-cervenska",
       "site_id": "litovel-cervenska",
-      "date_from": "2026-10-30",
-      "date_through": "2026-11-02",
+      "date_from": "2027-10-29",
+      "date_through": "2027-11-01",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-06--chudobin",
+      "id": "bio-2027-11-05--chudobin",
       "site_id": "chudobin",
-      "date_from": "2026-11-06",
-      "date_through": "2026-11-09",
+      "date_from": "2027-11-05",
+      "date_through": "2027-11-08",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-06--litovel-komarov",
+      "id": "bio-2027-11-05--litovel-komarov",
       "site_id": "litovel-komarov",
-      "date_from": "2026-11-06",
-      "date_through": "2026-11-09",
+      "date_from": "2027-11-05",
+      "date_through": "2027-11-08",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-06--myslechovice",
+      "id": "bio-2027-11-05--myslechovice",
       "site_id": "myslechovice",
-      "date_from": "2026-11-06",
-      "date_through": "2026-11-09",
+      "date_from": "2027-11-05",
+      "date_through": "2027-11-08",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-06--nova-ves",
+      "id": "bio-2027-11-05--nova-ves",
       "site_id": "nova-ves",
-      "date_from": "2026-11-06",
-      "date_through": "2026-11-09",
+      "date_from": "2027-11-05",
+      "date_through": "2027-11-08",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-06--litovel-palackeho",
+      "id": "bio-2027-11-05--litovel-palackeho",
       "site_id": "litovel-palackeho",
-      "date_from": "2026-11-06",
-      "date_through": "2026-11-09",
+      "date_from": "2027-11-05",
+      "date_through": "2027-11-08",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-13--nasoburky",
+      "id": "bio-2027-11-12--nasoburky",
       "site_id": "nasoburky",
-      "date_from": "2026-11-13",
-      "date_through": "2026-11-16",
+      "date_from": "2027-11-12",
+      "date_through": "2027-11-15",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-13--viska",
+      "id": "bio-2027-11-12--viska",
       "site_id": "viska",
-      "date_from": "2026-11-13",
-      "date_through": "2026-11-16",
+      "date_from": "2027-11-12",
+      "date_through": "2027-11-15",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-13--litovel-sochova",
+      "id": "bio-2027-11-12--litovel-sochova",
       "site_id": "litovel-sochova",
-      "date_from": "2026-11-13",
-      "date_through": "2026-11-16",
+      "date_from": "2027-11-12",
+      "date_through": "2027-11-15",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-13--litovel-sargounska",
+      "id": "bio-2027-11-12--litovel-sargounska",
       "site_id": "litovel-sargounska",
-      "date_from": "2026-11-13",
-      "date_through": "2026-11-16",
+      "date_from": "2027-11-12",
+      "date_through": "2027-11-15",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-13--litovel-zerotinova",
+      "id": "bio-2027-11-12--litovel-zerotinova",
       "site_id": "litovel-zerotinova",
-      "date_from": "2026-11-13",
-      "date_through": "2026-11-16",
+      "date_from": "2027-11-12",
+      "date_through": "2027-11-15",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-20--litovel-pavlinka",
+      "id": "bio-2027-11-19--litovel-pavlinka",
       "site_id": "litovel-pavlinka",
-      "date_from": "2026-11-20",
-      "date_through": "2026-11-23",
+      "date_from": "2027-11-19",
+      "date_through": "2027-11-22",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-20--rozvadovice",
+      "id": "bio-2027-11-19--rozvadovice",
       "site_id": "rozvadovice",
-      "date_from": "2026-11-20",
-      "date_through": "2026-11-23",
+      "date_from": "2027-11-19",
+      "date_through": "2027-11-22",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-20--tri-dvory",
+      "id": "bio-2027-11-19--tri-dvory",
       "site_id": "tri-dvory",
-      "date_from": "2026-11-20",
-      "date_through": "2026-11-23",
+      "date_from": "2027-11-19",
+      "date_through": "2027-11-22",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-20--uncovice-pred-selikem",
+      "id": "bio-2027-11-19-uncovice--uncovice-pred-selikem",
       "site_id": "uncovice-pred-selikem",
-      "date_from": "2026-11-20",
-      "date_through": "2026-11-23",
-      "source_id": "bio-litovel"
+      "date_from": "2027-11-19",
+      "date_through": "2027-11-22",
+      "source_id": "bio-uncovice"
     },
     {
-      "id": "bio-2026-11-20--litovel-dukelska",
+      "id": "bio-2027-11-19--litovel-dukelska",
       "site_id": "litovel-dukelska",
-      "date_from": "2026-11-20",
-      "date_through": "2026-11-23",
+      "date_from": "2027-11-19",
+      "date_through": "2027-11-22",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-27--brezove",
+      "id": "bio-2027-11-26--brezove",
       "site_id": "brezove",
-      "date_from": "2026-11-27",
-      "date_through": "2026-11-30",
+      "date_from": "2027-11-26",
+      "date_through": "2027-11-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-27--chorelice",
+      "id": "bio-2027-11-26--chorelice",
       "site_id": "chorelice",
-      "date_from": "2026-11-27",
-      "date_through": "2026-11-30",
+      "date_from": "2027-11-26",
+      "date_through": "2027-11-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-27--savin",
+      "id": "bio-2027-11-26--savin",
       "site_id": "savin",
-      "date_from": "2026-11-27",
-      "date_through": "2026-11-30",
+      "date_from": "2027-11-26",
+      "date_through": "2027-11-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-27--litovel-u-laguny",
+      "id": "bio-2027-11-26--litovel-u-laguny",
       "site_id": "litovel-u-laguny",
-      "date_from": "2026-11-27",
-      "date_through": "2026-11-30",
+      "date_from": "2027-11-26",
+      "date_through": "2027-11-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-27--litovel-javoricska",
+      "id": "bio-2027-11-26--litovel-javoricska",
       "site_id": "litovel-javoricska",
-      "date_from": "2026-11-27",
-      "date_through": "2026-11-30",
+      "date_from": "2027-11-26",
+      "date_through": "2027-11-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-11-27--litovel-cervenska",
+      "id": "bio-2027-11-26--litovel-cervenska",
       "site_id": "litovel-cervenska",
-      "date_from": "2026-11-27",
-      "date_through": "2026-11-30",
+      "date_from": "2027-11-26",
+      "date_through": "2027-11-29",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-12-04--chudobin",
+      "id": "bio-2027-12-03--chudobin",
       "site_id": "chudobin",
-      "date_from": "2026-12-04",
-      "date_through": "2026-12-07",
+      "date_from": "2027-12-03",
+      "date_through": "2027-12-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-12-04--litovel-komarov",
+      "id": "bio-2027-12-03--litovel-komarov",
       "site_id": "litovel-komarov",
-      "date_from": "2026-12-04",
-      "date_through": "2026-12-07",
+      "date_from": "2027-12-03",
+      "date_through": "2027-12-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-12-04--myslechovice",
+      "id": "bio-2027-12-03--myslechovice",
       "site_id": "myslechovice",
-      "date_from": "2026-12-04",
-      "date_through": "2026-12-07",
+      "date_from": "2027-12-03",
+      "date_through": "2027-12-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-12-04--nova-ves",
+      "id": "bio-2027-12-03--nova-ves",
       "site_id": "nova-ves",
-      "date_from": "2026-12-04",
-      "date_through": "2026-12-07",
+      "date_from": "2027-12-03",
+      "date_through": "2027-12-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-12-04--litovel-palackeho",
+      "id": "bio-2027-12-03--litovel-palackeho",
       "site_id": "litovel-palackeho",
-      "date_from": "2026-12-04",
-      "date_through": "2026-12-07",
+      "date_from": "2027-12-03",
+      "date_through": "2027-12-06",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-12-11--nasoburky",
+      "id": "bio-2027-12-10--nasoburky",
       "site_id": "nasoburky",
-      "date_from": "2026-12-11",
-      "date_through": "2026-12-14",
+      "date_from": "2027-12-10",
+      "date_through": "2027-12-13",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-12-11--viska",
+      "id": "bio-2027-12-10--viska",
       "site_id": "viska",
-      "date_from": "2026-12-11",
-      "date_through": "2026-12-14",
+      "date_from": "2027-12-10",
+      "date_through": "2027-12-13",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-12-11--litovel-sochova",
+      "id": "bio-2027-12-10--litovel-sochova",
       "site_id": "litovel-sochova",
-      "date_from": "2026-12-11",
-      "date_through": "2026-12-14",
+      "date_from": "2027-12-10",
+      "date_through": "2027-12-13",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-12-11--litovel-sargounska",
+      "id": "bio-2027-12-10--litovel-sargounska",
       "site_id": "litovel-sargounska",
-      "date_from": "2026-12-11",
-      "date_through": "2026-12-14",
+      "date_from": "2027-12-10",
+      "date_through": "2027-12-13",
       "source_id": "bio-litovel"
     },
     {
-      "id": "bio-2026-12-11--litovel-zerotinova",
+      "id": "bio-2027-12-10--litovel-zerotinova",
       "site_id": "litovel-zerotinova",
-      "date_from": "2026-12-11",
-      "date_through": "2026-12-14",
+      "date_from": "2027-12-10",
+      "date_through": "2027-12-13",
       "source_id": "bio-litovel"
     }
   ],

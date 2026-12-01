@@ -60,6 +60,7 @@ all_streets = {
         'Sochova',
         'Sovova',
         'Staroměstské náměstí',
+        'Strouhalova',
         'Studentů',
         'Sušilova',
         'Svatoplukova',
@@ -98,6 +99,7 @@ mistni_casti = ['Březové', 'Chořelice', 'Chudobín', 'Myslechovice', 'Nasobů
 #jednotlive lokace, ktere se svazi ve stejny den
 #svoz plastu
 litovel_lokace_plast_0 = [
+            'Strouhalova',
             'Kosmonautů',
             'Králova',
             'Nová',
@@ -112,6 +114,7 @@ litovel_lokace_plast_1 = [street for street in all_streets['Litovel'] if street 
 
 #svoz bio
 litovel_lokace_bio_0 = [
+            'Strouhalova',
             'Kosmonautů',
             'Králova',
             'Nová',
@@ -180,6 +183,7 @@ litovel_lokace_smes_3 = [
 ]
 #lichy ctvrtek
 litovel_lokace_smes_4 = [
+    'Strouhalova',
     'Zahradní',
     'Králova',
     'Loštická',

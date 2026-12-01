@@ -8,11 +8,13 @@ from streets import *
 from utils import date_range
 
 
-REGULAR_SCHEDULE_YEARS = {2025, 2026}
+REGULAR_SCHEDULE_YEARS = {2025, 2026, 2027}
 BIO_COLLECTION_WEEK_RULES = {
     2025: {"parity": "odd", "excluded_weeks": {1, 3, 7, 51, 53}},
     # Municipal calendars mark December 7/9/10 (week 50) as the final BIO round.
     2026: {"parity": "even", "excluded_weeks": {1, 2, 6, 52}},
+    # Audited against resources/2027/litovel_kalendar_svozu_2027_*.pdf.
+    2027: {"parity": "odd", "excluded_weeks": {1, 5, 51, 53}},
 }
 
 
@@ -40,8 +42,8 @@ class LokaceSvozu:
     Args:
         predicate (Callable[datetime, bool): Pokud je predikát vyhodnocen na true, svoz v dané oblasti pro dané datum probíhá
         locations (list[str]): Seznam lokací ve kterých svoz probíhá, pokud je predicate vyhodnocen na true
-        excluded_dates (list[datetime]): Seznam datumů ve kterých svoz neprobíhá i když je pro ně vyhodnoce predicate na true
-        included_dates (list[datetime]): Seznam datumů ve kterých svoz probíhá i když je pro ně vyhodnocen predicate na false
+        excluded_dates (list[datetime]): Dny bez svozu v základním ročním kalendáři.
+        included_dates (list[datetime]): Další dny svozu v základním ročním kalendáři.
         event_exceptions (dict[datetime, SvozException]): Metadata výjimky pro
             jednotlivá přidaná data svozu
     """
@@ -100,10 +102,9 @@ class LokaceSvozu:
             if not is_date_active:
                 continue
 
-            predicate = self.predicate(date)
             for street in self.locations:
                 exception = self.event_exceptions.get(date)
-                is_override = is_date_active != predicate or exception is not None
+                is_override = exception is not None
                 events.setdefault(street, []).append(
                     CollectionEvent(
                         date,
@@ -119,12 +120,18 @@ class LokaceSvozu:
 
 lokace_svozu_plast = [
     #POZOR! kazdy prvni lichy a sudy tyden v mesici, ne kazdy sudy a lichy tyden jak rika letak s odpady! Barevna kolecka v letaku jsou OK.
-    LokaceSvozu(lambda date: week(date) % 4 == 3 and date.weekday() == 0, [location for location in litovel_lokace_plast_0 if location != 'Pavlínka'], WasteType.PLAST),
+    LokaceSvozu(lambda date: week(date) % 4 == 3 and date.weekday() == 0, [location for location in litovel_lokace_plast_0 if location not in {'Pavlínka', 'Strouhalova'}], WasteType.PLAST),
     LokaceSvozu(lambda date: week(date) % 4 == 3 and date.weekday() == 0, ['Pavlínka'], WasteType.PLAST),
+    LokaceSvozu(lambda date: date.year == 2027 and week(date) % 4 == 3 and date.weekday() == 0,
+                ['Strouhalova'], WasteType.PLAST),
     LokaceSvozu(lambda date: week(date) % 4 == 2 and date.weekday() == 0, litovel_lokace_plast_1, WasteType.PLAST),
     #zacatek treti tyden v roce v pondeli, kazdy ctvrty tyden
     LokaceSvozu(lambda date: week(date) % 4 == 3 and date.weekday() == 0, 
-                                ['Březové', 'Chořelice', 'Nasobůrky', 'Víska', 'Rozvadovice', 'Unčovice'], WasteType.PLAST),
+                                ['Březové', 'Nasobůrky', 'Víska', 'Rozvadovice', 'Unčovice'], WasteType.PLAST),
+    # Baseline January dates printed in the municipal Chořelice calendar 2027.
+    LokaceSvozu(lambda date: week(date) % 4 == 3 and date.weekday() == 0,
+                ['Chořelice'], WasteType.PLAST,
+                excluded_dates=[datetime(2027, 1, 18)], included_dates=[datetime(2027, 1, 25)]),
     #zacatek druhy tyden v roce v pondeli, kazdy ctvrty tyden
     LokaceSvozu(lambda date: week(date) % 4 == 2 and date.weekday() == 4,
                                 ['Savín', 'Nová Ves', 'Chudobín', 'Tři Dvory', 'Myslechovice'], WasteType.PLAST),
@@ -132,14 +139,22 @@ lokace_svozu_plast = [
 
 lokace_svozu_papir = [
     #kazdy ctvrty tyden v cele Litovli
-    LokaceSvozu(lambda date: week(date) % 4 == 0 and date.weekday() == 0, all_streets['Litovel'], WasteType.PAPIR),
+    LokaceSvozu(lambda date: week(date) % 4 == 0 and date.weekday() == 0, [street for street in all_streets['Litovel'] if street != 'Strouhalova'], WasteType.PAPIR),
+    LokaceSvozu(lambda date: date.year == 2027 and week(date) % 4 == 0 and date.weekday() == 0,
+                ['Strouhalova'], WasteType.PAPIR),
     #zacatek paty tyden v roce v pondeli, kazdy paty tyden
-    LokaceSvozu(lambda date: week(date) % 4 == 1 and date.weekday() == 0, ['Březové'], WasteType.PAPIR),
-    LokaceSvozu(lambda date: week(date) % 4 == 1 and date.weekday() == 0, ['Chořelice'], WasteType.PAPIR),
-    LokaceSvozu(lambda date: week(date) % 4 == 1 and date.weekday() == 0, ['Nasobůrky', 'Víska'], WasteType.PAPIR),
-    LokaceSvozu(lambda date: week(date) % 4 == 1 and date.weekday() == 0, ['Rozvadovice'], WasteType.PAPIR),
+    # These municipal calendars start paper collection on February 1 in 2027.
+    LokaceSvozu(lambda date: week(date) % 4 == 1 and date.weekday() == 0, ['Březové'], WasteType.PAPIR,
+                excluded_dates=[datetime(2027, 1, 4)]),
+    LokaceSvozu(lambda date: week(date) % 4 == 1 and date.weekday() == 0, ['Chořelice'], WasteType.PAPIR,
+                excluded_dates=[datetime(2027, 1, 4)]),
+    LokaceSvozu(lambda date: week(date) % 4 == 1 and date.weekday() == 0, ['Nasobůrky', 'Víska'], WasteType.PAPIR,
+                excluded_dates=[datetime(2027, 1, 4)]),
+    LokaceSvozu(lambda date: week(date) % 4 == 1 and date.weekday() == 0, ['Rozvadovice'], WasteType.PAPIR,
+                excluded_dates=[datetime(2027, 1, 4)]),
     LokaceSvozu(lambda date: week(date) % 4 == 0 and date.weekday() == 4, ['Savín', 'Nová Ves', 'Chudobín', 'Tři Dvory', 'Myslechovice'], WasteType.PAPIR),
-    LokaceSvozu(lambda date: week(date) % 4 == 1 and date.weekday() == 0, ['Unčovice'], WasteType.PAPIR)
+    LokaceSvozu(lambda date: week(date) % 4 == 1 and date.weekday() == 0, ['Unčovice'], WasteType.PAPIR,
+                excluded_dates=[datetime(2027, 1, 4)])
 ]
 
 lokace_svozu_smes = [
@@ -148,11 +163,16 @@ lokace_svozu_smes = [
     LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 0, litovel_lokace_smes_0, WasteType.SMES),
     LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 1, litovel_lokace_smes_2, WasteType.SMES),
     LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 2, litovel_lokace_smes_3, WasteType.SMES),
-    LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 3, litovel_lokace_smes_4, WasteType.SMES),
+    LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 3, [street for street in litovel_lokace_smes_4 if street != 'Strouhalova'], WasteType.SMES),
+    LokaceSvozu(lambda date: date.year == 2027 and week(date) % 2 != 0 and date.weekday() == 3,
+                ['Strouhalova'], WasteType.SMES),
     LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 1, ['Březové'], WasteType.SMES),
-    LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 0, ['Chořelice'], WasteType.SMES),
-    LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 4, ['Myslechovice'], WasteType.SMES),
-    LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 4, ['Nasobůrky', 'Víska'], WasteType.SMES),
+    LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 0, ['Chořelice'], WasteType.SMES,
+                excluded_dates=[datetime(2027, 1, 18)], included_dates=[datetime(2027, 1, 25)]),
+    LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 4, ['Myslechovice'], WasteType.SMES,
+                excluded_dates=[datetime(2027, 1, 1)]),
+    LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 4, ['Nasobůrky', 'Víska'], WasteType.SMES,
+                excluded_dates=[datetime(2027, 1, 1)]),
     LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 0, ['Rozvadovice'], WasteType.SMES),
     LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 2, ['Savín', 'Nová Ves', 'Chudobín'], WasteType.SMES),
     LokaceSvozu(lambda date: week(date) % 2 != 0 and date.weekday() == 2, ['Tři Dvory'], WasteType.SMES),
@@ -161,13 +181,16 @@ lokace_svozu_smes = [
 ]
 
 lokace_svozu_bio = [
-    LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 3, litovel_lokace_bio_0, WasteType.BIO),
+    LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 3, [street for street in litovel_lokace_bio_0 if street != 'Strouhalova'], WasteType.BIO),
+    LokaceSvozu(lambda date: date.year == 2027 and is_bio_collection_week(date) and date.weekday() == 3,
+                ['Strouhalova'], WasteType.BIO),
     LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 2, litovel_lokace_bio_1, WasteType.BIO),
     LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 3, ['Březové'], WasteType.BIO),
     LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 3, ['Rozvadovice'], WasteType.BIO),
     LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 3, ['Tři Dvory'], WasteType.BIO),
     LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 0, ['Nasobůrky', 'Víska'], WasteType.BIO),
-    LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 0, ['Chořelice'], WasteType.BIO),
+    LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 0, ['Chořelice'], WasteType.BIO,
+                excluded_dates=[datetime(2027, 1, 18)], included_dates=[datetime(2027, 1, 25)]),
     LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 0, ['Myslechovice'], WasteType.BIO),
     LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 0, ['Savín', 'Nová Ves', 'Chudobín'], WasteType.BIO),
     LokaceSvozu(lambda date: is_bio_collection_week(date) and date.weekday() == 0, ['Unčovice'], WasteType.BIO)

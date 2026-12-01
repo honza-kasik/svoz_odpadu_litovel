@@ -1,0 +1,81 @@
+{
+  "files": [
+    {
+      "file": "kalendar_svozu_bioodpadu_2027_5236233-cs.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/5236233-cs.pdf",
+      "downloaded_on": "2026-11-30",
+      "sha256": "07c105916f3c99283cbb863486c59e29c90a0a212deb5cbcd932d4b837fc1a21",
+      "size_bytes": 62205
+    },
+    {
+      "file": "litovel_kalendar_svozu_2027_brezove.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/file.php?file=5248315&xuser=541036982100474343",
+      "downloaded_on": "2026-12-01",
+      "sha256": "a8f3531ee3992b172753e48bf006a0ece795d264dbc69b6770bffdab53041ae0",
+      "size_bytes": 181125
+    },
+    {
+      "file": "litovel_kalendar_svozu_2027_chorelice.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/file.php?file=5248316&xuser=541036982100474343",
+      "downloaded_on": "2026-12-01",
+      "sha256": "7e55a6ae20e7fad145f0c2fa7b02bb24e8769d9bfe423c60b3163b8a4f9dac6e",
+      "size_bytes": 178761
+    },
+    {
+      "file": "litovel_kalendar_svozu_2027_litovel.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/file.php?file=5248362&xuser=541036982100474343",
+      "downloaded_on": "2026-12-01",
+      "sha256": "dd3005f0d59e48d4dd5cca4c4991eda4c5c1f03c4a2023573718b2152a15b33d",
+      "size_bytes": 156451
+    },
+    {
+      "file": "litovel_kalendar_svozu_2027_myslechovice.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/file.php?file=5248320&xuser=541036982100474343",
+      "downloaded_on": "2026-12-01",
+      "sha256": "f512128918ef85b5138649d2692e37cc2e4fcbd5e8c56ac29e10ffa88887b8ab",
+      "size_bytes": 167383
+    },
+    {
+      "file": "litovel_kalendar_svozu_2027_nasoburky_viska.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/file.php?file=5248321&xuser=541036982100474343",
+      "downloaded_on": "2026-12-01",
+      "sha256": "6e966c5cbf1e19a603ce3aac1a1967000ff976977c1316bdee06f221131fe1af",
+      "size_bytes": 172217
+    },
+    {
+      "file": "litovel_kalendar_svozu_2027_rozvadovice.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/file.php?file=5248322&xuser=541036982100474343",
+      "downloaded_on": "2026-12-01",
+      "sha256": "d70eef37080af80d5c0d5d43ff3eb020d44e53d8791e56f5ef9df7b825b5f9f7",
+      "size_bytes": 169163
+    },
+    {
+      "file": "litovel_kalendar_svozu_2027_savin_nova_ves_chudobin.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/file.php?file=5248317&xuser=541036982100474343",
+      "downloaded_on": "2026-12-01",
+      "sha256": "33a845535a6c3ceca3917df57865555e2e8cac704ce4596cd69286bc421060b3",
+      "size_bytes": 168945
+    },
+    {
+      "file": "litovel_kalendar_svozu_2027_tri_dvory.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/file.php?file=5248319&xuser=541036982100474343",
+      "downloaded_on": "2026-12-01",
+      "sha256": "59fd3039d8d0f433b74208701817006603389586792113869bdd015608161dc6",
+      "size_bytes": 170544
+    },
+    {
+      "file": "litovel_kalendar_svozu_2027_uncovice.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/file.php?file=5248318&xuser=541036982100474343",
+      "downloaded_on": "2026-12-01",
+      "sha256": "b099a76f4840d3f72e66c4122a26185366a817016b153e9c9cffeed8a22a3c76",
+      "size_bytes": 171589
+    },
+    {
+      "file": "svoz_bio_uncovice_kontejnery_2027_5236232-cs.pdf",
+      "source_url": "https://www.litovel.eu/filemanager/files/5236232-cs.pdf",
+      "downloaded_on": "2026-11-30",
+      "sha256": "869c38f9023563f77e0ce6bfc19bf8c441d2baed8dad1f2c07da798559d7eedd",
+      "size_bytes": 55676
+    }
+  ]
+}
