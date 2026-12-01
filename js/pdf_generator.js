@@ -161,25 +161,12 @@ async function generateWasteCalendarPDF(events, year, month = null, locationName
                             dt.getDate() === day;
                     });
 
-                    // pozadí podle typu
-                    if (evs.length === 1) {
-                        const type = evs[0].type;
-                        pdf.setFillColor(getBackgroundColorForType(type));
-                        pdf.rect(cellX, cellY, cellW, cellH, "F");
-                    } else if (evs.length === 2) {
-                        // dvě události → rozděl buňku diagonálně nebo horizontálně
-                        const type1 = evs[0].type;
-                        const type2 = evs[1].type;
-
-                        // horizontální poloviny
-                        pdf.setFillColor(getBackgroundColorForType(type1));
-                        pdf.rect(cellX, cellY, cellW, cellH/2, "F"); // horní polovina
-
-                        pdf.setFillColor(getBackgroundColorForType(type2));
-                        pdf.rect(cellX, cellY + cellH/2, cellW, cellH/2, "F"); // dolní polovina
-                    } else {
-                        //TODO 3 a více událostí - resit az nastane
-                    }
+                    // Každý svoz dostane stejně vysoký barevný pruh.
+                    evs.forEach((event, index) => {
+                        const bandH = cellH / evs.length;
+                        pdf.setFillColor(getBackgroundColorForType(event.type));
+                        pdf.rect(cellX, cellY + index * bandH, cellW, bandH, "F");
+                    });
 
                     pdf.rect(cellX, cellY, cellW, cellH);
 

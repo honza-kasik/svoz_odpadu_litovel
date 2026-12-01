@@ -74,6 +74,7 @@ def validate_browser_dependencies() -> None:
         raise SystemExit("Node.js is required to validate vendored browser dependencies")
     run([node, "scripts/validate_browser_dependencies.cjs"])
     run([node, "scripts/validate_frontend_logic.cjs"])
+    run([node, "scripts/validate_pdf_calendar.cjs"])
 
 
 def validate_exception_json() -> None:
