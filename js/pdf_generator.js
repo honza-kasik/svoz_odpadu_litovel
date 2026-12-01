@@ -201,7 +201,7 @@ async function generateWasteCalendarPDF(events, year, month = null, locationName
     function drawFooter(pdf) {
         const date = new Date();
         const formatted =
-            `Sestaveno z aktuálních dat ${date.toLocaleDateString()} v ${date.getHours()}:${String(date.getMinutes()).padStart(2,'0')}. Neobsahuje změny svozu po tomto datu.`;
+            `Sestaveno z aktuálních dat ${date.toLocaleDateString('cs-CZ')} v ${date.getHours()}:${String(date.getMinutes()).padStart(2,'0')}. Neobsahuje změny svozu po tomto datu.`;
 
         const pageW = pdf.internal.pageSize.width;
         const pageH = pdf.internal.pageSize.height;
