@@ -1527,14 +1527,16 @@ class Schedule2027Test(unittest.TestCase):
             exceptions=load_svoz_exceptions(),
         )
 
-    def test_assumed_winter_bio_for_every_location(self):
+    def test_published_winter_bio_for_every_location(self):
         for street in self.streets:
             if street in {"Březové", "Rozvadovice", "Tři Dvory"} or street in litovel_lokace_bio_0:
-                expected = ["2027-01-28", "2027-02-25", "2027-12-02", "2027-12-16"]
+                expected = ["2027-01-21", "2027-02-18", "2027-12-09"]
             elif street in mistni_casti:
-                expected = ["2027-01-25", "2027-02-22", "2027-12-13"]
+                expected = ["2027-01-18", "2027-02-15", "2027-12-06"]
             else:
-                expected = ["2027-01-27", "2027-02-24", "2027-12-01", "2027-12-15"]
+                expected = ["2027-01-20", "2027-02-17", "2027-12-08"]
+            if street == "Chořelice":
+                expected[0] = "2027-01-25"
             events = [event for event in self.generator.get_events_for_street(street)
                       if event.date.year == 2027]
             with self.subTest(street=street):
@@ -1551,6 +1553,57 @@ class Schedule2027Test(unittest.TestCase):
             {event.date.year for street in self.streets
              for event in self.generator.get_events_for_street(street)},
         )
+
+    def test_entire_year_matches_all_nine_municipal_pdfs(self):
+        baseline = calendar_generator.WasteCollectionCalendarGenerator(
+            lokace_svozu_smes, lokace_svozu_plast, lokace_svozu_papir,
+            lokace_svozu_bio, self.streets, datetime(2027, 1, 1),
+            datetime(2028, 1, 1), exceptions=(),
+        )
+        self.assertTrue(all(
+            not event.is_override and event.exception is None
+            for street in self.streets for event in baseline.get_events_for_street(street)
+        ))
+        audit = json.loads(Path("tests/fixtures/regular_schedule_2027.json").read_text())
+        localities = {
+            "brezove": ["Březové"], "chorelice": ["Chořelice"],
+            "myslechovice": ["Myslechovice"], "nasoburky_viska": ["Nasobůrky", "Víska"],
+            "rozvadovice": ["Rozvadovice"],
+            "savin_nova_ves_chudobin": ["Savín", "Nová Ves", "Chudobín"],
+            "tri_dvory": ["Tři Dvory"], "uncovice": ["Unčovice"],
+            "litovel": all_streets["Litovel"],
+        }
+        for locality, streets in localities.items():
+            filename = f"litovel_kalendar_svozu_2027_{locality}.pdf"
+            source = audit["calendars"][filename]
+            self.assertEqual(source["sha256"], hashlib.sha256(
+                (Path("resources/2027") / filename).read_bytes()).hexdigest())
+            # The Litovel table combines several street routes; local parts
+            # each publish a single calendar shared by their listed villages.
+            routes = [streets] if locality == "litovel" else [[street] for street in streets]
+            for route in routes:
+                for waste_type in WasteType:
+                    with self.subTest(locality=locality, route=route, waste=waste_type.key):
+                        actual = {event.date.date().isoformat() for street in route
+                                  for event in baseline.get_events_for_street(street)
+                                  if event.date.year == 2027 and event.waste_type == waste_type}
+                        self.assertEqual(set(source["dates"][waste_type.key]), actual)
+
+    def test_chorelice_keeps_three_collections_on_january_25(self):
+        self.assertEqual(
+            {WasteType.SMES, WasteType.PLAST, WasteType.BIO},
+            {event.waste_type for event in self.generator.get_events_for_street("Chořelice")
+             if event.date == datetime(2027, 1, 25)},
+        )
+
+    def test_strouhalova_starts_in_2027_and_matches_pavlinka_routes(self):
+        events = self.generator.get_events_for_street("Strouhalova")
+        self.assertTrue(events)
+        self.assertTrue(all(event.date.year == 2027 for event in events))
+        expected = [(event.date, event.waste_type)
+                    for event in self.generator.get_events_for_street("Pavlínka")
+                    if event.date.year == 2027]
+        self.assertEqual(expected, [(event.date, event.waste_type) for event in events])
 
     def test_exports_include_regular_collection_on_last_day_of_2027(self):
         self.assertIn(
@@ -1573,6 +1626,8 @@ class DecemberBioScheduleTest(unittest.TestCase):
         )
         thursday_parts = {"Březové", "Rozvadovice", "Tři Dvory"}
         for street in streets:
+            if street == "Strouhalova":
+                continue
             expected_day = (
                 10 if street in thursday_parts else 7
             ) if street in mistni_casti else (
@@ -1869,6 +1924,8 @@ class SvozExceptionsTest(unittest.TestCase):
         )
 
         for street in litovel_lokace_bio_0:
+            if street == "Strouhalova":
+                continue
             bio_events = {
                 event.date.strftime("%Y-%m-%d"): event
                 for event in generator.get_events_for_street(street)

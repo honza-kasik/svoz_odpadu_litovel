@@ -1160,6 +1160,16 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-01-20@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
@@ -1177,16 +1187,6 @@ DTEND;VALUE=DATE:20270126
 DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-paper-2027-01-25@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Papír) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-01-27@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1234,6 +1234,16 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-02-17@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
@@ -1255,16 +1265,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270224
-DTEND;VALUE=DATE:20270225
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-02-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
@@ -1272,6 +1272,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-02-25@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-03-03@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1297,16 +1307,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270310
-DTEND;VALUE=DATE:20270311
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-03-10@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
@@ -1314,6 +1314,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-03-11@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-03-17@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1339,16 +1349,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270324
-DTEND;VALUE=DATE:20270325
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-03-24@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
@@ -1356,6 +1356,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-03-25@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-03-31@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1381,16 +1391,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-04-07@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
@@ -1398,6 +1398,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-04-08@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-04-14@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1423,16 +1433,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-04-21@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
@@ -1440,6 +1440,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-04-22@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-04-28@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1465,16 +1475,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-05-05@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
@@ -1482,6 +1482,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-05-06@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-05-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1507,16 +1517,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-05-19@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
@@ -1524,6 +1524,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-05-20@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-05-26@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1549,16 +1559,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270602
-DTEND;VALUE=DATE:20270603
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-06-02@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
@@ -1566,6 +1566,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-06-03@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-06-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1591,16 +1601,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270616
-DTEND;VALUE=DATE:20270617
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-06-16@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
@@ -1608,6 +1608,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-06-17@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-06-23@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1633,16 +1643,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-06-30@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
@@ -1650,6 +1650,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-07-01@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-07-07@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1675,16 +1685,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270714
-DTEND;VALUE=DATE:20270715
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-07-14@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
@@ -1692,6 +1692,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-07-15@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-07-21@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1717,16 +1727,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270728
-DTEND;VALUE=DATE:20270729
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-07-28@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
@@ -1734,6 +1734,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-07-29@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-08-04@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1759,16 +1769,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270811
-DTEND;VALUE=DATE:20270812
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-08-11@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
@@ -1776,6 +1776,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-08-12@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-08-18@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1801,16 +1811,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270825
-DTEND;VALUE=DATE:20270826
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-08-25@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270827
@@ -1818,6 +1818,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-08-26@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-09-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1843,16 +1853,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270908
-DTEND;VALUE=DATE:20270909
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-09-08@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
@@ -1860,6 +1860,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-09-09@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-09-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1885,16 +1895,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20270922
-DTEND;VALUE=DATE:20270923
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-09-22@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
@@ -1902,6 +1902,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-09-23@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-09-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1927,16 +1937,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20271006
-DTEND;VALUE=DATE:20271007
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-10-06@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271008
@@ -1944,6 +1944,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-10-07@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-10-13@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1969,16 +1979,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20271020
-DTEND;VALUE=DATE:20271021
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-10-20@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20271021
 DTEND;VALUE=DATE:20271022
@@ -1986,6 +1986,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-10-21@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-10-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2011,16 +2021,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20271103
-DTEND;VALUE=DATE:20271104
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-11-03@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20271104
 DTEND;VALUE=DATE:20271105
@@ -2028,6 +2028,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-11-04@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-11-10@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2053,16 +2063,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20271117
-DTEND;VALUE=DATE:20271118
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-11-17@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20271118
 DTEND;VALUE=DATE:20271119
@@ -2070,6 +2070,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-11-18@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-11-24@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2095,16 +2105,6 @@ LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20271201
-DTEND;VALUE=DATE:20271202
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-12-01@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Vítězná - sídliště
 DTSTART;VALUE=DATE:20271202
 DTEND;VALUE=DATE:20271203
@@ -2112,6 +2112,16 @@ DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-generic-2027-12-02@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Směsný odpad) – Vítězná - sídliště\, Li
  tovel
+LOCATION:Vítězná - sídliště\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Vítězná - sídliště
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+DTSTAMP:20250101T000000Z
+UID:vitezna-sidliste-bio-2027-12-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2133,16 +2143,6 @@ DTEND;VALUE=DATE:20271214
 DTSTAMP:20250101T000000Z
 UID:vitezna-sidliste-plastics-2027-12-13@svoz.litovle.cz
 DESCRIPTION:Svoz odpadu (Plast) – Vítězná - sídliště\, Litovel
-LOCATION:Vítězná - sídliště\, Litovel
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bioodpad svoz – Vítězná - sídliště
-DTSTART;VALUE=DATE:20271215
-DTEND;VALUE=DATE:20271216
-DTSTAMP:20250101T000000Z
-UID:vitezna-sidliste-bio-2027-12-15@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Bioodpad) – Vítězná - sídliště\, Litovel
 LOCATION:Vítězná - sídliště\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -1,0 +1,760 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//svoz.litovle.cz//Kalendář svozu odpadu//CS
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Aktuální harmonogram svozu odpadu. Aktualizováno dle ofici
+ álních podkladů města.
+X-WR-CALNAME:Svoz odpadu – Strouhalova (Litovel)
+X-WR-TIMEZONE:Europe/Prague
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-01-07@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-01-18@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-01-21@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-01-21@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-01-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-02-04@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-02-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-02-18@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-02-18@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-02-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-03-04@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-03-04@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-03-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-03-18@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-03-18@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-03-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-04-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-04-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-04-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-04-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-04-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-04-19@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-04-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-04-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-05-10@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-05-13@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-05-13@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-05-17@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-05-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-05-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-06-07@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-06-10@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-06-10@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-06-14@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-06-24@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-06-24@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-07-05@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-07-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-07-08@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-07-12@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-07-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-07-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-08-02@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-08-05@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-08-05@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-08-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-08-19@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-08-19@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-08-30@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-09-02@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-09-02@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-09-06@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-09-16@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-09-16@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-09-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-09-30@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-09-30@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-10-04@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-10-14@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-10-14@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-10-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-10-28@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-10-28@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-11-01@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-11-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-11-11@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-11-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-11-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-11-25@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-11-29@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bioodpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+DTSTAMP:20250101T000000Z
+UID:strouhalova-bio-2027-12-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Bioodpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-12-09@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plast svoz – Strouhalova
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271221
+DTSTAMP:20250101T000000Z
+UID:strouhalova-plastics-2027-12-20@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Směsný odpad svoz – Strouhalova
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+DTSTAMP:20250101T000000Z
+UID:strouhalova-generic-2027-12-23@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Směsný odpad) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papír svoz – Strouhalova
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+DTSTAMP:20250101T000000Z
+UID:strouhalova-paper-2027-12-27@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Strouhalova\, Litovel
+LOCATION:Strouhalova\, Litovel
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
