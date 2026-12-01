@@ -135,6 +135,16 @@ function initializeSchedule(csv) {
     wasteSchedule = scheduleLogic.parseScheduleCsv(csv, Object.keys(WASTE_TYPES));
     scheduleYears = scheduleLogic.availableYears(wasteSchedule);
     selectedYear = scheduleLogic.initialYear(scheduleYears, new Date().getFullYear());
+    const requestedPeriod = urlParams.has('year') || urlParams.has('month')
+        ? { year: urlParams.get('year'), month: urlParams.get('month') }
+        : window.history.state?.calendarPeriod;
+    const requestedYear = requestedPeriod?.year;
+    const requestedMonth = requestedPeriod?.month;
+    if (/^\d{4}$/.test(requestedYear) && scheduleYears.includes(Number(requestedYear)) &&
+        /^(?:[1-9]|1[0-2])$/.test(requestedMonth)) {
+        selectedYear = Number(requestedYear);
+        selectedMonth = Number(requestedMonth) - 1;
+    }
 
     uniqueLocations = [
         ...new Set(
@@ -257,7 +267,7 @@ function populateFilters() {
     });
 
     resetFilter.addEventListener('click', () => {
-        window.location.href = "/";   // 🔥 místo pushState + SEO manipulace
+        navigateToCalendar("/");
     });
 
     pdfYear.addEventListener("click", () => {
@@ -383,6 +393,7 @@ function renderMonthCalendar(renderedLocation = "") {
     }
 
     calendarContainer.appendChild(grid);
+    rememberCalendarPeriod();
 }
 
 function renderLocationOptions(query = "", forceDisplayNone = false) {
@@ -411,7 +422,22 @@ function renderLocationOptions(query = "", forceDisplayNone = false) {
 
 function navigateToLocation(location) {
     const slug = slugify(location);
-    window.location.href = `/ulice/${slug}/`;
+    navigateToCalendar(`/ulice/${slug}/`);
+}
+
+function navigateToCalendar(pathname) {
+    const period = new URLSearchParams({ year: selectedYear, month: selectedMonth + 1 });
+    window.location.href = `${pathname}?${period.toString()}`;
+}
+
+function rememberCalendarPeriod() {
+    const url = new URL(window.location.href);
+    url.searchParams.delete('year');
+    url.searchParams.delete('month');
+    window.history.replaceState({
+        ...window.history.state,
+        calendarPeriod: { year: selectedYear, month: selectedMonth + 1 }
+    }, '', `${url.pathname}${url.search}${url.hash}`);
 }
 
 function formatLocationCount(count) {
