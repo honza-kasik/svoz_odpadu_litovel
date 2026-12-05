@@ -7,7 +7,7 @@
   --radius-panel: 12px;
   --surface-panel: #fff;
   --border-subtle: #e2e8f0;
-  --text-muted: #64748b;
+  --text-muted: #526176;
 }
 
 body {
@@ -124,7 +124,7 @@ h2 {
 
 #subtitle {
   text-align: center;
-  color: #6b7280;
+  color: var(--text-muted);
   font-size: 0.9rem;
   margin-bottom: 2rem;
 }
@@ -143,7 +143,7 @@ h2 {
   font-size: 0.85rem;
   font-weight: 600;
   text-align: center;
-  color: #64748b;
+  color: var(--text-muted);
   padding: 6px 0;
 }
 
@@ -416,11 +416,11 @@ input {
   text-align: center;
   margin-top: 40px;
   font-size: 0.85rem;
-  color: #9ca3af;
+  color: var(--text-muted);
 }
 
 .related-streets a {
-  color: #6b7280;
+  color: var(--text-muted);
   text-decoration: none;
 }
 
@@ -431,7 +431,7 @@ input {
 .disclaimer {
   text-align: center;
   font-size: 0.8rem;
-  color: #9ca3af;
+  color: var(--text-muted);
   margin-top: 20px;
 }
 

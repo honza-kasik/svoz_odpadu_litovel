@@ -45,7 +45,7 @@
     <header id="siteHeader" class="site-header">
         <div class="site-header-inner">
             <a class="site-brand" href="/" aria-label="Svoz odpadu Litovel – úvodní stránka">
-                <img src="/favicon.png" width="30" height="30" alt="">
+                <img src="/resources/branding/site-mark.webp" width="30" height="30" alt="">
                 <span>Svoz odpadu Litovel</span>
             </a>
             <nav class="site-nav" aria-label="Hlavní navigace">
@@ -55,89 +55,92 @@
         </div>
     </header>
 
-    <h1 id="mainHeader">{{H1}}</h1>
-    <p id="subtitle">{{SUBTITLE}}</p>
-    <div id="controls" class="ui-panel">
-        <div id="date-picker">
-            <button type="button" id="prevMonth" aria-label="Předchozí měsíc">◀</button>
-            <select id="monthSelect" aria-label="Měsíc"></select>
-            <select id="yearSelect" aria-label="Rok"></select>
-            <button type="button" id="nextMonth" aria-label="Další měsíc">▶</button>
-        </div>
-
-        <div id="location-picker">
-            <div id="locationDropdown" class="dropdown">
-                <input type="text"
-                       id="locationSearch"
-                       placeholder="Zadejte svou ulici v Litovli pro zobrazení kalendáře svozu odpadu"
-                       autocomplete="off">
-                <div id="locationOptions" class="dropdown-options"></div>
+    <main>
+        <h1 id="mainHeader">{{H1}}</h1>
+        <p id="subtitle">{{SUBTITLE}}</p>
+        <div id="controls" class="ui-panel">
+            <div id="date-picker">
+                <button type="button" id="prevMonth" aria-label="Předchozí měsíc">◀</button>
+                <select id="monthSelect" aria-label="Měsíc"></select>
+                <select id="yearSelect" aria-label="Rok"></select>
+                <button type="button" id="nextMonth" aria-label="Další měsíc">▶</button>
             </div>
 
-            <div id="resetFilter" class="button">
-                Všechny lokace
+            <div id="location-picker">
+                <div id="locationDropdown" class="dropdown">
+                    <input type="text"
+                           id="locationSearch"
+                           placeholder="Zadejte svou ulici v Litovli pro zobrazení kalendáře svozu odpadu"
+                           autocomplete="off">
+                    <div id="locationOptions" class="dropdown-options"></div>
+                </div>
+
+                <div id="resetFilter" class="button">
+                    Všechny lokace
+                </div>
             </div>
         </div>
-    </div>
 
-    <div id="calendarContainer"></div>
-    <div id="info"></div>
+        <div id="calendarContainer"></div>
+        <div id="info"></div>
 
-    <div id="footerControls">
-        <div id="calendarPrint">
-            <div id="pdfYear" class="button" aria-label="Vytisknout rok jako PDF">Rok (PDF)</div>
-            <div id="pdfMonth" class="button" aria-label="Vytisknout měsíc jako PDF">Měsíc (PDF)</div>
+        <div id="footerControls">
+            <div id="calendarPrint">
+                <div id="pdfYear" class="button" aria-label="Vytisknout rok jako PDF">Rok (PDF)</div>
+                <div id="pdfMonth" class="button" aria-label="Vytisknout měsíc jako PDF">Měsíc (PDF)</div>
+            </div>
+            <div id="calendarDownloads">
+                <a class="google-play-badge"
+                   href="https://play.google.com/store/apps/details?id=cz.litovle.svoz"
+                   target="_blank"
+                   rel="noopener"
+                   aria-label="Stáhnout aplikaci Svoz odpadu Litovel na Google Play">
+                    <img src="/resources/branding/google-play-cs.webp"
+                         width="134"
+                         height="52"
+                         loading="lazy"
+                         alt="Rozjeďte to Google Play">
+                </a>
+                <a class="button" href="{{ICS_SUBSCRIPTION_WEBCAL}}" aria-label="Přidat do Apple nebo Outlook kalendáře">
+                    📅 Apple / Outlook
+                </a>
+                <a class="button google-button" href="{{ICS_SUBSCRIPTION_GOOGLE}}" target="_blank" aria-label="Přidat do Google Kalendáře">
+                    📅 Google Kalendář
+                </a>
+                <a class="button" href="{{ICS_DOWNLOAD}}" target="_blank" aria-label="Stáhnout kalendář ve formátu ICS">
+                    📥 Stáhnout ICS
+                </a>
+            </div>
         </div>
-        <div id="calendarDownloads">
-            <a class="google-play-badge"
-               href="https://play.google.com/store/apps/details?id=cz.litovle.svoz"
+
+    {{NEARBY_BIO_HTML}}
+
+        <!-- SEO fallback (jen pokud JS neběží) -->
+        <div id="seoFallback">
+            {{SEO_FALLBACK}}
+        </div>
+
+        <!-- Seznam lokací (jen pro homepage) -->
+        {{LOCATION_LIST}}
+
+        {{RELATED_STREETS_HTML}}
+
+        <p class="disclaimer">
+            Kalendář je
+            <a href="https://github.com/honza-kasik/svoz_odpadu_litovel"
                target="_blank"
-               rel="noopener"
-               aria-label="Stáhnout aplikaci Svoz odpadu Litovel na Google Play">
-                <img src="https://play.google.com/intl/en_us/badges/static/images/badges/cs_badge_web_generic.png"
-                     width="134"
-                     height="52"
-                     alt="Rozjeďte to Google Play">
+               rel="noopener">nezávislý projekt</a>, který vytvořil a spravuje
+            <a href="https://honzakasik.cz"
+               target="_blank"
+               rel="noopener">Honza Kašík</a>.
+            Zdrojová data poskytuje Město Litovel.
+            <a href="/docs/synchronizace-notifikace.html">
+                Návod na notifikace a synchronizaci.
             </a>
-            <a class="button" href="{{ICS_SUBSCRIPTION_WEBCAL}}" aria-label="Přidat do Apple nebo Outlook kalendáře">
-                📅 Apple / Outlook
-            </a>
-            <a class="button google-button" href="{{ICS_SUBSCRIPTION_GOOGLE}}" target="_blank" aria-label="Přidat do Google Kalendáře">
-                📅 Google Kalendář
-            </a>
-            <a class="button" href="{{ICS_DOWNLOAD}}" target="_blank" aria-label="Stáhnout kalendář ve formátu ICS">
-                📥 Stáhnout ICS
-            </a>
-        </div>
-    </div>
-
-{{NEARBY_BIO_HTML}}
-
-    <!-- SEO fallback (jen pokud JS neběží) -->
-    <div id="seoFallback">
-        {{SEO_FALLBACK}}
-    </div>
-
-    <!-- Seznam lokací (jen pro homepage) -->
-    {{LOCATION_LIST}}
-
-    {{RELATED_STREETS_HTML}}
-
-    <p class="disclaimer">
-        Kalendář je
-        <a href="https://github.com/honza-kasik/svoz_odpadu_litovel"
-           target="_blank"
-           rel="noopener">nezávislý projekt</a>, který vytvořil a spravuje
-        <a href="https://honzakasik.cz"
-           target="_blank"
-           rel="noopener">Honza Kašík</a>.
-        Zdrojová data poskytuje Město Litovel.
-        <a href="/docs/synchronizace-notifikace.html">
-            Návod na notifikace a synchronizaci.
-        </a>
-        Přibližné polohy: <a href="https://www.openstreetmap.org/copyright"
-        target="_blank" rel="noopener">© OpenStreetMap contributors</a>.
-    </p>
+            Přibližné polohy: <a href="https://www.openstreetmap.org/copyright"
+            target="_blank" rel="noopener">© OpenStreetMap contributors</a>.
+        </p>
+    </main>
 
     <script>
         window.STREET_NAME = {{STREET_NAME}};
