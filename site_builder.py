@@ -937,9 +937,10 @@ def build_location_list(streets):
          target="_blank"
          rel="noopener"
          aria-label="Stáhnout aplikaci Svoz odpadu Litovel na Google Play">
-          <img src="https://play.google.com/intl/en_us/badges/static/images/badges/cs_badge_web_generic.png"
+          <img src="/resources/branding/google-play-cs.webp"
                width="134"
                height="52"
+               loading="lazy"
                alt="Rozjeďte to Google Play">
       </a>
     </div>
