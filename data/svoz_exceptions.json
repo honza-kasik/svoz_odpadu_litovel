@@ -343,5 +343,22 @@
         "https://web.archive.org/web/20261026070603/https://www.litovel.eu/cs/urad/uredni-deska/aktualni-informace/svoz-papiru-v-litovli-dne-26-rijna-presunut-na-stredu-28-rijna.html"
       ]
     }
+  },
+  {
+    "id": "2026-12-14-plast-mistni-casti-posun-2026-12-15",
+    "action": "reschedule",
+    "waste_type": "PLAST",
+    "affected_location_group": "plast_pondeli_mistni_casti",
+    "original_date": "2026-12-14",
+    "new_date": "2026-12-15",
+    "source": {
+      "url": "https://www.litovel.eu/cs/urad/uredni-deska/aktualni-informace/zmena-svozu-plastu-v-pondeli-14-prosince-v-mistnich-castech.html",
+      "title": "Změna svozu plastů v pondělí 14. prosince v místních částech",
+      "evidence": "FCC Litovel přesouvá svoz plastů v šesti místních částech z pondělí 14. 12. na úterý 15. 12. 2026.",
+      "archive_urls": [
+        "https://web.archive.org/web/20261211082707/https://www.litovel.eu/cs/urad/uredni-deska/aktualni-informace/zmena-svozu-plastu-v-pondeli-14-prosince-v-mistnich-castech.html"
+      ]
+    },
+    "affected_locations_snapshot": ["Březové", "Chořelice", "Nasobůrky", "Rozvadovice", "Unčovice", "Víska"]
   }
 ]

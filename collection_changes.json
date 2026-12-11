@@ -5,10 +5,10 @@
     "b-nemcove": "68f4f77df419b96a53c7e2dde55a4fc479445c7cae6270bb4abc3660ee730978",
     "bezrucova": "b6af14f4a745a312eea0fd18ba5b2debff76e18db224f519b004e95264e74bab",
     "boskovicova": "ae665bbf9cfe50e59de9aea027de3fef5b2d3fa03992292584e12ff100ce9ead",
-    "brezove": "584ba2a28358463c9de0021b565ef516cd2fa24ac2259befe11db5d00d75fc5a",
+    "brezove": "4455e6895292ea9edb4e97681cf789c655f0548260d7708e827e55e94e45467a",
     "cervenska": "fe336df3d7033bff051a1b544f47eac95cc0101ca6f54825cbb34c64d8d8cc91",
     "cholinska": "7e5e459e2f0e1413c6ec396673077d215b5cd43cd49fd359d45e5755d22dec10",
-    "chorelice": "83f6926a4a8cdb1162dac1e8fb84a0f1e44d74379c5db4e92fb939922feb5d87",
+    "chorelice": "97e1fdb724d61d9787d5251cf733059602af417c102dbbad741a0a06f82f1f72",
     "chudobin": "9fb206cf8b45a1d890f7a9655a0462b2eb84a9fd97d67c4aa7e6595e7ab86c13",
     "cihadlo": "7f6f81f108c80e29caba43c3f9b4c5f3b7bc956e9525bd8549ad99afa7ff98ff",
     "cs-armady": "c60537e54a3176d6245c0297c5a27bb3d1c3d1424655971a1e35e215989d980a",
@@ -45,7 +45,7 @@
     "nadrazni": "1226cb27f93e1af02c6ac5aa972ecb685b53fad178d89b7fac1373d78ff68bb1",
     "nam-pr-otakara": "295ab539cc0be3ae6e9d2d43ebe0fde6c479b3273b5b939834592d95a3cc47a3",
     "nam-svobody": "7d7324d4da5a64f51a75e8162b69cbe46a0637645ecf670ad6d36f116f0dec85",
-    "nasoburky": "cea93fa1a446ff067c047abba9253bb0450c090a8a1ebd6b5ec03bff99bbe9bd",
+    "nasoburky": "73e6f0f800341ce5fbd50ca8c08bc613052e5b8dc3010d8800950aae5b4fd29c",
     "nasoburska": "de40339e62ec8d88ff81ecfd71ad268ce19fadd60318afd898b884df463bd3b2",
     "nova": "d4a1b560ed82988b4af7620d35fcd5e3f74495afa9ed110f100eb22678ce33dc",
     "nova-ves": "4ccdee2eb6c1a15deec84e2d5f389364fe6065ede3837200167431187ff883cf",
@@ -61,7 +61,7 @@
     "pricna": "3309d72ce58ceddc43b5322a97202fa2ff6470dd0b7c6df947e6f7293072d085",
     "revolucni": "40be26823cddccf6b077005b1df82dade495679ff98ee5b106893966a163ccca",
     "revucka": "8f5ff019210c19781890a50ab71cbac3583c226f2e80c55a841c9a620878fd10",
-    "rozvadovice": "a00d8bf288f12ba6a2b30ace88bb31143ebc23dba4cb6e14ac870aac2970d5ba",
+    "rozvadovice": "e6df4ef08d050b130693ab131e4583917ca50d2cf7c0271bdf4cc7a1743bf2c0",
     "rybnicek": "1f6b0d54800ea2acebb0b682725504beb57933330d2dec912e58ba8345b4708d",
     "sadova": "68060167bf491ace71c929ab82eaa32e0038d13cde8e92e0f9f7e194979b6d7f",
     "safarikova": "d4a24f37fa023e561d2bf190d9bef801b1132609630cc5947e3e151c2ff5beb2",
@@ -88,10 +88,10 @@
     "tri-dvory": "b0073eadf7a4b8f5a4e6fcb86b99d83e7ac65fac0522481a158c9a92f3411dfb",
     "tridvorska": "14a6f369a9a91e6cb69cf3dad3aa37ba6c56294919842886d9bc4fac6862aac1",
     "u-stadionu": "10eb2f46214efee2058b6b88a6983bf06d0e6ddb84deea9126d6e0fbd2d0a1ae",
-    "uncovice": "23c4aec813da063b14b97d0d2dcc45513a87b8995db12537e4ac2e93e4ca58a4",
+    "uncovice": "df54946b9a88bc0db38496b8e9d9ccb76bcb47eab0b9d687f46ea131c875143c",
     "unicovska": "ef42e59fd30f078de02dcdc81ddeb6f1833a5748c67a78431be7dcf945dbf757",
     "unicovska-sidliste": "77ec4a7cf5a5d7980b64930b3613a73b8d9d72a9835bed76e4577665d471174c",
-    "viska": "9b5dfe9d7b2cdb368660e7e2a31232d08d44b373834b43b9059e78c7c9626651",
+    "viska": "3660ed1e2fcb8ac5e1b21ff860041a1da1d650d2fb1418904712a3a9a1a6a567",
     "vitezna": "881e55ae133ec18d98cff5fe46f0d227dad263e3e8dd33a2284ce399c729ceed",
     "vitezna-sidliste": "cf91b46c02223054b2ac8b496fe9361f99273dfc0209ec7927c13641bb06ef33",
     "vlasimova": "793eaa5f95536a6f43e139ea767ad38cc9927e0b8240dcdecd6cdb74df5a5eda",
@@ -591,7 +591,31 @@
           "https://web.archive.org/web/20261026070603/https://www.litovel.eu/cs/urad/uredni-deska/aktualni-informace/svoz-papiru-v-litovli-dne-26-rijna-presunut-na-stredu-28-rijna.html"
         ]
       }
+    },
+    {
+      "id": "2026-12-14-plast-mistni-casti-posun-2026-12-15",
+      "revision": "718e7f2c2c6de3ed452b32202eddab50b5cbe5077f0b604ce3b61ed689c5a82c",
+      "action": "reschedule",
+      "waste_type": "PLAST",
+      "original_date": "2026-12-14",
+      "new_date": "2026-12-15",
+      "street_slugs": [
+        "brezove",
+        "chorelice",
+        "nasoburky",
+        "rozvadovice",
+        "uncovice",
+        "viska"
+      ],
+      "message": "FCC Litovel přesouvá svoz plastů v šesti místních částech z pondělí 14. 12. na úterý 15. 12. 2026.",
+      "source": {
+        "title": "Změna svozu plastů v pondělí 14. prosince v místních částech",
+        "url": "https://www.litovel.eu/cs/urad/uredni-deska/aktualni-informace/zmena-svozu-plastu-v-pondeli-14-prosince-v-mistnich-castech.html",
+        "archive_urls": [
+          "https://web.archive.org/web/20261211082707/https://www.litovel.eu/cs/urad/uredni-deska/aktualni-informace/zmena-svozu-plastu-v-pondeli-14-prosince-v-mistnich-castech.html"
+        ]
+      }
     }
   ],
-  "revision": "330921475b79981cd70dce67ebc4a950210f540d28445b51061c17d240ffc130"
+  "revision": "351dcd4147b3af60238d35139bacfbc5e69a6a2f904a521324366ba53caaaf4d"
 }

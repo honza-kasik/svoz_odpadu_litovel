@@ -1942,6 +1942,38 @@ class SvozExceptionsTest(unittest.TestCase):
         self.assertIn("2026-07-08", unaffected_bio_dates)
         self.assertNotIn("2026-07-10", unaffected_bio_dates)
 
+    def test_december_plastics_collection_moves_for_six_districts(self):
+        districts = {"Březové", "Chořelice", "Nasobůrky", "Rozvadovice", "Unčovice", "Víska"}
+        streets = all_streets["Litovel"] + mistni_casti
+        generator = calendar_generator.WasteCollectionCalendarGenerator(
+            lokace_svozu_smes,
+            lokace_svozu_plast,
+            lokace_svozu_papir,
+            lokace_svozu_bio,
+            streets,
+            date_start,
+            date_end,
+            exceptions=load_svoz_exceptions(),
+        )
+
+        original_date = date(2026, 12, 14)
+        new_date = date(2026, 12, 15)
+        moved_districts = set()
+        for street in streets:
+            with self.subTest(street=street):
+                plastic_events = {
+                    event.date.date(): event
+                    for event in generator.get_events_for_street(street)
+                    if event.waste_type == WasteType.PLAST
+                }
+                if street in districts:
+                    self.assertNotIn(original_date, plastic_events)
+                moved = plastic_events.get(new_date)
+                if moved and moved.is_override:
+                    moved_districts.add(street)
+
+        self.assertEqual(districts, moved_districts)
+
     def test_generated_schedule_matches_checked_in_csv(self):
         streets = all_streets["Litovel"] + mistni_casti
         generator = calendar_generator.WasteCollectionCalendarGenerator(
