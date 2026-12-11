@@ -744,14 +744,28 @@ LOCATION:Víska\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Plast svoz – Víska
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+SUMMARY:Změna: Plast svoz – Víska
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 DTSTAMP:20250101T000000Z
-UID:viska-plastics-2026-12-14@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Plast) – Víska\, Litovel
+UID:viska-plastics-2026-12-15@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Plast) – Víska\, Litovel\nTermín přesunut z 
+ 14. 12. 2026 na 15. 12. 2026.\nFCC Litovel přesouvá svoz plastů v šest
+ i místních částech z pondělí 14. 12. na úterý 15. 12. 2026.
 LOCATION:Víska\, Litovel
 TRANSP:TRANSPARENT
+URL:https://svoz.litovle.cz/ulice/viska/
+X-SVOZ-ARCHIVE-URL:https://web.archive.org/web/20261211082707/https://www.
+ litovel.eu/cs/urad/uredni-deska/aktualni-informace/zmena-svozu-plastu-v-po
+ ndeli-14-prosince-v-mistnich-castech.html
+X-SVOZ-CHANGE-MESSAGE:FCC Litovel přesouvá svoz plastů v šesti místn
+ ích částech z pondělí 14. 12. na úterý 15. 12. 2026.
+X-SVOZ-EXCEPTION-ID:2026-12-14-plast-mistni-casti-posun-2026-12-15
+X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20261214
+X-SVOZ-SOURCE-TITLE:Změna svozu plastů v pondělí 14. prosince v místn
+ ích částech
+X-SVOZ-SOURCE-URL:https://www.litovel.eu/cs/urad/uredni-deska/aktualni-inf
+ ormace/zmena-svozu-plastu-v-pondeli-14-prosince-v-mistnich-castech.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Víska
