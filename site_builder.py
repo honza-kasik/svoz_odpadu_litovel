@@ -926,7 +926,16 @@ def build_location_list(streets):
         slug = slugify(street)
         items += f'<li><a href="/ulice/{slug}/">{escape(street)}</a></li>\n'
 
-    news_items = build_year_news(config.year)
+    news_sections = []
+    for year in reversed(project_config.calendar_years):
+        news_items = build_year_news(year)
+        if news_items:
+            news_sections.append(f"""
+    <h3>{year}</h3>
+    <ul>
+      {news_items}
+    </ul>""")
+    news_html = "".join(news_sections)
 
     return f"""
 <div id="introText">
@@ -964,11 +973,7 @@ def build_location_list(streets):
     <li>okamžitá aktualizace při změně termínu svozu</li>
     <li>označené změněné termíny svozu v kalendáři</li>
     </ul>
-    <h2>Změny svozu a novinky v roce {config.year}</h2>
-    <p>Seznam změn svozu odpadu v Litovli a místních částech v roce {config.year}, seřazený od nejnovějších oznámení:</p>
-    <ul>
-      {news_items}
-    </ul>
+    <h2>Změny svozu a novinky</h2>{news_html}
 </div>
 <div id="locationList">
     <h2>Lokace svozu odpadu v {config.city_v} v roce {config.year}</h2>

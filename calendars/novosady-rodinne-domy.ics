@@ -804,14 +804,28 @@ LOCATION:Novosady - rodinné domy\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Papír svoz – Novosady - rodinné domy
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+SUMMARY:Změna: Papír svoz – Novosady - rodinné domy
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
 DTSTAMP:20250101T000000Z
-UID:novosady-rodinne-domy-paper-2026-12-21@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Novosady - rodinné domy\, Litovel
+UID:novosady-rodinne-domy-paper-2026-12-22@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Novosady - rodinné domy\, Litovel\nT
+ ermín přesunut z 21. 12. 2026 na 22. 12. 2026.\nV Litovli se svoz papír
+ u z nádob o objemu 240 l přesouvá z pondělí 21. 12. na úterý 22. 12
+ . 2026.
 LOCATION:Novosady - rodinné domy\, Litovel
 TRANSP:TRANSPARENT
+URL:https://svoz.litovle.cz/ulice/novosady-rodinne-domy/
+X-SVOZ-ARCHIVE-URL:https://web.archive.org/web/20261217112812/https://www.
+ litovel.eu/cs/urad/uredni-deska/aktualni-informace/zmena-svozu-odpadu-v-do
+ be-svatku.html
+X-SVOZ-CHANGE-MESSAGE:V Litovli se svoz papíru z nádob o objemu 240 l p
+ řesouvá z pondělí 21. 12. na úterý 22. 12. 2026.
+X-SVOZ-EXCEPTION-ID:2026-12-21-papir-litovel-posun-2026-12-22
+X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20261221
+X-SVOZ-SOURCE-TITLE:Změna svozu odpadů v době svátků
+X-SVOZ-SOURCE-URL:https://www.litovel.eu/cs/urad/uredni-deska/aktualni-inf
+ ormace/zmena-svozu-odpadu-v-dobe-svatku.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Novosady - rodinné domy

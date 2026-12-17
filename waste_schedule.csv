@@ -71,7 +71,7 @@
 2026-12-07,plastics,1. máje,0
 2026-12-09,bio,1. máje,0
 2026-12-10,generic,1. máje,0
-2026-12-21,paper,1. máje,0
+2026-12-22,paper,1. máje,1
 2026-12-24,generic,1. máje,0
 2027-01-11,plastics,1. máje,0
 2027-01-14,generic,1. máje,0
@@ -222,7 +222,7 @@
 2026-12-07,plastics,B. Němcové,0
 2026-12-09,bio,B. Němcové,0
 2026-12-17,generic,B. Němcové,0
-2026-12-21,paper,B. Němcové,0
+2026-12-22,paper,B. Němcové,1
 2026-12-31,generic,B. Němcové,0
 2027-01-07,generic,B. Němcové,0
 2027-01-11,plastics,B. Němcové,0
@@ -372,8 +372,8 @@
 2026-12-07,plastics,Bezručova,0
 2026-12-07,generic,Bezručova,0
 2026-12-09,bio,Bezručova,0
-2026-12-21,paper,Bezručova,0
 2026-12-21,generic,Bezručova,0
+2026-12-22,paper,Bezručova,1
 2027-01-11,plastics,Bezručova,0
 2027-01-11,generic,Bezručova,0
 2027-01-20,bio,Bezručova,0
@@ -522,7 +522,7 @@
 2026-12-07,plastics,Boskovicova,0
 2026-12-09,bio,Boskovicova,0
 2026-12-10,generic,Boskovicova,0
-2026-12-21,paper,Boskovicova,0
+2026-12-22,paper,Boskovicova,1
 2026-12-24,generic,Boskovicova,0
 2027-01-11,plastics,Boskovicova,0
 2027-01-14,generic,Boskovicova,0
@@ -672,7 +672,7 @@
 2026-12-07,plastics,Cholinská,0
 2026-12-09,bio,Cholinská,0
 2026-12-14,generic,Cholinská,0
-2026-12-21,paper,Cholinská,0
+2026-12-22,paper,Cholinská,1
 2026-12-28,generic,Cholinská,0
 2027-01-04,generic,Cholinská,0
 2027-01-11,plastics,Cholinská,0
@@ -822,8 +822,8 @@
 2026-12-07,plastics,Družstevní,0
 2026-12-07,generic,Družstevní,0
 2026-12-09,bio,Družstevní,0
-2026-12-21,paper,Družstevní,0
 2026-12-21,generic,Družstevní,0
+2026-12-22,paper,Družstevní,1
 2027-01-11,plastics,Družstevní,0
 2027-01-11,generic,Družstevní,0
 2027-01-20,bio,Družstevní,0
@@ -972,7 +972,7 @@
 2026-12-07,plastics,Dukelská,0
 2026-12-09,bio,Dukelská,0
 2026-12-14,generic,Dukelská,0
-2026-12-21,paper,Dukelská,0
+2026-12-22,paper,Dukelská,1
 2026-12-28,generic,Dukelská,0
 2027-01-04,generic,Dukelská,0
 2027-01-11,plastics,Dukelská,0
@@ -1122,7 +1122,7 @@
 2026-12-07,plastics,G. Frištenského,0
 2026-12-09,bio,G. Frištenského,0
 2026-12-10,generic,G. Frištenského,0
-2026-12-21,paper,G. Frištenského,0
+2026-12-22,paper,G. Frištenského,1
 2026-12-24,generic,G. Frištenského,0
 2027-01-11,plastics,G. Frištenského,0
 2027-01-14,generic,G. Frištenského,0
@@ -1272,7 +1272,7 @@
 2026-12-07,plastics,Gemerská - rodinné domy,0
 2026-12-09,bio,Gemerská - rodinné domy,0
 2026-12-15,generic,Gemerská - rodinné domy,0
-2026-12-21,paper,Gemerská - rodinné domy,0
+2026-12-22,paper,Gemerská - rodinné domy,1
 2026-12-29,generic,Gemerská - rodinné domy,0
 2027-01-05,generic,Gemerská - rodinné domy,0
 2027-01-11,plastics,Gemerská - rodinné domy,0
@@ -1448,7 +1448,7 @@
 2026-12-09,bio,Gemerská - sídliště,0
 2026-12-10,generic,Gemerská - sídliště,0
 2026-12-17,generic,Gemerská - sídliště,0
-2026-12-21,paper,Gemerská - sídliště,0
+2026-12-22,paper,Gemerská - sídliště,1
 2026-12-24,generic,Gemerská - sídliště,0
 2026-12-31,generic,Gemerská - sídliště,0
 2027-01-07,generic,Gemerská - sídliště,0
@@ -1625,7 +1625,7 @@
 2026-12-07,plastics,Havlíčkova,0
 2026-12-09,bio,Havlíčkova,0
 2026-12-10,generic,Havlíčkova,0
-2026-12-21,paper,Havlíčkova,0
+2026-12-22,paper,Havlíčkova,1
 2026-12-24,generic,Havlíčkova,0
 2027-01-11,plastics,Havlíčkova,0
 2027-01-14,generic,Havlíčkova,0
@@ -1775,7 +1775,7 @@
 2026-12-07,plastics,Hrnčířská,0
 2026-12-09,bio,Hrnčířská,0
 2026-12-15,generic,Hrnčířská,0
-2026-12-21,paper,Hrnčířská,0
+2026-12-22,paper,Hrnčířská,1
 2026-12-29,generic,Hrnčířská,0
 2027-01-05,generic,Hrnčířská,0
 2027-01-11,plastics,Hrnčířská,0
@@ -1925,8 +1925,8 @@
 2026-12-07,plastics,Husova,0
 2026-12-07,generic,Husova,0
 2026-12-09,bio,Husova,0
-2026-12-21,paper,Husova,0
 2026-12-21,generic,Husova,0
+2026-12-22,paper,Husova,1
 2027-01-11,plastics,Husova,0
 2027-01-11,generic,Husova,0
 2027-01-20,bio,Husova,0
@@ -2075,7 +2075,7 @@
 2026-12-07,plastics,Javoříčská,0
 2026-12-09,bio,Javoříčská,0
 2026-12-14,generic,Javoříčská,0
-2026-12-21,paper,Javoříčská,0
+2026-12-22,paper,Javoříčská,1
 2026-12-28,generic,Javoříčská,0
 2027-01-04,generic,Javoříčská,0
 2027-01-11,plastics,Javoříčská,0
@@ -2225,8 +2225,8 @@
 2026-12-07,plastics,Jiráskova,0
 2026-12-07,generic,Jiráskova,0
 2026-12-09,bio,Jiráskova,0
-2026-12-21,paper,Jiráskova,0
 2026-12-21,generic,Jiráskova,0
+2026-12-22,paper,Jiráskova,1
 2027-01-11,plastics,Jiráskova,0
 2027-01-11,generic,Jiráskova,0
 2027-01-20,bio,Jiráskova,0
@@ -2375,7 +2375,7 @@
 2026-12-07,plastics,Jungmannova,0
 2026-12-09,bio,Jungmannova,0
 2026-12-10,generic,Jungmannova,0
-2026-12-21,paper,Jungmannova,0
+2026-12-22,paper,Jungmannova,1
 2026-12-24,generic,Jungmannova,0
 2027-01-11,plastics,Jungmannova,0
 2027-01-14,generic,Jungmannova,0
@@ -2551,7 +2551,7 @@
 2026-12-09,bio,Karla Sedláka - sídliště,0
 2026-12-10,generic,Karla Sedláka - sídliště,0
 2026-12-17,generic,Karla Sedláka - sídliště,0
-2026-12-21,paper,Karla Sedláka - sídliště,0
+2026-12-22,paper,Karla Sedláka - sídliště,1
 2026-12-24,generic,Karla Sedláka - sídliště,0
 2026-12-31,generic,Karla Sedláka - sídliště,0
 2027-01-07,generic,Karla Sedláka - sídliště,0
@@ -2703,7 +2703,7 @@
 2026-11-25,bio,Karlov,0
 2026-12-07,plastics,Karlov,0
 2026-12-09,bio,Karlov,0
-2026-12-21,paper,Karlov,0
+2026-12-22,paper,Karlov,1
 2027-01-11,plastics,Karlov,0
 2027-01-20,bio,Karlov,0
 2027-01-25,paper,Karlov,0
@@ -2826,8 +2826,8 @@
 2026-12-07,plastics,Karlovská,0
 2026-12-07,generic,Karlovská,0
 2026-12-09,bio,Karlovská,0
-2026-12-21,paper,Karlovská,0
 2026-12-21,generic,Karlovská,0
+2026-12-22,paper,Karlovská,1
 2027-01-11,plastics,Karlovská,0
 2027-01-11,generic,Karlovská,0
 2027-01-20,bio,Karlovská,0
@@ -2977,7 +2977,7 @@
 2026-12-07,plastics,Kollárova,0
 2026-12-09,bio,Kollárova,0
 2026-12-17,generic,Kollárova,0
-2026-12-21,paper,Kollárova,0
+2026-12-22,paper,Kollárova,1
 2026-12-31,generic,Kollárova,0
 2027-01-07,generic,Kollárova,0
 2027-01-11,plastics,Kollárova,0
@@ -3128,7 +3128,7 @@
 2026-12-07,plastics,Komenského,0
 2026-12-09,bio,Komenského,0
 2026-12-17,generic,Komenského,0
-2026-12-21,paper,Komenského,0
+2026-12-22,paper,Komenského,1
 2026-12-31,generic,Komenského,0
 2027-01-07,generic,Komenského,0
 2027-01-11,plastics,Komenského,0
@@ -3278,7 +3278,7 @@
 2026-12-07,plastics,Komárov,0
 2026-12-09,bio,Komárov,0
 2026-12-14,generic,Komárov,0
-2026-12-21,paper,Komárov,0
+2026-12-22,paper,Komárov,1
 2026-12-28,generic,Komárov,0
 2027-01-04,generic,Komárov,0
 2027-01-11,plastics,Komárov,0
@@ -3429,7 +3429,7 @@
 2026-12-10,bio,Kosmonautů,0
 2026-12-14,plastics,Kosmonautů,0
 2026-12-17,generic,Kosmonautů,0
-2026-12-21,paper,Kosmonautů,0
+2026-12-22,paper,Kosmonautů,1
 2026-12-31,generic,Kosmonautů,0
 2027-01-07,generic,Kosmonautů,0
 2027-01-18,plastics,Kosmonautů,0
@@ -3579,7 +3579,7 @@
 2026-12-07,plastics,Kostelní,0
 2026-12-09,bio,Kostelní,0
 2026-12-10,generic,Kostelní,0
-2026-12-21,paper,Kostelní,0
+2026-12-22,paper,Kostelní,1
 2026-12-24,generic,Kostelní,0
 2027-01-11,plastics,Kostelní,0
 2027-01-14,generic,Kostelní,0
@@ -3704,7 +3704,7 @@
 2026-11-25,bio,Koupaliště,0
 2026-12-07,plastics,Koupaliště,0
 2026-12-09,bio,Koupaliště,0
-2026-12-21,paper,Koupaliště,0
+2026-12-22,paper,Koupaliště,1
 2027-01-11,plastics,Koupaliště,0
 2027-01-20,bio,Koupaliště,0
 2027-01-25,paper,Koupaliště,0
@@ -3828,7 +3828,7 @@
 2026-12-10,bio,Králova,0
 2026-12-14,plastics,Králova,0
 2026-12-17,generic,Králova,0
-2026-12-21,paper,Králova,0
+2026-12-22,paper,Králova,1
 2026-12-31,generic,Králova,0
 2027-01-07,generic,Králova,0
 2027-01-18,plastics,Králova,0
@@ -3978,7 +3978,7 @@
 2026-12-07,plastics,Kysucká,0
 2026-12-09,bio,Kysucká,0
 2026-12-16,generic,Kysucká,0
-2026-12-21,paper,Kysucká,0
+2026-12-22,paper,Kysucká,1
 2026-12-30,generic,Kysucká,0
 2027-01-06,generic,Kysucká,0
 2027-01-11,plastics,Kysucká,0
@@ -4103,7 +4103,7 @@
 2026-11-25,bio,Lesní zátiší,0
 2026-12-07,plastics,Lesní zátiší,0
 2026-12-09,bio,Lesní zátiší,0
-2026-12-21,paper,Lesní zátiší,0
+2026-12-22,paper,Lesní zátiší,1
 2027-01-11,plastics,Lesní zátiší,0
 2027-01-20,bio,Lesní zátiší,0
 2027-01-25,paper,Lesní zátiší,0
@@ -4226,7 +4226,7 @@
 2026-12-07,plastics,Lidická,0
 2026-12-09,bio,Lidická,0
 2026-12-16,generic,Lidická,0
-2026-12-21,paper,Lidická,0
+2026-12-22,paper,Lidická,1
 2026-12-30,generic,Lidická,0
 2027-01-06,generic,Lidická,0
 2027-01-11,plastics,Lidická,0
@@ -4377,7 +4377,7 @@
 2026-12-07,plastics,Loštická,0
 2026-12-10,bio,Loštická,0
 2026-12-17,generic,Loštická,0
-2026-12-21,paper,Loštická,0
+2026-12-22,paper,Loštická,1
 2026-12-31,generic,Loštická,0
 2027-01-07,generic,Loštická,0
 2027-01-11,plastics,Loštická,0
@@ -4527,8 +4527,8 @@
 2026-12-07,plastics,Lužní,0
 2026-12-07,generic,Lužní,0
 2026-12-09,bio,Lužní,0
-2026-12-21,paper,Lužní,0
 2026-12-21,generic,Lužní,0
+2026-12-22,paper,Lužní,1
 2027-01-11,plastics,Lužní,0
 2027-01-11,generic,Lužní,0
 2027-01-20,bio,Lužní,0
@@ -4677,7 +4677,7 @@
 2026-12-07,plastics,Masarykova,0
 2026-12-09,bio,Masarykova,0
 2026-12-10,generic,Masarykova,0
-2026-12-21,paper,Masarykova,0
+2026-12-22,paper,Masarykova,1
 2026-12-24,generic,Masarykova,0
 2027-01-11,plastics,Masarykova,0
 2027-01-14,generic,Masarykova,0
@@ -4828,7 +4828,7 @@
 2026-12-07,plastics,Mlýnská,0
 2026-12-09,bio,Mlýnská,0
 2026-12-17,generic,Mlýnská,0
-2026-12-21,paper,Mlýnská,0
+2026-12-22,paper,Mlýnská,1
 2026-12-31,generic,Mlýnská,0
 2027-01-07,generic,Mlýnská,0
 2027-01-11,plastics,Mlýnská,0
@@ -4978,7 +4978,7 @@
 2026-12-07,plastics,Nasobůrská,0
 2026-12-09,bio,Nasobůrská,0
 2026-12-10,generic,Nasobůrská,0
-2026-12-21,paper,Nasobůrská,0
+2026-12-22,paper,Nasobůrská,1
 2026-12-24,generic,Nasobůrská,0
 2027-01-11,plastics,Nasobůrská,0
 2027-01-14,generic,Nasobůrská,0
@@ -5154,7 +5154,7 @@
 2026-12-09,bio,Novosady - sídliště,0
 2026-12-10,generic,Novosady - sídliště,0
 2026-12-17,generic,Novosady - sídliště,0
-2026-12-21,paper,Novosady - sídliště,0
+2026-12-22,paper,Novosady - sídliště,1
 2026-12-24,generic,Novosady - sídliště,0
 2026-12-31,generic,Novosady - sídliště,0
 2027-01-07,generic,Novosady - sídliště,0
@@ -5332,7 +5332,7 @@
 2026-12-10,bio,Nová,0
 2026-12-14,plastics,Nová,0
 2026-12-17,generic,Nová,0
-2026-12-21,paper,Nová,0
+2026-12-22,paper,Nová,1
 2026-12-31,generic,Nová,0
 2027-01-07,generic,Nová,0
 2027-01-18,plastics,Nová,0
@@ -5482,7 +5482,7 @@
 2026-12-07,plastics,Nábřežní,0
 2026-12-09,bio,Nábřežní,0
 2026-12-10,generic,Nábřežní,0
-2026-12-21,paper,Nábřežní,0
+2026-12-22,paper,Nábřežní,1
 2026-12-24,generic,Nábřežní,0
 2027-01-11,plastics,Nábřežní,0
 2027-01-14,generic,Nábřežní,0
@@ -5632,7 +5632,7 @@
 2026-12-07,plastics,Nádražní,0
 2026-12-09,bio,Nádražní,0
 2026-12-14,generic,Nádražní,0
-2026-12-21,paper,Nádražní,0
+2026-12-22,paper,Nádražní,1
 2026-12-28,generic,Nádražní,0
 2027-01-04,generic,Nádražní,0
 2027-01-11,plastics,Nádražní,0
@@ -5782,7 +5782,7 @@
 2026-12-07,plastics,Nám. Př. Otakara,0
 2026-12-09,bio,Nám. Př. Otakara,0
 2026-12-10,generic,Nám. Př. Otakara,0
-2026-12-21,paper,Nám. Př. Otakara,0
+2026-12-22,paper,Nám. Př. Otakara,1
 2026-12-24,generic,Nám. Př. Otakara,0
 2027-01-11,plastics,Nám. Př. Otakara,0
 2027-01-14,generic,Nám. Př. Otakara,0
@@ -5932,7 +5932,7 @@
 2026-12-07,plastics,Olomoucká,0
 2026-12-09,bio,Olomoucká,0
 2026-12-14,generic,Olomoucká,0
-2026-12-21,paper,Olomoucká,0
+2026-12-22,paper,Olomoucká,1
 2026-12-28,generic,Olomoucká,0
 2027-01-04,generic,Olomoucká,0
 2027-01-11,plastics,Olomoucká,0
@@ -6082,8 +6082,8 @@
 2026-12-07,plastics,Opletalova,0
 2026-12-07,generic,Opletalova,0
 2026-12-09,bio,Opletalova,0
-2026-12-21,paper,Opletalova,0
 2026-12-21,generic,Opletalova,0
+2026-12-22,paper,Opletalova,1
 2027-01-11,plastics,Opletalova,0
 2027-01-11,generic,Opletalova,0
 2027-01-20,bio,Opletalova,0
@@ -6232,7 +6232,7 @@
 2026-12-07,plastics,Palackého,0
 2026-12-09,bio,Palackého,0
 2026-12-10,generic,Palackého,0
-2026-12-21,paper,Palackého,0
+2026-12-22,paper,Palackého,1
 2026-12-24,generic,Palackého,0
 2027-01-11,plastics,Palackého,0
 2027-01-14,generic,Palackého,0
@@ -6383,7 +6383,7 @@
 2026-12-10,bio,Pavlínka,0
 2026-12-14,plastics,Pavlínka,0
 2026-12-17,generic,Pavlínka,0
-2026-12-21,paper,Pavlínka,0
+2026-12-22,paper,Pavlínka,1
 2026-12-31,generic,Pavlínka,0
 2027-01-07,generic,Pavlínka,0
 2027-01-18,plastics,Pavlínka,0
@@ -6533,7 +6533,7 @@
 2026-12-07,plastics,Poděbradova,0
 2026-12-09,bio,Poděbradova,0
 2026-12-10,generic,Poděbradova,0
-2026-12-21,paper,Poděbradova,0
+2026-12-22,paper,Poděbradova,1
 2026-12-24,generic,Poděbradova,0
 2027-01-11,plastics,Poděbradova,0
 2027-01-14,generic,Poděbradova,0
@@ -6683,7 +6683,7 @@
 2026-12-07,plastics,Polní,0
 2026-12-09,bio,Polní,0
 2026-12-15,generic,Polní,0
-2026-12-21,paper,Polní,0
+2026-12-22,paper,Polní,1
 2026-12-29,generic,Polní,0
 2027-01-05,generic,Polní,0
 2027-01-11,plastics,Polní,0
@@ -6834,7 +6834,7 @@
 2026-12-10,bio,Pošmýlská,0
 2026-12-14,plastics,Pošmýlská,0
 2026-12-17,generic,Pošmýlská,0
-2026-12-21,paper,Pošmýlská,0
+2026-12-22,paper,Pošmýlská,1
 2026-12-31,generic,Pošmýlská,0
 2027-01-07,generic,Pošmýlská,0
 2027-01-18,plastics,Pošmýlská,0
@@ -6984,7 +6984,7 @@
 2026-12-07,plastics,Příčná,0
 2026-12-09,bio,Příčná,0
 2026-12-10,generic,Příčná,0
-2026-12-21,paper,Příčná,0
+2026-12-22,paper,Příčná,1
 2026-12-24,generic,Příčná,0
 2027-01-11,plastics,Příčná,0
 2027-01-14,generic,Příčná,0
@@ -7135,7 +7135,7 @@
 2026-12-07,plastics,Revoluční,0
 2026-12-09,bio,Revoluční,0
 2026-12-17,generic,Revoluční,0
-2026-12-21,paper,Revoluční,0
+2026-12-22,paper,Revoluční,1
 2026-12-31,generic,Revoluční,0
 2027-01-07,generic,Revoluční,0
 2027-01-11,plastics,Revoluční,0
@@ -7285,8 +7285,8 @@
 2026-12-07,plastics,Revúcká,0
 2026-12-07,generic,Revúcká,0
 2026-12-09,bio,Revúcká,0
-2026-12-21,paper,Revúcká,0
 2026-12-21,generic,Revúcká,0
+2026-12-22,paper,Revúcká,1
 2027-01-11,plastics,Revúcká,0
 2027-01-11,generic,Revúcká,0
 2027-01-20,bio,Revúcká,0
@@ -7435,7 +7435,7 @@
 2026-12-07,plastics,Rybníček,0
 2026-12-09,bio,Rybníček,0
 2026-12-15,generic,Rybníček,0
-2026-12-21,paper,Rybníček,0
+2026-12-22,paper,Rybníček,1
 2026-12-29,generic,Rybníček,0
 2027-01-05,generic,Rybníček,0
 2027-01-11,plastics,Rybníček,0
@@ -7586,7 +7586,7 @@
 2026-12-10,bio,Sadová,0
 2026-12-14,plastics,Sadová,0
 2026-12-17,generic,Sadová,0
-2026-12-21,paper,Sadová,0
+2026-12-22,paper,Sadová,1
 2026-12-31,generic,Sadová,0
 2027-01-07,generic,Sadová,0
 2027-01-18,plastics,Sadová,0
@@ -7761,8 +7761,8 @@
 2026-12-07,generic,Severní,0
 2026-12-09,bio,Severní,0
 2026-12-14,generic,Severní,0
-2026-12-21,paper,Severní,0
 2026-12-21,generic,Severní,0
+2026-12-22,paper,Severní,1
 2026-12-28,generic,Severní,0
 2027-01-04,generic,Severní,0
 2027-01-11,plastics,Severní,0
@@ -7938,7 +7938,7 @@
 2026-12-07,plastics,Smyčkova,0
 2026-12-09,bio,Smyčkova,0
 2026-12-10,generic,Smyčkova,0
-2026-12-21,paper,Smyčkova,0
+2026-12-22,paper,Smyčkova,1
 2026-12-24,generic,Smyčkova,0
 2027-01-11,plastics,Smyčkova,0
 2027-01-14,generic,Smyčkova,0
@@ -8088,8 +8088,8 @@
 2026-12-07,plastics,Sochova,0
 2026-12-07,generic,Sochova,0
 2026-12-09,bio,Sochova,0
-2026-12-21,paper,Sochova,0
 2026-12-21,generic,Sochova,0
+2026-12-22,paper,Sochova,1
 2027-01-11,plastics,Sochova,0
 2027-01-11,generic,Sochova,0
 2027-01-20,bio,Sochova,0
@@ -8213,7 +8213,7 @@
 2026-11-25,bio,Sovova,0
 2026-12-07,plastics,Sovova,0
 2026-12-09,bio,Sovova,0
-2026-12-21,paper,Sovova,0
+2026-12-22,paper,Sovova,1
 2027-01-11,plastics,Sovova,0
 2027-01-20,bio,Sovova,0
 2027-01-25,paper,Sovova,0
@@ -8337,7 +8337,7 @@
 2026-12-07,plastics,Staroměstské náměstí,0
 2026-12-09,bio,Staroměstské náměstí,0
 2026-12-17,generic,Staroměstské náměstí,0
-2026-12-21,paper,Staroměstské náměstí,0
+2026-12-22,paper,Staroměstské náměstí,1
 2026-12-31,generic,Staroměstské náměstí,0
 2027-01-07,generic,Staroměstské náměstí,0
 2027-01-11,plastics,Staroměstské náměstí,0
@@ -8562,8 +8562,8 @@
 2026-12-07,plastics,Studentů,0
 2026-12-07,generic,Studentů,0
 2026-12-09,bio,Studentů,0
-2026-12-21,paper,Studentů,0
 2026-12-21,generic,Studentů,0
+2026-12-22,paper,Studentů,1
 2027-01-11,plastics,Studentů,0
 2027-01-11,generic,Studentů,0
 2027-01-20,bio,Studentů,0
@@ -8712,7 +8712,7 @@
 2026-12-07,plastics,Sušilova,0
 2026-12-09,bio,Sušilova,0
 2026-12-15,generic,Sušilova,0
-2026-12-21,paper,Sušilova,0
+2026-12-22,paper,Sušilova,1
 2026-12-29,generic,Sušilova,0
 2027-01-05,generic,Sušilova,0
 2027-01-11,plastics,Sušilova,0
@@ -8862,7 +8862,7 @@
 2026-12-07,plastics,Svatoplukova,0
 2026-12-09,bio,Svatoplukova,0
 2026-12-14,generic,Svatoplukova,0
-2026-12-21,paper,Svatoplukova,0
+2026-12-22,paper,Svatoplukova,1
 2026-12-28,generic,Svatoplukova,0
 2027-01-04,generic,Svatoplukova,0
 2027-01-11,plastics,Svatoplukova,0
@@ -8987,7 +8987,7 @@
 2026-11-25,bio,Tichá,0
 2026-12-07,plastics,Tichá,0
 2026-12-09,bio,Tichá,0
-2026-12-21,paper,Tichá,0
+2026-12-22,paper,Tichá,1
 2027-01-11,plastics,Tichá,0
 2027-01-20,bio,Tichá,0
 2027-01-25,paper,Tichá,0
@@ -9110,7 +9110,7 @@
 2026-12-07,plastics,Třebízského,0
 2026-12-09,bio,Třebízského,0
 2026-12-10,generic,Třebízského,0
-2026-12-21,paper,Třebízského,0
+2026-12-22,paper,Třebízského,1
 2026-12-24,generic,Třebízského,0
 2027-01-11,plastics,Třebízského,0
 2027-01-14,generic,Třebízského,0
@@ -9235,7 +9235,7 @@
 2026-11-25,bio,Třídvorská,0
 2026-12-07,plastics,Třídvorská,0
 2026-12-09,bio,Třídvorská,0
-2026-12-21,paper,Třídvorská,0
+2026-12-22,paper,Třídvorská,1
 2027-01-11,plastics,Třídvorská,0
 2027-01-20,bio,Třídvorská,0
 2027-01-25,paper,Třídvorská,0
@@ -9359,7 +9359,7 @@
 2026-12-10,bio,U Stadionu,0
 2026-12-14,plastics,U Stadionu,0
 2026-12-17,generic,U Stadionu,0
-2026-12-21,paper,U Stadionu,0
+2026-12-22,paper,U Stadionu,1
 2026-12-31,generic,U Stadionu,0
 2027-01-07,generic,U Stadionu,0
 2027-01-18,plastics,U Stadionu,0
@@ -9509,7 +9509,7 @@
 2026-12-07,plastics,Uničovská,0
 2026-12-10,bio,Uničovská,0
 2026-12-15,generic,Uničovská,0
-2026-12-21,paper,Uničovská,0
+2026-12-22,paper,Uničovská,1
 2026-12-29,generic,Uničovská,0
 2027-01-05,generic,Uničovská,0
 2027-01-11,plastics,Uničovská,0
@@ -9685,7 +9685,7 @@
 2026-12-09,bio,Uničovská - sídliště,0
 2026-12-10,generic,Uničovská - sídliště,0
 2026-12-17,generic,Uničovská - sídliště,0
-2026-12-21,paper,Uničovská - sídliště,0
+2026-12-22,paper,Uničovská - sídliště,1
 2026-12-24,generic,Uničovská - sídliště,0
 2026-12-31,generic,Uničovská - sídliště,0
 2027-01-07,generic,Uničovská - sídliště,0
@@ -9862,7 +9862,7 @@
 2026-12-07,plastics,Vlašímova,0
 2026-12-09,bio,Vlašímova,0
 2026-12-10,generic,Vlašímova,0
-2026-12-21,paper,Vlašímova,0
+2026-12-22,paper,Vlašímova,1
 2026-12-24,generic,Vlašímova,0
 2027-01-11,plastics,Vlašímova,0
 2027-01-14,generic,Vlašímova,0
@@ -10012,7 +10012,7 @@
 2026-12-07,plastics,Vodní,0
 2026-12-09,bio,Vodní,0
 2026-12-10,generic,Vodní,0
-2026-12-21,paper,Vodní,0
+2026-12-22,paper,Vodní,1
 2026-12-24,generic,Vodní,0
 2027-01-11,plastics,Vodní,0
 2027-01-14,generic,Vodní,0
@@ -10162,7 +10162,7 @@
 2026-12-07,plastics,Vítězná,0
 2026-12-09,bio,Vítězná,0
 2026-12-16,generic,Vítězná,0
-2026-12-21,paper,Vítězná,0
+2026-12-22,paper,Vítězná,1
 2026-12-30,generic,Vítězná,0
 2027-01-06,generic,Vítězná,0
 2027-01-11,plastics,Vítězná,0
@@ -10313,7 +10313,7 @@
 2026-12-10,bio,Wolkerova,0
 2026-12-14,plastics,Wolkerova,0
 2026-12-17,generic,Wolkerova,0
-2026-12-21,paper,Wolkerova,0
+2026-12-22,paper,Wolkerova,1
 2026-12-31,generic,Wolkerova,0
 2027-01-07,generic,Wolkerova,0
 2027-01-18,plastics,Wolkerova,0
@@ -10464,7 +10464,7 @@
 2026-12-10,bio,Zahradní,0
 2026-12-14,plastics,Zahradní,0
 2026-12-17,generic,Zahradní,0
-2026-12-21,paper,Zahradní,0
+2026-12-22,paper,Zahradní,1
 2026-12-31,generic,Zahradní,0
 2027-01-07,generic,Zahradní,0
 2027-01-18,plastics,Zahradní,0
@@ -10615,7 +10615,7 @@
 2026-12-07,plastics,nám. Svobody,0
 2026-12-09,bio,nám. Svobody,0
 2026-12-17,generic,nám. Svobody,0
-2026-12-21,paper,nám. Svobody,0
+2026-12-22,paper,nám. Svobody,1
 2026-12-31,generic,nám. Svobody,0
 2027-01-07,generic,nám. Svobody,0
 2027-01-11,plastics,nám. Svobody,0
@@ -10791,7 +10791,7 @@
 2026-12-09,bio,Vítězná - sídliště,0
 2026-12-10,generic,Vítězná - sídliště,0
 2026-12-17,generic,Vítězná - sídliště,0
-2026-12-21,paper,Vítězná - sídliště,0
+2026-12-22,paper,Vítězná - sídliště,1
 2026-12-24,generic,Vítězná - sídliště,0
 2026-12-31,generic,Vítězná - sídliště,0
 2027-01-07,generic,Vítězná - sídliště,0
@@ -10968,7 +10968,7 @@
 2026-12-07,plastics,Červenská,0
 2026-12-09,bio,Červenská,0
 2026-12-15,generic,Červenská,0
-2026-12-21,paper,Červenská,0
+2026-12-22,paper,Červenská,1
 2026-12-29,generic,Červenská,0
 2027-01-05,generic,Červenská,0
 2027-01-11,plastics,Červenská,0
@@ -11118,8 +11118,8 @@
 2026-12-07,plastics,Čihadlo,0
 2026-12-07,generic,Čihadlo,0
 2026-12-09,bio,Čihadlo,0
-2026-12-21,paper,Čihadlo,0
 2026-12-21,generic,Čihadlo,0
+2026-12-22,paper,Čihadlo,1
 2027-01-11,plastics,Čihadlo,0
 2027-01-11,generic,Čihadlo,0
 2027-01-20,bio,Čihadlo,0
@@ -11268,8 +11268,8 @@
 2026-12-07,plastics,Čs. armády,0
 2026-12-07,generic,Čs. armády,0
 2026-12-09,bio,Čs. armády,0
-2026-12-21,paper,Čs. armády,0
 2026-12-21,generic,Čs. armády,0
+2026-12-22,paper,Čs. armády,1
 2027-01-11,plastics,Čs. armády,0
 2027-01-11,generic,Čs. armády,0
 2027-01-20,bio,Čs. armády,0
@@ -11418,7 +11418,7 @@
 2026-12-07,plastics,Šafaříkova,0
 2026-12-09,bio,Šafaříkova,0
 2026-12-10,generic,Šafaříkova,0
-2026-12-21,paper,Šafaříkova,0
+2026-12-22,paper,Šafaříkova,1
 2026-12-24,generic,Šafaříkova,0
 2027-01-11,plastics,Šafaříkova,0
 2027-01-14,generic,Šafaříkova,0
@@ -11568,8 +11568,8 @@
 2026-12-07,plastics,Šargounská,0
 2026-12-07,generic,Šargounská,0
 2026-12-09,bio,Šargounská,0
-2026-12-21,paper,Šargounská,0
 2026-12-21,generic,Šargounská,0
+2026-12-22,paper,Šargounská,1
 2027-01-11,plastics,Šargounská,0
 2027-01-11,generic,Šargounská,0
 2027-01-20,bio,Šargounská,0
@@ -11718,8 +11718,8 @@
 2026-12-07,plastics,Šemberova,0
 2026-12-07,generic,Šemberova,0
 2026-12-09,bio,Šemberova,0
-2026-12-21,paper,Šemberova,0
 2026-12-21,generic,Šemberova,0
+2026-12-22,paper,Šemberova,1
 2027-01-11,plastics,Šemberova,0
 2027-01-11,generic,Šemberova,0
 2027-01-20,bio,Šemberova,0
@@ -11843,7 +11843,7 @@
 2026-11-25,bio,Šerhovní,0
 2026-12-07,plastics,Šerhovní,0
 2026-12-09,bio,Šerhovní,0
-2026-12-21,paper,Šerhovní,0
+2026-12-22,paper,Šerhovní,1
 2027-01-11,plastics,Šerhovní,0
 2027-01-20,bio,Šerhovní,0
 2027-01-25,paper,Šerhovní,0
@@ -11966,8 +11966,8 @@
 2026-12-07,plastics,Šmakalova,0
 2026-12-07,generic,Šmakalova,0
 2026-12-09,bio,Šmakalova,0
-2026-12-21,paper,Šmakalova,0
 2026-12-21,generic,Šmakalova,0
+2026-12-22,paper,Šmakalova,1
 2027-01-11,plastics,Šmakalova,0
 2027-01-11,generic,Šmakalova,0
 2027-01-20,bio,Šmakalova,0
@@ -12116,7 +12116,7 @@
 2026-12-07,plastics,Štefánikova,0
 2026-12-09,bio,Štefánikova,0
 2026-12-14,generic,Štefánikova,0
-2026-12-21,paper,Štefánikova,0
+2026-12-22,paper,Štefánikova,1
 2026-12-28,generic,Štefánikova,0
 2027-01-04,generic,Štefánikova,0
 2027-01-11,plastics,Štefánikova,0
@@ -12266,8 +12266,8 @@
 2026-12-07,plastics,Švermova,0
 2026-12-07,generic,Švermova,0
 2026-12-09,bio,Švermova,0
-2026-12-21,paper,Švermova,0
 2026-12-21,generic,Švermova,0
+2026-12-22,paper,Švermova,1
 2027-01-11,plastics,Švermova,0
 2027-01-11,generic,Švermova,0
 2027-01-20,bio,Švermova,0
@@ -12416,7 +12416,7 @@
 2026-12-07,plastics,Švédská,0
 2026-12-09,bio,Švédská,0
 2026-12-10,generic,Švédská,0
-2026-12-21,paper,Švédská,0
+2026-12-22,paper,Švédská,1
 2026-12-24,generic,Švédská,0
 2027-01-11,plastics,Švédská,0
 2027-01-14,generic,Švédská,0
@@ -12566,7 +12566,7 @@
 2026-12-07,plastics,Žerotínova,0
 2026-12-09,bio,Žerotínova,0
 2026-12-15,generic,Žerotínova,0
-2026-12-21,paper,Žerotínova,0
+2026-12-22,paper,Žerotínova,1
 2026-12-29,generic,Žerotínova,0
 2027-01-05,generic,Žerotínova,0
 2027-01-11,plastics,Žerotínova,0
@@ -12716,7 +12716,7 @@
 2026-12-07,plastics,Novosady - rodinné domy,0
 2026-12-09,bio,Novosady - rodinné domy,0
 2026-12-15,generic,Novosady - rodinné domy,0
-2026-12-21,paper,Novosady - rodinné domy,0
+2026-12-22,paper,Novosady - rodinné domy,1
 2026-12-29,generic,Novosady - rodinné domy,0
 2027-01-05,generic,Novosady - rodinné domy,0
 2027-01-11,plastics,Novosady - rodinné domy,0
@@ -12866,7 +12866,7 @@
 2026-12-07,plastics,Severní - rodinné domy,0
 2026-12-09,bio,Severní - rodinné domy,0
 2026-12-15,generic,Severní - rodinné domy,0
-2026-12-21,paper,Severní - rodinné domy,0
+2026-12-22,paper,Severní - rodinné domy,1
 2026-12-29,generic,Severní - rodinné domy,0
 2027-01-05,generic,Severní - rodinné domy,0
 2027-01-11,plastics,Severní - rodinné domy,0
@@ -13314,7 +13314,7 @@
 2026-12-07,bio,Chudobín,0
 2026-12-11,plastics,Chudobín,0
 2026-12-16,generic,Chudobín,0
-2026-12-25,paper,Chudobín,0
+2026-12-23,paper,Chudobín,1
 2026-12-30,generic,Chudobín,0
 2027-01-06,generic,Chudobín,0
 2027-01-15,plastics,Chudobín,0
@@ -13465,7 +13465,7 @@
 2026-12-07,bio,Myslechovice,0
 2026-12-11,plastics,Myslechovice,0
 2026-12-18,generic,Myslechovice,0
-2026-12-25,paper,Myslechovice,0
+2026-12-23,paper,Myslechovice,1
 2027-01-08,generic,Myslechovice,0
 2027-01-15,plastics,Myslechovice,0
 2027-01-18,bio,Myslechovice,0
@@ -13763,7 +13763,7 @@
 2026-12-07,bio,Nová Ves,0
 2026-12-11,plastics,Nová Ves,0
 2026-12-16,generic,Nová Ves,0
-2026-12-25,paper,Nová Ves,0
+2026-12-23,paper,Nová Ves,1
 2026-12-30,generic,Nová Ves,0
 2027-01-06,generic,Nová Ves,0
 2027-01-15,plastics,Nová Ves,0
@@ -14211,7 +14211,7 @@
 2026-12-07,bio,Savín,0
 2026-12-11,plastics,Savín,0
 2026-12-16,generic,Savín,0
-2026-12-25,paper,Savín,0
+2026-12-23,paper,Savín,1
 2026-12-30,generic,Savín,0
 2027-01-06,generic,Savín,0
 2027-01-15,plastics,Savín,0
@@ -14361,7 +14361,7 @@
 2026-12-10,bio,Tři Dvory,0
 2026-12-11,plastics,Tři Dvory,0
 2026-12-16,generic,Tři Dvory,0
-2026-12-25,paper,Tři Dvory,0
+2026-12-23,paper,Tři Dvory,1
 2026-12-30,generic,Tři Dvory,0
 2027-01-06,generic,Tři Dvory,0
 2027-01-15,plastics,Tři Dvory,0

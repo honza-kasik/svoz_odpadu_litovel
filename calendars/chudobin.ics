@@ -750,14 +750,29 @@ LOCATION:Chudobín\, Litovel
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Papír svoz – Chudobín
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
+SUMMARY:Změna: Papír svoz – Chudobín
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
 DTSTAMP:20250101T000000Z
-UID:chudobin-paper-2026-12-25@svoz.litovle.cz
-DESCRIPTION:Svoz odpadu (Papír) – Chudobín\, Litovel
+UID:chudobin-paper-2026-12-23@svoz.litovle.cz
+DESCRIPTION:Svoz odpadu (Papír) – Chudobín\, Litovel\nTermín přesunu
+ t z 25. 12. 2026 na 23. 12. 2026.\nV Chudobíně\, Myslechovicích\, Nové
+  Vsi\, Savíně a Třech Dvorech se svoz papíru z nádob o objemu 240 l p
+ řesouvá z pátku 25. 12. na středu 23. 12. 2026.
 LOCATION:Chudobín\, Litovel
 TRANSP:TRANSPARENT
+URL:https://svoz.litovle.cz/ulice/chudobin/
+X-SVOZ-ARCHIVE-URL:https://web.archive.org/web/20261217112812/https://www.
+ litovel.eu/cs/urad/uredni-deska/aktualni-informace/zmena-svozu-odpadu-v-do
+ be-svatku.html
+X-SVOZ-CHANGE-MESSAGE:V Chudobíně\, Myslechovicích\, Nové Vsi\, Savín
+ ě a Třech Dvorech se svoz papíru z nádob o objemu 240 l přesouvá z p
+ átku 25. 12. na středu 23. 12. 2026.
+X-SVOZ-EXCEPTION-ID:2026-12-25-papir-mistni-casti-posun-2026-12-23
+X-SVOZ-ORIGINAL-DATE;VALUE=DATE:20261225
+X-SVOZ-SOURCE-TITLE:Změna svozu odpadů v době svátků
+X-SVOZ-SOURCE-URL:https://www.litovel.eu/cs/urad/uredni-deska/aktualni-inf
+ ormace/zmena-svozu-odpadu-v-dobe-svatku.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Směsný odpad svoz – Chudobín
