@@ -69,6 +69,7 @@ from site_builder import (
     build_bio_site_detail,
     build_bio_year_notice,
     build_fallback_table,
+    build_location_list,
     build_nearby_bio_html,
     generate_robots_txt,
     generate_sitemap,
@@ -1973,6 +1974,60 @@ class SvozExceptionsTest(unittest.TestCase):
                     moved_districts.add(street)
 
         self.assertEqual(districts, moved_districts)
+
+    def test_holiday_paper_collection_moves_without_changing_mixed_waste(self):
+        streets = all_streets["Litovel"] + mistni_casti
+        city_streets = set(all_streets["Litovel"]) - {"Strouhalova"}
+        districts = {"Chudobín", "Myslechovice", "Nová Ves", "Savín", "Tři Dvory"}
+        moves = (
+            (city_streets, date(2026, 12, 21), date(2026, 12, 22),
+             "2026-12-21-papir-litovel-posun-2026-12-22"),
+            (districts, date(2026, 12, 25), date(2026, 12, 23),
+             "2026-12-25-papir-mistni-casti-posun-2026-12-23"),
+        )
+        generator_args = (
+            lokace_svozu_smes, lokace_svozu_plast, lokace_svozu_papir,
+            lokace_svozu_bio, streets, date_start, date_end,
+        )
+        regular = calendar_generator.WasteCollectionCalendarGenerator(*generator_args, exceptions=())
+        updated = calendar_generator.WasteCollectionCalendarGenerator(
+            *generator_args, exceptions=load_svoz_exceptions(),
+        )
+
+        mixed_date = date(2026, 12, 24)
+        mixed_streets = set()
+        for street in streets:
+            with self.subTest(street=street):
+                events = updated.get_events_for_street(street)
+                paper = {event.date.date(): event for event in events if event.waste_type == WasteType.PAPIR}
+                for locations, original_date, new_date, exception_id in moves:
+                    self.assertNotIn(original_date, paper)
+                    if street in locations:
+                        self.assertEqual(exception_id, paper[new_date].exception.id)
+                    else:
+                        self.assertNotIn(new_date, paper)
+
+                expected_mixed = [
+                    event for event in regular.get_events_for_street(street)
+                    if event.waste_type == WasteType.SMES and event.date.date() == mixed_date
+                ]
+                self.assertEqual(expected_mixed, [
+                    event for event in events
+                    if event.waste_type == WasteType.SMES and event.date.date() == mixed_date
+                ])
+                if expected_mixed:
+                    mixed_streets.add(street)
+
+        self.assertTrue(mixed_streets)
+
+    def test_homepage_keeps_news_from_both_published_calendar_years(self):
+        homepage = build_location_list(["Sochova"])
+
+        self.assertIn("<h3>2027</h3>", homepage)
+        self.assertIn("harmonogram-svozu-odpadu-na-rok-2027.html", homepage)
+        self.assertIn("<h3>2026</h3>", homepage)
+        self.assertIn("zmena-svozu-odpadu-v-dobe-svatku.html", homepage)
+        self.assertIn("Svoz komunálního odpadu ve čtvrtek 24. 12. proběhne podle harmonogramu.", homepage)
 
     def test_generated_schedule_matches_checked_in_csv(self):
         streets = all_streets["Litovel"] + mistni_casti
